@@ -1,0 +1,12 @@
+$TTL 3600
+@	IN SOA dns10.ovh.net. tech.ovh.net. (2096193070 86400 3600 3600000 300)
+        IN NS     dns10.ovh.net.
+        IN NS     ns10.ovh.net.
+        IN MX     10 mx3.mail.ovh.net.
+        IN MX     1 mx4.mail.ovh.net.
+        IN A     213.186.33.5
+     60 IN TXT     "4|www.offirmo.net"
+        IN TXT     "google-site-verification=O2l06W0gN92s7grxWHUb4oofTYaOsgqUcjylYhF7Z78"
+_github-pages-challenge-offirmo        IN TXT     "2e593e186f6a14714b52a8f805b502"
+test        IN CNAME     offirmo-dot-net.github.io.
+www        IN CNAME     offirmo.github.io.

@@ -1,0 +1,14 @@
+$TTL 3600
+@	IN SOA dns111.ovh.net. tech.ovh.net. (2095016182 86400 3600 3600000 60)
+        IN NS     dns111.ovh.net.
+        IN NS     ns111.ovh.net.
+        IN MX     1 mx1.mail.ovh.net.
+        IN MX     5 mx2.mail.ovh.net.
+        IN MX     100 mx3.mail.ovh.net.
+        IN A     75.2.60.5
+        IN TXT     "v=spf1 include:mx.ovh.com -all"
+        IN TXT     "1|www.online-adventur.es"
+_gh-online-adventures-o        IN TXT     "015e9616e0"
+_github-pages-challenge-online-adventures        IN TXT     "79bc4aaafd8fe95463d544a220b92f"
+test        IN CNAME     online-adventures.github.io.
+www        IN CNAME     online-adventures.netlify.app.
