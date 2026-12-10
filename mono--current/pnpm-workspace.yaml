@@ -15,7 +15,6 @@ catalog:
    "@types/chai": ^5
    "@types/chroma-js": ^3
    "@types/core-js": ^2
-   "@types/cross-spawn": ^6
    "@types/murmurhash3js-revisited": ^3
    "@types/node": ^26
    "@types/prettyjson": ^0.0.33
@@ -33,10 +32,11 @@ catalog:
    chroma-js: ^3
    classnames: ^2
    core-js: ^3
-   cross-spawn: ^7
+   cross-spawn: ^8
    emittery: ^2
    fraction.js: ^4
    gitignore-fs: ^2
+   hono: ^5
    json5: ^2
    jsondiffpatch: ^0.7
    lightningcss: ^1
@@ -49,7 +49,8 @@ catalog:
    murmurhash3js-revisited: ^3
    nanoid: ^6
    npm-run-all2: ^9
-   oxfmt: ^0.80
+   openai: ^7
+   oxfmt: ^0.82
    oxlint: ^1
    oxlint-tsgolint: ^7
    parse-imports-ts: ^1
@@ -76,6 +77,7 @@ catalog:
    vite: ^8
    vite-plugin-devtools-json: ^1
    vitest: ^5
+   waku: 1.0.0-rc.6
    write-json-file: ^7
    yaml: ^2
    zx: ^8
@@ -108,7 +110,7 @@ packages:
    - 4-engine--browser/3-libs--advanced/*
    - 4-engine--browser/X-incubator/active/*
    - 7-multimorphic/@oh-my-rpg/*
-   - S-skus/*/*
+   - S-skus/@*/*
 publicHoistPattern:
    - "*oxfmt*"
    - "*oxlint*"

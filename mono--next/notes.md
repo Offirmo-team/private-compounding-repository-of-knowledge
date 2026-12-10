@@ -102,3 +102,6 @@ exposing only "top level" usages
 
 
 Hard dependencies/Soft dependencies
+
+
+https://www.aihero.dev/how-to-make-codebases-ai-agents-love
