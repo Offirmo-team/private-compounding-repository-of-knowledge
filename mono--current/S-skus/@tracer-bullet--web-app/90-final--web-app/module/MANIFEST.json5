@@ -2,10 +2,13 @@
 	isꓽapp: true,
 
 	_overrides: {
+		dependencies: {
+			"@web-property-outfitter/bin": { type: "dev" },
+		},
 		files: {
 			packageᐧjson: {
 				//"nightly": "npm-run-all clean --parallel _start:main--vite",
-				nightly: "web-property-outfitter__build --in=@tracer-bullet--web-app/web-property.SPECⵧnightly --out=./module/src --build-script=build",
+				"scripts.nightly": "web-property-outfitter__release --mode=continuous --spec-from=@tracer-bullet--web-app/web-property.SPECⵧnightly --build-area=./module/src --clean-script=clean --build-script=build --build-output=./dist --final-public=../../../../docs/@tracer-bullet--web-app/nightly/",
 			},
 		},
 	},

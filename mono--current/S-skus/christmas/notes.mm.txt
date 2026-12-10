@@ -1,0 +1,9 @@
+fun -- final happiness rating
+fun -- gacha -- picking people
+fun -- gear -- assistants
+fun -- gear -- avatar
+fun -- gear -- sleigh
+fun -- incremental
+polish -- music
+polish -- SFX
+polish -- visual -- Pixar style?

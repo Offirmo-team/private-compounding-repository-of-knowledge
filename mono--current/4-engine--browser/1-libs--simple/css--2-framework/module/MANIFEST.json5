@@ -8,5 +8,12 @@
 		dependencies: {
 			"@monorepo-private/css--foundation": { type: "dev" },
 		},
+
+		files: {
+			packageᐧjson: {
+				// for consumers wanting a simpler mode
+				"|exports|./css": "./module/src/index.css",
+			},
+		},
 	},
 }

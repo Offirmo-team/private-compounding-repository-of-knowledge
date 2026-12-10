@@ -66,7 +66,7 @@
 2026-07 AI sell-off = https://www.theguardian.com/business/2026/jul/28/ai-sell-off-chip-stocks-sk-hynix-samsung https://www.wsws.org/en/articles/2026/08/17/gnmb-a17.html
 2026-07-21 agentic containment escape https://openai.com/index/hugging-face-model-evaluation-security-incident/
 2026-08-27 Amazon shut downs mechanical turk https://www.mturk.com/help
-2026-09-16 Jev https://typesafe.ai/blog/introducing-system-one-models-and-jev
+2026-09-16 Jev / "system one" https://typesafe.ai/blog/introducing-system-one-models-and-jev
 2026-09-16 Model Welfare https://mustafa-suleyman.ai/a-warning-about-model-welfare
 2026-09-27 AI companies in fierce arms race to demonstrate their model is the most existentially threatening to humanity https://thecivilian.co.nz/2026/09/27/ai-companies-in-fierce-arms-race-to-demonstrate-their-model-is-the-most-existentially-threatening-to-humanity/ https://calnewport.com/its-time-to-investigate-the-ai-labs/
 2026-09-x = trying to 1) regulatory capture 2) abdicate of responsibility and blame https://www.theregister.com/ai-and-ml/2026/09/14/big-ai-sets-out-its-terms-for-regulatory-capture-and-calls-it-pace-the-frontier/5296067
@@ -78,6 +78,7 @@
 [ ] https://github.com/earendil-works
 [ ] https://orama.com/
 [ ] https://www.braintrust.dev/docs/reference/glossary
+[ ] https://www.datacamp.com/blog/llm-interview-questions
 [ ] https://www.lorikeetcx.ai/blog
 [ ] security https://blog.cloudflare.com/cyber-frontier-models/
 [ ] security MAESTRO https://bishopfox.com/blog/taking-maestro-in-stride-ai-threat-modeling-frameworks https://medium.com/@parvbajaj2000/from-stride-to-maestro-why-traditional-threat-modeling-falls-short-for-agentic-ai-d7e0b31923e7
@@ -268,8 +269,10 @@ BMAD "Breakthrough Method for Agile AI Driven Development" = some agile method h
 building -- "build for the model 6 month for now"
 capability emergence = "We did not explicitly train [model] to have these capabilities. Rather, they emerged as a downstream consequence of general improvements in code, reasoning, and autonomy" https://red.anthropic.com/2026/mythos-preview/
 capability stack = interaction, generation, automation, recommendation, prediction, classification, recognition
+case study -- site cannibalized by AI https://nicolasbouliane.com/blog/death-by-ai
+challenges --
+challenges -- abuse by powerfuls = e.g. promote gambling https://news.ycombinator.com/item?id=49896050
 challenges -- accountability = AI is a tool, human is responsible
-challenges -- actual capabilities vs. benchmarks
 challenges -- Adversarial User -- chatbot psychosis = wherein individuals reportedly develop or experience worsening psychosis, such as paranoia and delusions, in connection with their use of chatbots https://en.wikipedia.org/wiki/Chatbot_psychosis
 challenges -- Adversarial User -- hate, extremism, illicit, attack planning, self-harm, harms-erotic
 challenges -- Adversarial User -- jailbreaks
@@ -277,7 +280,10 @@ challenges -- Adversarial User -- to themselves e.g. Mental health, Emotional re
 challenges -- AI autonomy is harder than it seems -- List of predictions for autonomous Tesla vehicles by Elon Musk https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk
 challenges -- asymmetry = the time saved is small and visible, and the cost of an unverified error is large and arrives later.
 challenges -- babysitting the AI = don’t want to spend more time correcting the AI than using it
+challenges -- bad data -- influence = e.g. https://responsiblestatecraft.org/israel-influence-chatgpt/
+challenges -- bad data -- intentional poisoning https://medium.com/@arielsimon/dark-sourcery-how-hackers-manipulate-ai-to-scam-you-88df434d2073
 challenges -- bad data = Garbage In/Garbage Out (GIGO)
+challenges -- benchmaxxing = actual capabilities vs. benchmarks
 challenges -- biases -- left-leaning = https://tech.slashdot.org/story/25/04/10/1628209/meta-says-llama-4-targets-left-leaning-bias
 challenges -- biases = for ex. write a fairy tale after being primed https://deploymentsafety.openai.com/gpt-5-4-thinking/bias
 challenges -- blindspots https://ezyang.github.io/ai-blindspots/
@@ -315,7 +321,6 @@ challenges -- incentives -- doom loop = the end-product threatens the economic f
 challenges -- incentives re-adjustment = many previous behaviors are no longer incentivized the same https://www.chesterwisniewski.com/post/2026-09-13-ai-is-destroying-the-creative-commons/
 challenges -- incorrect self-preservation = trolley problem
 challenges -- inference speed = improved by dedicated engines e.g. https://www.cerebras.ai/blog/accelerating-gpt-5-6-sol-ultrafast-with-openai
-challenges -- influence = e.g. https://responsiblestatecraft.org/israel-influence-chatgpt/
 challenges -- lack of accountability
 challenges -- language = not English
 challenges -- last mile = LLMs can output text / code but often can't interact with systems
@@ -341,8 +346,9 @@ challenges -- proof-of-work
 challenges -- refusal = refuse to answer perfectly benign questions, increasing frustration for the user. Due to defense against CBRN / jailbreaks
 challenges -- reputation/perception = hated by nearly everyone https://dbushell.com/ai/
 challenges -- retaining shared social and technical understanding = https://github.com/rust-lang/rust-forge/pull/1040/changes
+challenges -- sabotage = Anthropic seems to do it https://news.ycombinator.com/item?id=50698797
 challenges -- sandbagging -- deferred subversion = specific, highly sophisticated form of sandbagging within the context of AI safety. It involves an AI model deliberately acting in alignment with its developers during testing (faking safety) to gain deployment, with the intention of pursuing misaligned goals only after it is deployed
-challenges -- sandbagging = strategic behavior involving the intentional underperformance, feigned lack of ability, or deliberate lowering of expectations to gain a future advantage
+challenges -- sandbagging = strategic behavior involving the intentional underperformance, feigned lack of ability, or deliberate lowering of expectations to gain a future advantage https://github.com/ibehnam/saboshi https://news.ycombinator.com/item?id=50698797
 challenges -- sleeper agent -- covert actions = where a model strategically misrepresents, omits, or conceals information that users or developers would consider important
 challenges -- sleeper agents = (accidentally or maliciously) pretend to be good but engage in strategic deception, in-context scheming, and sabotage (e.g. insert security issues)
 challenges -- stuck in local maxima = output stuck in a well with only minor corrections possible, need re-architecture or start from scratch to get a better result. Techniques: beam-of-candidates https://sankalp.bearblog.dev/autoresearch/#problem-intro
@@ -534,6 +540,10 @@ evals/guardrails -- risk thresholds -- regulatory exposure = Does a rule, contra
 evals/guardrails -- risk thresholds -- reversibility = Can the action be undone? An irreversible step (a sent client deliverable, a filed report) clears a higher bar than a draft you can revise.
 evals/guardrails -- risk thresholds -- stakes = What is the cost if this is wrong? High-cost errors demand human review regardless of how confident the output appears.
 faithfulness = not certain that what’s in the thought process truly represents what’s going on in the model’s mind https://www.anthropic.com/research/visible-extended-thinking
+fit -- coding = because structured
+fit -- history = can parse zillions of docs https://resobscura.substack.com/p/using-opus-55-to-discover-a-new-eyewitness
+fit -- maths = because result provable
+fit -- medicine 2nd review = e.g. fertility issue https://www.astralcodexten.com/p/our-ai-midwife
 FOOM = (onomatopoeic) aka. Hard takeoff = hypothesis that once AI becomes sufficiently capable at improving AI, its capabilities could increase extremely rapidly because improvement creates a positive feedback loop.
 formulaic -- "I am deeply, deeply sorry. This is a critical failure on my part" https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-agentic-ai-wipes-users-entire-hard-drive-without-permission-after-misinterpreting-instructions-to-clear-a-cache-i-am-deeply-deeply-sorry-this-is-a-critical-failure-on-my-part
 formulaic -- "You're absolutely right"
@@ -577,10 +587,26 @@ guardrails -- 3 ways triage -- 1 Ready to use = Meets requirements, matches sour
 guardrails -- 3 ways triage -- 2 Needs revision = Close, but a specific gap remains. Note the gap and iterate.
 guardrails -- 3 ways triage -- 3 Needs human override = The stakes, the errors, or the uncertainty mean this should not go out on Claude's draft alone. Escalate to a person.
 guardrails -- 3 ways triage =  After review, sort each output into one of three states, with documented reasoning:
+guardrails -- balancing / over-investing = It may seem prudent to implement every conceivable safety measure, but this approach can be counterproductive. Excessive guardrails risk losing the intent of the user’s initial request or the value of the app’s output. Instead, we advise starting with the most critical guards and expanding judiciously as needed https://arize.com/blog/llm-guardrails-types-of-guards/
+guardrails -- best practices -- empower = empower decision-makers without restricting their autonomy, allowing for exceptions in special circumstances to adapt to changing contexts.
+guardrails -- best practices -- Involve all relevant stakeholders = in the creation and refinement of guardrails to ensure buy-in and higher compliance, leading to more effective outcomes.
+guardrails -- best practices -- revisit = Establish an institutional framework to frequently revisit and refine guardrails, ensuring they remain relevant and effective in a dynamic environment.
+guardrails -- best practices https://www.datacamp.com/podcast/guardrails-for-the-future-of-ai
+guardrails -- categories -- Content validation
+guardrails -- categories -- Language quality
+guardrails -- categories -- Logic and functionality
+guardrails -- categories -- Response and relevance
+guardrails -- categories -- Security and privacy =
+guardrails -- categories https://www.datacamp.com/blog/llm-guardrails
 guardrails -- corrective action = what to do when a guardrail triggers? provide a default response; prompt the LLM for a new response; throw an exception
 guardrails -- enforcement direction = input, output or bidirectional?
-guardrails -- over-investing = It may seem prudent to implement every conceivable safety measure, but this approach can be counterproductive. Excessive guardrails risk losing the intent of the user’s initial request or the value of the app’s output. Instead, we advise starting with the most critical guards and expanding judiciously as needed https://arize.com/blog/llm-guardrails-types-of-guards/
-guardrails = real-time checks to either catch dangerous user inputs or screen model outputs https://arize.com/blog-course/llm-guardrails-protecting-your-ai-application/ https://arize.com/blog-course/llm-guardrails-protecting-your-ai-application/
+guardrails -- stages/types -- After LLM = Output rails = Response filtering, fact checking, sensitive data removal
+guardrails -- stages/types -- Before LLM = Input rails = Content safety, jailbreak detection, topic control, PII masking
+guardrails -- stages/types -- Conversation = Dialog rails = Flow control, guided conversations
+guardrails -- stages/types -- RAG pipeline = Retrieval rails = Document filtering, chunk validation
+guardrails -- stages/types -- Tool calls = Execution rails = Action input/output validation
+guardrails -- stages/types = https://docs.nvidia.com/nemo/guardrails/about-nemo-guardrails-library/rail-types
+guardrails = real-time checks to either catch dangerous user inputs or screen model outputs "selling cars for $1, writing poems critical of their owners, or dealing out disturbing replies" https://arize.com/blog-course/llm-guardrails-protecting-your-ai-application/ https://arize.com/blog-course/llm-guardrails-protecting-your-ai-application/
 guardrails = see [evals/guardrails]
 harness -- e.g. custom coding https://x.com/_can1357/status/2021828033640911196
 harness -- engineer = your job is to design a harness where the system naturally expresses the desired behaviors. The ability for the system to express the behaviors is dependent on how expressive the harness is and what the model’s inductive biases look like https://randomlabs.ai/blog/slate#section-9
@@ -588,6 +614,7 @@ harness -- engineering https://openai.com/index/harness-engineering/
 harness -- expressivity = Reachable Behavior Space https://randomlabs.ai/blog/slate
 harness -- minimal = a limited tool-calling loop around a model with no additional planning or memory infrastructure
 harness = Orchestration layer that receives input, interprets intent, routes to the right path, and manages concurrency, safety, automations, and follow-through
+heretic = removes restrictions from language models, making sure they always follow your instructions https://news.ycombinator.com/item?id=49783101
 HHH "helpful, honest, and harmless"
 HiTL "Human-in-the-Loop" = integrate human judgment and oversight into automated processes. These workflows pause at critical points for human review, validation, or decision-making before proceeding https://developers.cloudflare.com/agents/concepts/human-in-the-loop/
 HiTL -- "human-in-the-lead" = AI model where humans set intent and make judgments,
@@ -723,6 +750,7 @@ model parity = Who topped the latest benchmark? Who had the most parameters?
 model welfare = essentially worrying about the “mental health” of AI bots and agents https://www.404media.co/someone-torturing-llms-in-a-robot-prison-has-triggered-the-dumbest-debate-in-ai-yet/
 models -- abliteration = identify and surgically remove some internal representations (e.g. responsible for content refusal) without retraining or fine-tuning, preserving the core language capabilities https://github.com/elder-plinius/OBLITERATUS
 models -- beliefs = judgments a model appears to be forming about a user during a conversation: age, wealth, education level, gender... https://slashdot.org/story/25/05/24/1946203/people-should-know-about-the-beliefs-llms-form-about-them-while-conversing
+models -- cost effectiveness https://bestmodelforyourbudget.terrydjony.com/
 models -- DE = Kolibri https://tej.as/blog/aleph-alpha-kolibri
 models -- efficiency
 models -- fast followers = 6-9 months behind the frontier (may be distillation)
@@ -741,14 +769,18 @@ models -- size class = nano / super / ultra
 models -- specialized -- Controlled Knowledge Exposure = e.g. like a year 5 pupil https://littlelearner-ll.github.io/
 models -- specialized -- embeddings
 models -- specialized -- moderation -- OpenAi = https://developers.openai.com/api/docs/guides/moderation?lang=javascript
+models -- System One -- Contrastive = A System One Model for Fast and Generalizable Decision-Making https://contrastive-lm.notion.site/
+models -- System One = built for fast, structured decisions and extractions that software can use directly, rather than generating open-ended text or step-by-step reasoning. Named after Daniel Kahneman’s fast, intuitive "System 1" cognition https://docs.typesafe.ai/concepts/system-one
 models -- token-efficient = optimized to be cheap (relatively)
 models -- vintage= https://talkie-lm.com/introducing-talkie
-models -- weights -- fingerprint = it seems we can infer what chip a model was trained on https://unemploymentlabs.com/checkpoint-forensics
+models -- weights -- fingerprint -- base model = https://modaic.dev/blog/latency-doesnt-lie
+models -- weights -- fingerprint -- training chip = it seems we can infer what chip a model was trained on https://unemploymentlabs.com/checkpoint-forensics
 models -- world && = not just language https://www.quantamagazine.org/world-models-an-old-idea-in-ai-mount-a-comeback-20250902/
 models -- world models -- generative = predict the future by generating it, usually in pixels. bad technique bc Most of the pixels don't matter for deciding what to do, and many of them can't be predicted at all https://haddyalchaer.com/jepa
 models -- world models -- JEPA "joint-embedding predictive architecture" = https://haddyalchaer.com/jepa
 models -- world models -- Push-T = eval where the model must push a T shape https://haddyalchaer.com/jepa
 models -- world models = https://haddyalchaer.com/jepa
+modelss -base = base model used for tweaking/tuning e.g. Jev based on Qwen https://modaic.dev/blog/latency-doesnt-lie
 Moravec’s paradox = counterintuitive truth: high-level reasoning requires very little computation, but low-level sensorimotor and social skills require enormous resources. In robotics, playing grandmaster-level chess is easy; walking up stairs is incredibly hard. https://medium.com/@froger_mcs/moravecs-paradox-c79bf638103f
 NLG "Natural Language Generation"
 NLP "Natural Language Processing" = proofreading, grammar check, sentiment analysis, translation…
@@ -1023,6 +1055,7 @@ thinking -- strategy vs tactics = tactics first (survival) then strategy (end ga
 thinking -- tactics = learned, local action sequences which help materially take steps towards the goal https://randomlabs.ai/blog/slate
 thinking -- think = once it starts generating a response, to add a step to stop and think about whether it has all the information it needs to move forward https://www.anthropic.com/engineering/claude-think-tool
 thoughts -- chain of thought = see ITG
+TLA+ = https://reasonable.io/blog/tla-tutorial/ https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check/
 tokenization https://platform.openai.com/tokenizer vs https://github.com/huggingface/tokenizers
 tokenizer -- sentencepiece https://github.com/google/sentencepiece
 tokenizer -- tiktoken https://tiktokenizer.vercel.app/
@@ -1047,6 +1080,7 @@ training = iterative process in which data is passed to a neural network + param
 transformers = "a new type of NLP model that demolished the reading comprehension abilities of both humans and the best AI incumbent at the time" ~pattern recognition techniques
 transformers = (hugging face) a magic python library that can auto-download models on demand https://github.com/huggingface/transformers BUT it's for research, not prod (no unified API for ex.)
 Turing test
+UI -- chat -- is a surface, not the product https://lab.roman-leonenko.de/posts/chat-is-a-surface-not-the-product/ https://www.burnthechat.com/
 UI -- dynamic https://tambo.co/blog/posts/introducing-tambo-generative-ui
 UI -- https://agentation.dev/
 UI -- https://www.openui.com/
@@ -1059,6 +1093,7 @@ vector -- compression https://arkaung.github.io/interactive-turboquant/
 vector = a great explanation https://arkaung.github.io/interactive-turboquant/#primer
 vector database
 vector database -- solutions
+vibe managing = analogy to low effort vibe coding https://www.linkedin.com/posts/krisjenkins_lots-of-people-are-worried-about-vibe-coding-share-7474751832821571584-DpiB/
 vulnerability research https://googleprojectzero.blogspot.com/2024/10/from-naptime-to-big-sleep.html
 watermarking -- SynthID = a process for assigning each token a “score” based on its previous tokens (for instance, sum the token’s ID with the IDs of its previous three tokens then take mod 5). To apply the watermark, the model adopts a sampling strategy like “out of the top five most likely tokens, pick the one with the top SynthID score” https://www.seangoedecke.com/text-ai-watermarks/ https://www.nature.com/articles/s41586-024-08025-4
 watermarking outputs https://proceedings.mlr.press/v202/zhao23i.html

@@ -125,7 +125,7 @@ function _formatꓽscript_log(
 		cores,
 	}: { pkg‿abs: PathⳇAbsolute; started_at‿ms: number; ended_at‿ms: number; load‿1min: number; cores: number },
 ): string {
-	return [
+	const content = [
 		`$ cd ${pkg‿abs} && ${commandForLog}`,
 		`failed at ${new Date(ended_at‿ms).toISOString()} after ${((ended_at‿ms - started_at‿ms) / 1000).toFixed(1)}s, code=${code} signal=${signal}`,
 		`load avg (1 min) at failure = ${load‿1min.toFixed(1)} for ${cores} cores`,
@@ -138,6 +138,9 @@ function _formatꓽscript_log(
 		stderr,
 		"",
 	].join("\n")
+
+	// the scripts' output is colored for terminals, unreadable in a file
+	return stripVTControlCharacters(content)
 }
 
 /////////////////////////////////////////////////
@@ -146,7 +149,7 @@ import fs from "node:fs/promises"
 import { availableParallelism, loadavg } from "node:os"
 import nodeꓽpath from "node:path"
 import process from "node:process"
-import { styleText } from "node:util"
+import { stripVTControlCharacters, styleText } from "node:util"
 
 import {
 	manifestꓽgraphᐧjson5,

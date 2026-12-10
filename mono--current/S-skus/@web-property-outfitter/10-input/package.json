@@ -17,6 +17,7 @@
 		"@monorepo-private/assert": "workspace:*",
 		"@monorepo-private/normalize-string": "workspace:*",
 		"@monorepo-private/ts--types--hypermedia": "workspace:*",
+		"@monorepo-private/type-detection": "workspace:*",
 		"@web-property-outfitter/generator--html": "workspace:*",
 		"chroma-js": "catalog:",
 		"typescript-string-enums": "catalog:"

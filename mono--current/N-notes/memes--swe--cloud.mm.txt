@@ -2,3 +2,4 @@ AWS -- accounts -- limitations = https://www.atlassian.com/blog/atlassian-engine
 AWS -- against https://fourlightyears.blogspot.com/2026/05/i-returned-to-aws-and-was-reminded-hard.html
 AWS Shield
 AWS WAF
+linux pkg management https://computingforgeeks.com/snap-vs-flatpak-vs-appimage/ https://news.ycombinator.com/item?id=50691994

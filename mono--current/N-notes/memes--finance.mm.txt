@@ -68,6 +68,7 @@ currency -- standard = sub standard / high standard = less (weak) / more value (
 currency = a system of money in common use within a specific environment over time, especially for people in a nation state https://en.wikipedia.org/wiki/Currency
 DCA "Dollar Cost Average"
 debt -- the first 5000 years = imprecise, informal, community-building indebtedness of "human economies" is only replaced by mathematically precise, firmly enforced debts through the introduction of violence, usually state-sponsored violence in some form of military or police https://en.wikipedia.org/wiki/Debt:_The_First_5,000_Years
+die, then. = what whoever cannot pay to survive is told https://david.alvarezrosa.com/posts/laissez-faire-laissez-mourir/
 due diligence
 economic hardship
 economic order
@@ -200,4 +201,5 @@ value -- perceived
 value -- store of value = keep value despite inflation etc. ex. gold or house or bitcoin (maybe) https://en.wikipedia.org/wiki/Store_of_value
 value -- use = tangible features of a commodity (a tradeable object) which can satisfy some human requirement, want or need, or which serves a useful purpose https://en.wikipedia.org/wiki/Use_value
 Wells Notice https://en.wikipedia.org/wiki/Wells_notice
+who's who -- Warren Buffett = Oracle of Omaha, buy and hold, https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html
 “If you own spot, you own the market.” https://x.com/WhiteWhaleLabs/status/2018745502439964861

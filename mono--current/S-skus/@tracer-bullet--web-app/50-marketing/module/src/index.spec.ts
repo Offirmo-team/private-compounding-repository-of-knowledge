@@ -15,14 +15,14 @@ describe(`marketing`, () => {
 
 	describe(`LANDING_PAGE`, () => {
 		it("should be valid", () => {
-			//expectㆍtoㆍbeㆍaㆍvalidㆍWithOnlinePresence(LANDING_PAGE)
-			// TODO 1D check more
+			assertꓽWebPropertySpec(LANDING_PAGE)
 		})
 	})
 })
 
 /////////////////////////////////////////////////
 
+import { assertꓽWebPropertySpec } from "@web-property-outfitter/input"
 import { describe, it, expect } from "vitest"
 
 import {

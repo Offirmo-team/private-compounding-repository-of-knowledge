@@ -1,0 +1,9 @@
+feature -- agents -- coding -- graph aware
+feature -- fursonas
+feature -- innovative UI -- cursive font for the human
+feature -- embeddable in iTerm browser tab
+feature -- intelligent preset -- models https://bestmodelforyourbudget.terrydjony.com/
+feature -- stack overflow
+semantic API -- imagen
+semantic API -- imagen -- auto model swap if no imagen capabilities
+semantic API -- system one

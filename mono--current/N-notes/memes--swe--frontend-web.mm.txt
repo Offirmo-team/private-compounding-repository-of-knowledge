@@ -327,6 +327,7 @@ html tool = single page tool https://simonwillison.net/2025/Dec/10/html-tools/
 htmx https://htmx.org/
 http "happy eyeballs" https://www.checklyhq.com/blog/how-a-tcpdump-led-us-to-a-bug-in-nodes-ipv6-handli/
 HTTP -- QUERY = safe, idempotent request method that can carry request content https://www.ietf.org/archive/id/draft-ietf-httpbis-safe-method-w-body-05.html
+https://america.gov/
 https://disable-javascript.org/
 humane design https://codeberg.org/delightful-commons/delightful-humane-design
 hydration = rendering a web app from existing (pre-rendered) HTML instead of from scratch. Can fail if the data mismatch (shouldn't!) "Hydration is like watering the “dry” HTML with the “water” of interactivity and event handlers."
@@ -493,6 +494,7 @@ routing -- react-resource-router
 routing -- uri -- 1 path (incl path params)
 routing -- uri -- 2 query (incl query params)
 routing -- uri -- 3 fragment
+RSS -- rsrcs = https://toolbox.rss.here.now/#lists
 scraping -- crawling -- stealth -- camoufox https://camoufox.com/
 scraping -- crawling -- stealth https://camoufox.com/stealth/
 scraping https://github.com/omkarcloud/botasaurus
@@ -513,6 +515,7 @@ shearing layers -- utils = outdated browser detection, error reporting, theming 
 skew -- flags skew
 skew -- occurs when different versions of your application run on client and server, causing application errors and other unexpected behavior https://www.industrialempathy.com/posts/version-skew/
 skew -- version skew -- protection https://vercel.com/docs/skew-protection
+smells -- LLM https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
 solutions -- http://ashleynolan.co.uk/blog/frontend-tooling-survey-2015-results
 solutions -- jQuery
 solutions -- js -- oxf formatter & linter https://oxc.rs/
@@ -532,6 +535,7 @@ spirit -- view source affordance https://htmx.org/essays/right-click-view-source
 spirit https://info.cern.ch/hypertext/WWW/Summary.html
 SRI "Subresource Integrity" https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Subresource_Integrity
 SSR = good explanation https://single-spa.js.org/docs/ssr-overview/
+style guides = a collection https://aresluna.org/ui-style-guides/
 SVG = https://www.joshwcomeau.com/svg/friendly-introduction-to-svg/
 Tailwind -- pro/cons https://colton.dev/blog/tailwind-is-the-worst-of-all-worlds/
 Tailwind -- responsiveness -- Be careful with responsive visibility classes: <Button className="hidden sm:block" /> The element layout may not behave as expected, if it's expecting e.g. "flex". Prefer the max-* prefix, in most cases: <Button className="max-sm:hidden" />

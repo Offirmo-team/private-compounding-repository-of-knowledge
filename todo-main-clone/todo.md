@@ -11,13 +11,23 @@ Ops
 Home is https://offirmo-team.github.io/private-compounding-repository-of-knowledge/
 
 
+Hello worlds
+- https://waku.gg/
+
+
 mbo
 - fun https://threejs.org/
-- 
+- https://nyaa.sh/reviews/mac-mini-m6-emulation
+- cool https://loficities.com/
 
 ydl
 - born https://www.youtube.com/watch?v=ftM6xTCqvZU
 - C&C https://www.youtube.com/watch?v=NjsD6hpzVow
+- Stones https://www.youtube.com/watch?v=lVAKVbsE6Ic
+- https://www.youtube.com/watch?v=ftM6xTCqvZU
+- https://www.youtube.com/watch?v=nJHws9lgaRY
+- https://www.youtube.com/watch?v=tqhFUQtTsoA
+- https://www.youtube.com/watch?v=MgxV0XD79uA
 
 
 misc
@@ -26,6 +36,10 @@ misc
   - wisp relay https://github.com/MercuryWorkshop/wisp-protocol + everything mentioned
     - a web proxy https://github.com/MercuryWorkshop/scramjet
     - https://docs.puter.com/user-pays-model/
+- monitoring https://smallsharpsoftwaretools.com/tutorials/monitor-with-updo/
+
+
+https://news.ycombinator.com/item?id=50691676
 
 
 

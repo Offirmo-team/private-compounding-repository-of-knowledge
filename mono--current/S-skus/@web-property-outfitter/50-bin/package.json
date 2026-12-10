@@ -2,6 +2,9 @@
 	"name": "@web-property-outfitter/bin",
 	"version": "0.0.1",
 	"private": true,
+	"bin": {
+		"web-property-outfitter__release": "./module/src/release.ts"
+	},
 	"type": "module",
 	"sideEffects": false,
 	"exports": {
@@ -14,11 +17,16 @@
 		"watch:check:ts": "tsc --noEmit --watch"
 	},
 	"dependencies": {
-		"@monorepo-private/assert": "workspace:*"
+		"@monorepo-private/assert": "workspace:*",
+		"@monorepo-private/spawn-correctly": "workspace:*",
+		"@monorepo-private/timestamps": "workspace:*",
+		"@web-property-outfitter/generator--website-entry-points": "workspace:*",
+		"@web-property-outfitter/input": "workspace:*"
 	},
 	"devDependencies": {
 		"@monorepo-private/config--typescript": "workspace:*",
 		"@monorepo-private/scripts": "workspace:*",
+		"@monorepo-private/ts--types": "workspace:*",
 		"@types/node": "catalog:",
 		"npm-run-all2": "catalog:",
 		"tslib": "catalog:",

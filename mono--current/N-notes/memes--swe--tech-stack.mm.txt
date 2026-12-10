@@ -28,6 +28,7 @@ containers -- images -- Ubuntu minimal https://cloud-images.ubuntu.com/minimal/r
 containers -- macOs = https://tart.run/quick-start/
 cron https://croner.56k.guru/
 dashboards https://github.com/chartbrew/chartbrew
+debug = https://pernos.co/
 designed for Cloudflare/Vercel -- https://upstash.com/
 documentation site https://www.mintlify.com/
 domain name -- not together with hosting

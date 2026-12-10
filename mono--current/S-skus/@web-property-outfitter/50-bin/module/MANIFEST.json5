@@ -1,1 +1,9 @@
-{}
+{
+	_overrides: {
+		files: {
+			packageᐧjson: {
+				"|bin|web-property-outfitter__release": "./module/src/release.ts",
+			},
+		},
+	},
+}

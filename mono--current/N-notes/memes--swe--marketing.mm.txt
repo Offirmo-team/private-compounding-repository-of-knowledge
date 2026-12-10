@@ -84,9 +84,9 @@ mind share = When people think of examples of a product type or category, they u
 other people's castle = https://xlii.space/eng/malicious-software-on-google-ads/
 presence -- AI skills = e.g. https://clerk.com/docs/guides/ai/skills
 presence -- GitHub = e.g. https://github.com/langchain-ai
+presence -- Hacker News -- case studies = https://news.ycombinator.com/from?site=uber.com
 presence -- Hacker News = algorithm / penalties https://www.righto.com/2013/11/how-hacker-news-ranking-really-works.html
 presence -- Hacker News = https://www.sammystraus.com/#i-posted-to-hn-and-then-my-website-was-flooded-with-ai-bot-traffic
-presence -- Hacker News -- case studies = https://news.ycombinator.com/from?site=uber.com
 presence -- marketplaces
 presence -- reddit = very important for LLMs.
 presence -- social networks -- LinkedIn
@@ -141,3 +141,4 @@ web-property -- liveness = need updates, need ditplay of activity: release, podc
 web-property -- mascot-dex https://octodex.github.com/
 web-property -- social validation
 web-property -- swag shop = e.g., https://remix.run/blog/oss-remix-store + rationale inside https://au.pcmag.com/security/117827/kash-patels-apparel-site-is-trying-to-trick-visitors-into-installing-malware
+X -- 100k https://tornikeo.com/your-attention-costs-100k/

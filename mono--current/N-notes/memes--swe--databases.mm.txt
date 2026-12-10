@@ -147,6 +147,7 @@ pg -- full text search = https://planetscale.com/blog/introducing-tin
 pg -- job queue https://github.com/timgit/pg-boss
 pg -- pgmq
 pg -- survival guide = +++ https://hatchet.run/blog/postgres-survival-guide
+pg -- vs MySQL -- case study = Uber (2016) importance of write/read shape https://news.ycombinator.com/item?id=26283348
 polyglot persistence = using multiple data storage technologies within a single system, in order to meet varying data storage needs https://en.wikipedia.org/wiki/Polyglot_persistence
 prepared statements = you do SQL concatenation once on the ORM side and then database driver is able to reuse precompiled binary SQL instead of parsing query all the time. It has extreme performance benefits on large SQL queries.
 primary / replica
@@ -200,6 +201,7 @@ transactions -- isolation levels =  https://dev.mysql.com/doc/refman/8.4/en/inno
 underlying os -- upgrade -- collation = data corruption
 underlying os -- upgrade -- locks = perf reduction https://www.phoronix.com/news/Linux-7.0-AWS-PostgreSQL-Drop
 UUID "Universally Unique Identifier" = label used to uniquely identify a resource among all other resources of that type https://developer.mozilla.org/en-US/docs/Glossary/UUID
+UUIDs -- [ ] +++ https://alexsci.com/blog/uuid-collection/
 UUIDs -- as primary keys https://andersmurphy.com/2026/06/05/the-perils-of-uuid-primary-keys-in-sqlite.html
 UUIDs -- challenges -- perf, security, privacy
 UUIDs -- comparison https://www.linkedin.com/posts/raul-junco_uuidv7-for-everything-is-starting-to-sound-share-7457040861004980224-Icdf

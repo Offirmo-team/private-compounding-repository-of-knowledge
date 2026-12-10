@@ -201,6 +201,7 @@ CLI -- guidelines https://clig.dev/
 client/server -- multi-tier architecture
 clippy https://www.mentalfloss.com/article/504767/tragic-life-clippy-worlds-most-hated-virtual-assistant
 close / destroy / terminate / dispose / release / free / delete / destruct / finalize / teardown / cleanup / shutdown / stop / end / abort / cancel / halt / kill / exit / quit / unload / dispose...
+code -- famous small snippets = https://pixelambacht.nl/2026/ten-lines-of-code/
 code -- range -- prompt "make it pop" https://theoatmeal.com/comics/design_hell
 code -- range -- spec = less formal
 code -- range = prompt > spec > code
@@ -295,6 +296,7 @@ content age rating -- PG (Parental Guidance) = aka Not Safe For School (NSFS) = 
 context switch
 contract programming = (see also Design by Contract) https://dlang.org/spec/contracts.html https://prydt.xyz/blog/a-few-good-ideas-in-pl/
 convention over configuration
+convention over configuration = https://en.wikipedia.org/wiki/Convention_over_configuration
 Conway's law https://en.wikipedia.org/wiki/Conway%27s_law
 copyright -- clean-room design = copying a design by reverse engineering and then recreating it without infringing any of the copyrights associated with the original design https://en.m.wikipedia.org/wiki/Clean-room_design
 copyright -- code, binary, BIOS, APIs...
@@ -708,8 +710,10 @@ l10n -- truly local = more than just translation
 langs -- a few good ideas = https://prydt.xyz/blog/a-few-good-ideas-in-pl/
 langs -- Bend = massively parallel, high-level programming language https://github.com/HigherOrderCO/Bend
 langs -- C++ -- 26 https://thenewstack.io/coming-to-iso-c-26-standard-an-ai-acceleration-edge/
+langs -- C++ -- challenges -- not catching up https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast
 langs -- C++ -- challenges = as of 2026, crumbling under its own weight https://isocpp.org/files/papers/p0977r0.pdf
 langs -- Clojure = ~lisp https://clojure.org/ https://clojure.org/guides/getting_started
+langs -- core = https://rtfeldman.com/roc-0.1.0
 langs -- E = https://www.crockford.com/ec/etut.html
 langs -- F# = https://en.wikipedia.org/wiki/F_Sharp_(programming_language)
 langs -- gleam https://nchagnet.eu/blog/you-should-try-gleam
@@ -724,6 +728,7 @@ langs -- JS -- runtimes https://buttondown.com/whatever_jamie/archive/the-many-m
 langs -- JSX = Javascript XML, from React
 langs -- Lean = Math language https://lean-lang.org/ https://overreacted.io/the-math-is-haunted/
 langs -- OCaml
+langs -- rust -- ui = https://linebender.org/blog/next-100-guis/
 langs -- Rust https://www.rust-lang.org/
 langs -- swiftlang = from Apple https://x.com/awesomekling/status/1822236888188498031
 langs -- Tcl = very compact, often embedded https://en.wikipedia.org/wiki/Tcl
@@ -1179,6 +1184,7 @@ testing -- testing library https://testing-library.com/docs/guiding-principles
 The Mythical Man-Month
 the room = https://lethain.com/getting-in-the-room/
 theory of programming = combination of reasoning ability, working memory capacity, and long-term memory recall https://cacm.acm.org/opinion/ai-didnt-make-programming-easier-it-just-made-it-differently-difficult/
+there's more than one way to do it = https://en.wikipedia.org/wiki/There's_more_than_one_way_to_do_it
 this
 threads
 threads -- virtual https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html
@@ -1285,6 +1291,7 @@ war emergency power (WEP) = a throttle setting that is present on some military 
 web assembly (asm.js)
 WebAuth
 who's who -- Aaron Swartz https://en.wikipedia.org/wiki/Aaron_Swartz
+who's who -- Donald Knuth = author of the multi-volume work The Art of Computer Programming. He contributed to the development of the rigorous analysis of the computational complexity of algorithms and systematized formal mathematical techniques for it. fundamental contributions in several branches of theoretical computer science https://en.wikipedia.org/wiki/Donald_Knuth
 who's who -- Eric Elliot https://medium.com/javascript-scene/the-single-biggest-mistake-programmers-make-every-day-62366b432308
 who's who -- James Hamilton = famous AWS eng https://perspectives.mvdirona.com/
 who's who -- Linus Torvald https://www.goodreads.com/author/quotes/92867.Linus_Torvalds
@@ -1306,3 +1313,24 @@ YAGNI "you aren't gonna need it" -- Too general too soon https://frontendatscale
 yaml -- NO https://noyaml.com/
 yet another guideline I need to follow (YAGINTF)
 you build it, you run it
+zen of Python -- 01. Beautiful is better than ugly.
+zen of Python -- 02. Explicit is better than implicit.
+zen of Python -- 03. Simple is better than complex.
+zen of Python -- 04. Complex is better than complicated.
+zen of Python -- 05. Flat is better than nested.
+zen of Python -- 06. Sparse is better than dense.
+zen of Python -- 07. Readability counts.
+zen of Python -- 08. Special cases aren't special enough to break the rules.
+zen of Python -- 09. Although practicality beats purity.
+zen of Python -- 10. Errors should never pass silently.
+zen of Python -- 11. Unless explicitly silenced.
+zen of Python -- 12. In the face of ambiguity, refuse the temptation to guess.
+zen of Python -- 13. There should be one-- and preferably only one --obvious way to do it.
+zen of Python -- 14. Although that way may not be obvious at first unless you're Dutch.
+zen of Python -- 15. Now is better than never.
+zen of Python -- 16. Although never is often better than *right* now.
+zen of Python -- 17. If the implementation is hard to explain, it's a bad idea.
+zen of Python -- 18. If the implementation is easy to explain, it may be a good idea.
+zen of Python -- 19. Namespaces are one honking great idea -- let's do more of those!
+zen of Python -- 20. (never filled)
+zen of Python = https://peps.python.org/pep-0020/ https://en.wikipedia.org/wiki/Zen_of_Python

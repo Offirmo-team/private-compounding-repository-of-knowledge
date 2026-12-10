@@ -16,6 +16,7 @@
 		"check:ts": "echo \"@tracer-bullet--web-app/final--web-app\" && tsc --noEmit",
 		"clean": "npm-run-all2 _clean--pkg",
 		"dev": "run-s clean watch:check:ts",
+		"nightly": "web-property-outfitter__release --mode=continuous --spec-from=@tracer-bullet--web-app/web-property.SPECⵧnightly --build-area=./module/src --clean-script=clean --build-script=build --build-output=./dist --final-public=../../../../docs/@tracer-bullet--web-app/nightly/",
 		"start": "npm-run-all2 clean --parallel _start:main--vite",
 		"watch:check:ts": "tsc --noEmit --watch"
 	},
@@ -23,6 +24,7 @@
 		"@monorepo-private/assert": "workspace:*",
 		"@monorepo-private/css--framework": "workspace:*",
 		"@tracer-bullet--web-app/web-core": "workspace:*",
+		"@tracer-bullet--web-app/web-property": "workspace:*",
 		"react": "catalog:",
 		"react-dom": "catalog:",
 		"tslib": "catalog:"
@@ -35,11 +37,11 @@
 		"@types/node": "catalog:",
 		"@types/react": "catalog:",
 		"@types/react-dom": "catalog:",
+		"@web-property-outfitter/bin": "workspace:*",
 		"npm-run-all2": "catalog:",
 		"typescript": "catalog:",
 		"vite": "catalog:",
 		"vitest": "catalog:"
 	},
-	"// @infinite-monorepo/plugin--pm--package-json": "auto generated some content in this file",
-	"nightly": "web-property-outfitter__build --in=@tracer-bullet--web-app/web-property.SPECⵧnightly --out=./module/src --build-script=build"
+	"// @infinite-monorepo/plugin--pm--package-json": "auto generated some content in this file"
 }

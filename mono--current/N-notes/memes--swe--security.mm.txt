@@ -1,3 +1,6 @@
+&& through obscurity -- ok if not only https://security.stackexchange.com/questions/32064/at-what-point-does-something-count-as-security-through-obscurity
+&& through obscurity -- still useful https://news.ycombinator.com/item?id=24444497
+&& through obscurity https://en.wikipedia.org/wiki/Security_through_obscurity
 2001-09-11 11 Sept + backlash on liberties https://news.slashdot.org/story/01/09/17/1758231/stallman-thousands-dead-millions-deprived-of-liberties
 2009 Stuxnet https://en.wikipedia.org/wiki/Stuxnet
 2014-04-07 heart bleed = serious vulnerability in the popular OpenSSL cryptographic software library. This weakness allows stealing the information protected https://heartbleed.com/
@@ -125,6 +128,8 @@ keep it simple - complexity increases the likelihood of security holes
 keep your attack surface to a minimum
 KEV "Known Exploited Vulnerability" = https://www.cisa.gov/known-exploited-vulnerabilities-catalog
 key stretching https://en.wikipedia.org/wiki/Key_stretching
+keys -- bad -- Debian 2006 to 2008 = CVE-2008-0166 bad rng https://dreamstation.systems/personal/dkimdebian.html
+keys -- bad = https://badkeys.info/
 least privilege = https://www.cloudflare.com/learning/access-management/principle-of-least-privilege/
 list -- allow list -- predefined set
 list -- allow list -- regex = more flexible but less secure
@@ -227,6 +232,7 @@ scams -- fake invoice https://ia.acs.org.au/article/2024/how-ai-is-helping-beat-
 scams -- poison ad
 scams -- problem with your account
 scams -- scam payments = receiver is a scammer https://ia.acs.org.au/article/2025/banks-finally-unite-to-block-scam-payments.html
+second-hand router came with a backdoor https://blog.euhe.eu/posts/second-hand-router-backdoor/
 secrets -- hiding secrets is hard - and secrets hidden in code won't stay secret for long
 secure by default = security is ON by default, need to be manually disabled if not needed (ex. dev).  Historically, many libraries had to be configured for them to be used securely.  For example, user content in JSP applications presented a cross site scripting risk, and developers needed to use special functions such as c:out or fn:escapeXml in order to prevent such vulnerabilities.  In a secure by default library, the risk is inherently prevented in the library implying that the developer does not need to think about special functionality in order to use it securely.
 secure data at rest
@@ -247,9 +253,6 @@ surveillance self-defense = Tips, Tools and How-tos for Safer Online Communicati
 Tails = a portable operating system that protects your privacy and helps you avoid censorship https://tails.net/about/
 the exploit economy https://x.com/gothburz/status/2018695140718649469
 threat modeling = e.g. https://github.com/expressjs/security-wg/blob/main/docs/ThreatModel.md
-through obscurity -- ok if not only https://security.stackexchange.com/questions/32064/at-what-point-does-something-count-as-security-through-obscurity
-through obscurity -- still useful https://news.ycombinator.com/item?id=24444497
-through obscurity https://en.wikipedia.org/wiki/Security_through_obscurity
 timed-release encryption scheme = to encrypt messages toward the future that anybody can decrypt when the time has come, even if you or your services are off-line by then https://docs.drand.love/
 TLS "Transport Layer Security"
 Tor "The Onion Routing" network https://en.wikipedia.org/wiki/Tor_(network)
@@ -265,7 +268,7 @@ VPNs -- are lawful technical tools = https://www.techradar.com/vpn/vpn-privacy-s
 vulnerability -- sourcemaps leak = sourcemaps = https://neciudan.dev/everything-you-need-to-know-about-sourcemaps
 vulnerability disclosure policy https://projectzero.google/2026/11/disclosure-policy.html
 weakness -- CWE "Common Weakness Enumeration" https://cwe.mitre.org/
-weakness =
+weakness = ??
 who's who -- Bruce Schneier https://www.schneier.com/essays/
 XML External Entity (XXE) = attack where an attacker is able to exploit applications processing XML inputs using improperly configured parser
 YubiKey = not necessarily safer if no pin = if stolen and no pin, cooked

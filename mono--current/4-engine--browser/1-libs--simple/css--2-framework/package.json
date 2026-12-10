@@ -6,7 +6,8 @@
 	"type": "module",
 	"sideEffects": true,
 	"exports": {
-		".": "./module/src/index.ts"
+		".": "./module/src/index.ts",
+		"./css": "./module/src/index.css"
 	},
 	"scripts": {
 		"_build:bundle": "node --env-file-if-exists=.env.local --localstorage-file=.node-ls.local ./++gen/build--bundle/index.ts",

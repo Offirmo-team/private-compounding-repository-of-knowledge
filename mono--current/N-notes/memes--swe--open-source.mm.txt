@@ -3,6 +3,7 @@ AI https://tombedor.dev/arguments-against-open-source-ai-are-very-bad/
 as a financial weapon = to deny the opportunity for a private code to sell e.g. vs. Oracle
 bags.fun
 case studies -- Android = open as a feature https://keepandroidopen.org/
+case studies -- SQLite = https://hackernoon.com/the-last-human-release-of-sqlite
 commercial vs. non-commercial OSS https://leerob.substack.com/p/reflections-on-the-react-community
 contribution ladder https://modelcontextprotocol.io/community/contributor-ladder
 copyleft
@@ -13,6 +14,9 @@ fair code = generally free to use and distribute, source code openly available, 
 fellowship https://clerk.com/blog/zod-fellowship
 financing -- google -- peer bonus https://opensource.google/documentation/reference/growing/peer-bonus https://opensource.googleblog.com/2023/05/google-open-source-peer-bonus-program-announces-first-group-of-winners-2023.html
 formats -- proprietary = silent and persistent friction that makes any work outside the Microsoft ecosystem seem slightly off, slightly unreliable, slightly unprofessional https://blog.documentfoundation.org/blog/2026/07/17/microsofts-main-tool-for-lock-in/
+free -- free beer
+free -- free puppies = "When somebody gives you code, that's like a free puppy," he tells me. "It didn't cost you to acquire the code, but it sure costs you a lot to maintain it long-term." https://hackernoon.com/the-last-human-release-of-sqlite
+free -- free speech
 hacktoberfest -- abuse https://joel.net/how-one-guy-ruined-hacktoberfest2020-drama https://blog.domenic.me/hacktoberfest/ https://www.reddit.com/r/programming/comments/j2ux69/digitaloceans_hacktoberfest_is_hurting_open_source/
 https://news.itsfoss.com/cockcroachdb-no-open-source/
 https://opensourcepledge.com/
@@ -32,4 +36,5 @@ tea https://tea.xyz/rewards-for-oss-contributions
 threshold of originality = for copyrightable source code https://fsfe.org/news/2025/news-20250515-01.en.html
 tidelift https://tidelift.com/
 UN Open Source Principles https://unite.un.org/fr/news/france-becomes-first-government-endorse-un-open-source-principles-joined-19-organizations
+vs. open contribution = SQLite is open source, not open contribution (approximately true) https://hackernoon.com/the-last-human-release-of-sqlite
 vs. permissionless = e.g. open LLM models are not open source, but they are portable and permissionless https://werd.io/american-ai-is-locked-down-and-proprietary-its-losing/

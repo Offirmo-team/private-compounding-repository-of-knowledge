@@ -32,7 +32,7 @@ const SPEC: Partial<InfiniteMonorepoSpec> = {
 
 		//"B-backend/*",
 
-		"S-skus/*/*",
+		"S-skus/@*/*",
 		/*"S-skus/@dev-docs--web3/*",
 		"S-skus/@digital-hoarder/*",
 		"S-skus/@infinite-monorepo/*",

@@ -59,7 +59,7 @@ function ǃꓽshape<T extends object>(
 		test_depth = 0,
 	}: Partial<Options> = {},
 ) {
-	const ǃ = assert_from({ assertꓽshape })
+	const ǃ = assert_from({ ǃꓽshape })
 
 	ǃ.forⵧparam({ reference }).check(isꓽobjectⵧdefined_non_array(reference), `should be a k/v object`)
 	ǃ.forⵧparam({ under_test }).check(isꓽobjectⵧdefined_non_array(under_test), `should be a k/v object`)

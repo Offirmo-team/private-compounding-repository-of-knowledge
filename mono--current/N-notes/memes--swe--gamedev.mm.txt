@@ -1,14 +1,14 @@
 $1 reward strategy https://updates.kickstarter.com/the-1-reward-strategy/
 +++ generic concepts in game loop https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code
 +++ https://en.wikipedia.org/wiki/Glossary_of_video_game_terms
+1978 - 1983 = golden age of arcade video games https://en.wikipedia.org/wiki/Golden_age_of_arcade_video_games
 3D -- crazy hard and costly https://media.steampowered.com/apps/valve/2021/Half-Life_Alyx_Locomotion_Slides.pdf
-5 major video game award ceremonies: the Golden Joystick Awards, The Game Awards, the D.I.C.E. Awards, the Game Developers Choice Awards, and the British Academy Games Awards https://en.wikipedia.org/wiki/Baldur%27s_Gate_3
+5 major video game award ceremonies = the Golden Joystick Awards, The Game Awards, the D.I.C.E. Awards, the Game Developers Choice Awards, and the British Academy Games Awards https://en.wikipedia.org/wiki/Baldur%27s_Gate_3
 [ ] https://bottomfeeder.substack.com/
 [ ] Magic the gathering -- https://magic.wizards.com/en/news/making-magic/state-of-design-2024
 [ ] worldbuilding https://www.erichgrunewald.com/posts/what-made-world-of-warcrafts-environments-so-compelling/
 AAA
 AAA - mockery = AAA minesweeper https://minesweeper.mikelacher.com/
-AI
 ambience = help set the tone for the atmosphere of a space
 assets -- audio -- music
 assets -- audio -- music -- not too strong = "HOMM4 has the best music, but it can be too much (...)) Some of the tracks go beyond ambiance and mood and they can be distracting
@@ -36,7 +36,7 @@ best of -- steam -- 2023 https://store.steampowered.com/sale/bestof2023
 best of -- steam -- 2024 https://store.steampowered.com/sale/bestof2024
 Bethesda Effect = players frequently prefer the first game they play in a franchise (or by a specific developer) over the newer, technically superior iterations, mythologizing it due to nostalgia rather than actual objective superiority
 Big Dumb Object (BDO) is any mysterious object, usually of extraterrestrial or unknown origin and immense power, in a story which generates an intense sense of wonder by its mere existence. To a certain extent, the term deliberately deflates the intended grandeur of the mysterious object. https://en.wikipedia.org/wiki/Big_Dumb_Object
-biome
+biomes
 BioWare https://www.theverge.com/games/1015647/ea-is-shutting-down-bioware
 bonus stage
 capture the flag
@@ -47,8 +47,6 @@ character -- attributes https://en.wikipedia.org/wiki/Attribute_(role-playing_ga
 character -- statistics https://en.wikipedia.org/wiki/Statistic_(role-playing_games)
 character class
 character creator
-Civilization 1 https://github.com/rajko-horvat/OpenCiv1
-Civilization 3 https://openciv3.org/
 cliches -- gruff machismo / order-barking typical protagonists
 clicker
 cloud multiplayer
@@ -78,9 +76,7 @@ endgame -- GW2 -- Progression-based content — improving equipment, training ma
 endgame -- GW2 -- Story and exploration-based content — playing new story chapterss found in expansions and Living World episodes or doing map completion.
 endgame -- GW2 = https://wiki.guildwars2.com/wiki/Endgame
 endgame https://wiki.guildwars2.com/wiki/Endgame
-Environmental Storytelling = arranging a careful selection of the objects available in a game world so that they suggest a story to the player who sees them https://www.gamedeveloper.com/design/environmental-storytelling
-ESRB "Entertainment Software Rating Board" = the organization that rates the content of video games https://www.esrb.org/
-fantasy -- untainted by cynicism = one aspect of the genre https://kotaku.com/pragmata-preview-impressions-capcom-diana-hacking-2000679655
+environmental storytelling = arranging a careful selection of the objects available in a game world so that they suggest a story to the player who sees them https://www.gamedeveloper.com/design/environmental-storytelling
 fun
 fun & cool -- "a theory of fun for game design"
 fun & cool -- "I see who are the villains" (LOTRO)
@@ -97,13 +93,23 @@ fun & cool -- true heroism
 fun -- a theory of fun for game design https://www.theoryoffun.com/
 gacha (gateway to gambling?)
 game as a harness = https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code
+games -- Civilization 1 https://github.com/rajko-horvat/OpenCiv1
+games -- Civilization 3 https://openciv3.org/
+games -- Doom
 games -- Pixie Hollow = "From that moment on, I was completely drawn into the world of fairies—it even deepened my love for nature. I can’t even remember how many hours I spent online day to night. There was always so much to do: gathering ingredients, dyeing clothes, shopping for new outfits, decorating my home, and playing Bubble Bounce, Firefly Light-Up, and Water Web. Pure magic. Please look at the photos and just feel the nostalgia with me 😔 btw, my in-game name was Cutesky" https://www.reddit.com/r/PixieHollow/comments/1kitzr2/any_pixies_out_there/
+games -- polybius = urban legend about a mysterious arcade video game https://en.wikipedia.org/wiki/Polybius_(urban_legend)
+games -- WoW
 gating
 genre
 genre -- action = emphasizing hand–eye coordination, reflexes, timing, and other physical skills. It includes fighting games, shooters, and platformers
 genre -- adventure = emphasizes exploration and puzzle-solving
 genre -- cozy https://www.reddit.com/r/CozyGamers/
+genre -- fantasy -- untainted by cynicism = one aspect of the genre https://kotaku.com/pragmata-preview-impressions-capcom-diana-hacking-2000679655
+genre -- idle
+genre -- incremental
+genre -- MMO -- elements https://www.reddit.com/r/MMORPG/comments/1ezjdeo/if_you_could_transfer_any_element_from_your/
 genre -- RPG
+genre -- sandbox
 genre -- shooter
 ghost
 goals
@@ -126,12 +132,13 @@ graphics https://en.wikipedia.org/wiki/Video_game_graphics
 gravitas -- cynicism of post-2010s AAA games development = https://kotaku.com/pragmata-preview-impressions-capcom-diana-hacking-2000679655
 gravitas = making serious
 hero's journey https://en.wikipedia.org/wiki/Hero%27s_journey
-idle
 items -- fungibility = a normal, undistinguishable item (ex. can of soda) or a unique, irreplaceable one (ex. Frostmourne)?
 items -- key item https://bulbapedia.bulbagarden.net/wiki/Key_Item
 legendarium https://en.wikipedia.org/wiki/Tolkien%27s_legendarium
 marketing https://howtomarketagame.com/
 matchmaking -- elo hell https://en.wikipedia.org/wiki/Elo_hell
+matchmaking -- EOMM "Engagement Optimized Matchmaking" = maximize overall retention and playtime rather than ensuring strictly fair or equal-skill matches (EA) https://web.cs.ucla.edu/~yzsun/papers/WWW17Chen_EOMM.pdf
+matchmaking -- SBMM "Skill-Based Matchmaking" =
 matchmaking -- smurfing
 mechanics
 mechanics -- aggro, tank, taunt
@@ -174,7 +181,6 @@ mechanics -- wave
 mechanics -- world -- biomes
 mechanics -- world -- layers https://terraria.fandom.com/wiki/Layers
 minmax
-MMO -- elements https://www.reddit.com/r/MMORPG/comments/1ezjdeo/if_you_could_transfer_any_element_from_your/
 monetization -- continue
 monetization -- free-to-play (F2P)
 monetization -- freemium, shareware
@@ -184,7 +190,7 @@ monetization -- paywall
 monetization -- perks
 monetization -- unlockables
 monetization -- vanity
-New Game Plus (NG+)
+New Game Plus (NG+) = ??
 NPC
 offline first
 open world
@@ -235,6 +241,7 @@ rating -- Diverse Representations = Which traditionally marginalized groups are 
 rating -- Drinking, Drugs & Smoking = Do characters smoke? Drink? Do drugs? Is the behavior glamorized? What are the consequences of that behavior? Are the characters of legal age?
 rating -- Ease of Play = How simple is it to learn? Are game controls difficult/complicated or intuitive? What kinds of accessibility features are available?
 rating -- Educational Value = Does the title educate kids? If so, is that the intent, or is it incidental? What specifically do kids learn?
+rating -- ESRB "Entertainment Software Rating Board" = the organization that rates the content of video games https://www.esrb.org/
 rating -- Language = Which specific words are used? What's the general frequency of the swearing? What about hate words/name-calling?
 rating -- Positive Messages = What's the overall takeaway? Does the title convey positive lessons/values/responsible behavior? Are there problematic viewpoints/stereotypes that should be called out?
 rating -- Positive Role Models = Are the characters realistic and relatable, or shallow and thinly drawn? Do kid characters act like people you would want real kids to emulate? Are adults present and responsible?
@@ -247,7 +254,6 @@ replay value -- prestige
 replay value -- remorting
 replay value -- speedrunning
 rush
-sandbox
 setting -- legendarium
 setting -- mythopoeia https://en.wikipedia.org/wiki/Mythopoeia
 setting -- worldbuilding https://en.wikipedia.org/wiki/Worldbuilding

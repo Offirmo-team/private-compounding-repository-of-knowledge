@@ -89,6 +89,7 @@
 [ ] https://beincrypto.com/
 [ ] https://blog.labeleven.dev
 [ ] https://brave.com/web3/
+[ ] https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/
 [ ] https://dev.to/100daysofsolana
 [ ] https://github.com/paulmillr
 [ ] https://giveth.io/
@@ -142,7 +143,7 @@ attacks -- seed phrase leak https://gizmodo.com/south-korean-police-lose-seized-
 attacks -- spam tokens = sent to leaked address to pollute and maybe phish
 attacks -- supply chain -- case studies -- @solana/web3.js = https://www.mend.io/blog/the-solana-web3-js-incident-another-wake-up-call-for-supply-chain-security/
 attacks -- supply chain https://cointelegraph.com/explained/what-is-a-supply-chain-attack-in-crypto-and-how-to-prevent-it
-attacks -- transaction malleability (BitCoin) = old vulnerability in Bitcoin that caused the closure of Mt Gox https://en.wikipedia.org/wiki/Transaction_malleability_problem
+attacks -- transaction malleability (BitCoin) = old vulnerability in Bitcoin that caused the closure of Mt Gox https://en.wikipedia .org/wiki/Transaction_malleability_problem https://blog.everstrike.io/mt-gox-repayment-timeline/
 au -- Australian Privacy Foundation https://privacy.org.au/  https://www.smh.com.au/technology/no-warrants-needed-to-access-opal-card-records-20140708-zt02j.html
 au -- https://www.standwithcrypto.org/au
 automated market-making (AMM)
@@ -213,6 +214,7 @@ case studies -- briar = hard to find funding https://briarproject.org/news/2026-
 case study -- privacy https://newsletter.systemdesign.one/p/how-do-airtags-work
 CBDC "Central bank digital currencies" = cryptonite for crypto? (centralized) https://cointelegraph.com/magazine/cbdcs-kryptonite-for-crypto/
 CEX-like -- beware, ex. storing private keys in DB https://x.com/retardmode/status/1991067539539902942
+CGNAT "carrier-grade NAT" = second-layer NAT inside the carrier’s network, where your router’s address is private and translated by the carrier on the way out https://david.alvarezrosa.com/posts/self-hosting-behind-cgnat/
 chain -- native currency = the native currency of a chain, ex. ETH for Ethereum, SOL for Solana
 chains -- &"that matters" = chain that matters. BSC, HyperEVM, Solana, Base, ETH L1, etc. (2025) https://x.com/dwr/status/1976029779783790680
 chains -- EVM-compatible
@@ -763,6 +765,8 @@ superminority -- Nakamoto Coefficient = directly measures the superminority = mi
 superminority -- threshold 1 = 1/3 + 1 of the stake is enough to break the network.
 superminority -- threshold 2 = ⅔ (66.7%) of stake is enough to control the consensus
 superminority = a group of validators that collectively control enough stake to disrupt or halt a blockchain network, without necessarily having enough to control or manipulate it outright
+surveillance -- campus https://fnl.mit.edu/how-we-learned-to-stop-worrying-and-love-campus-surveillance/
+surveillance -- migrants = https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops
 sUSD = USD on Synthetix
 swidge -- bridge
 swidge -- provider

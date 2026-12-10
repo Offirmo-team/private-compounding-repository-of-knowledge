@@ -14,13 +14,13 @@
 		"watch:check:ts": "tsc --noEmit --watch"
 	},
 	"dependencies": {
-		"@monorepo-private/assert": "workspace:*",
-		"@monorepo-private/ts--types--hypermedia": "workspace:*"
+		"@monorepo-private/assert": "workspace:*"
 	},
 	"devDependencies": {
 		"@monorepo-private/config--typescript": "workspace:*",
 		"@monorepo-private/scripts": "workspace:*",
 		"@monorepo-private/ts--types": "workspace:*",
+		"@monorepo-private/ts--types--hypermedia": "workspace:*",
 		"@types/node": "catalog:",
 		"npm-run-all2": "catalog:",
 		"tslib": "catalog:",

@@ -1,7 +1,3 @@
-import type { Meta‿v3, Story‿v3 } from "@storypad/storypad"
-
-import { renderꓽAuthor } from "./web-component--social-links.ts"
-
 // More on how to set up stories at: https://storybook.js.org/docs/writing-stories#default-export
 export default {
 	parameters: {
@@ -19,11 +15,6 @@ export default {
 } satisfies Meta‿v3
 
 /////////////////////////////////////////////////
-
-import { CREATOR as AUTHORⳇCREATOR } from "@monorepo-private/marketing--creator"
-//import { CREATOR as AUTHORⳇPRO } from "@monorepo-private/marketing--pro"
-//import { CREATOR as AUTHORⳇWEB3 } from "@monorepo-private/marketing--web3"
-import type { Creator } from "@monorepo-private/ts--types--hypermedia"
 
 function Component({ author }: { author: Creator }) {
 	return (
@@ -91,15 +82,9 @@ export const MarketingⳇProⵧColorful: Story‿v3 = {
 
 export const MarketingⳇCreator: Story‿v3 = {
 	render: () => {
-		return <Component author={AUTHORⳇCREATOR} />
+		return (<Component author={AUTHORⳇCREATOR} />) as any
 	},
 }
-/*
-export const MarketingⳇWeb3: Story‿v3 = {
-	render: () => {
-		return <Component author={AUTHORⳇWEB3} />
-	},
-}*/
 
 export const AlbertWeandDefault: Story‿v3 = {
 	render: () => `
@@ -199,3 +184,12 @@ export const OffirmoDouble: Story‿v3 = {
 </nav>
 	`,
 }
+
+/////////////////////////////////////////////////
+
+import type { Meta‿v3, Story‿v3 } from "@storypad/storypad"
+
+import { CREATOR as AUTHORⳇCREATOR } from "@monorepo-private/marketing--creator"
+//import { CREATOR as AUTHORⳇPRO } from "@monorepo-private/marketing--pro"
+//import { CREATOR as AUTHORⳇWEB3 } from "@monorepo-private/marketing--web3"
+import type { Creator } from "@monorepo-private/ts--types--hypermedia"

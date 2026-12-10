@@ -21,11 +21,6 @@
 3 -- trilemma https://en.wikipedia.org/wiki/Trilemma
 3 hardest things to say = I was wrong, I need help, I love you -> also 10 https://kristyna.co/mindful-entrepreneurship/10-hardest-things-for-people-to-say
 3 man killers = money, power, sex https://www.artofmanliness.com/character/behavior/3-man-killers-sex/
-3 sectors model -- 1 primary = raw materials
-3 sectors model -- 2 secondary = manufacturing
-3 sectors model -- 3 tertiary = services
-3 sectors model -- 4? quarternary & 5? quinary = r&d and non-profit?
-3 sectors model https://en.wikipedia.org/wiki/Three-sector_model
 3 Strikes and You're Out = Californian law https://lao.ca.gov/analysis_1995/3strikes.html
 3-strike pivot strategy -- Strike 1 = Identify and try to address the issue directly
 3-strike pivot strategy -- Strike 2 = Reassess and Seek Support to resolve the problem
@@ -132,7 +127,6 @@ attention -- marketplace -- The Algorithm = the way that major platforms current
 attention -- marketplace = Netflix, Fortnite, Social media...
 attention -- TikTokification = of the internet
 autism spectrum
-autocracy https://en.wikipedia.org/wiki/Autocracy
 Babbitt = person and especially a business or professional man who conforms unthinkingly to prevailing middle-class standards https://en.wikipedia.org/wiki/Babbitt_(novel)
 bad randomness -- color + single digit = blue & 7
 bad randomness -- tool + color = hammer red
@@ -211,11 +205,9 @@ Byron Katie's "The Work" -- the 4 questions -- 3. How do you react, what happens
 Byron Katie's "The Work" -- the 4 questions -- 4. Who would you be without the thought?
 Byron Katie's "The Work" https://thework.com/
 cadre = should lead, can change the world (cf. "du rôle social de l'officier")
-cancel culture -- ex. of Brendan Eich https://www.spacebar.news/stop-using-brave-browser/
+cancel culture -- example of Brendan Eich https://www.spacebar.news/stop-using-brave-browser/
 cancer = 1 in 8 cancer cases worldwide is caused by infections, study suggests https://www.cbc.ca/lite/story/9.7361622
 cannabis -- Huge study finds no evidence cannabis helps anxiety, depression, or PTSD https://www.sciencedaily.com/releases/2026/03/260319044656.htm
-career -- career limiting (action/move)
-career https://en.wikipedia.org/wiki/List_of_obsolete_occupations
 cargo cult
 cascade -- availability && = a self-reinforcing cycle that creates collective beliefs. An idea will gain traction once it enters the mainstream, which triggers a chain reaction, which causes lots of people to adopt it not because it’s true but because it’s popular.
 cascade -- model = modeling graph transitions, ex. stock market crash, opinions change https://en.wikipedia.org/wiki/Global_cascades_model
@@ -298,9 +290,6 @@ convex output = the smartest people can be an order of magnitude more productive
 convex output curve = better than linear = more effort/rsrc -> much more results
 Copernican principle = humans are not privileged observers of the universe "The more we learn about astronomy, the less it seems that earth is special. It’s a small part of the universe, and each human is a small part of the earth. We are all spinning through the solar system — nowhere near the beginning or end of time." https://en.wikipedia.org/wiki/Copernican_principle
 correlation is not causation = +++ https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation
-corruption -- 2025 Qatar gifting AirForce 1 https://www.theguardian.com/us-news/2025/may/11/trump-accept-luxury-plane-gift-qatar
-corruption -- political -- revolving door = situation where legislators, regulators, or personnel in the public sector moves to a similar position in the private sector, where many work in fields related to lobbying https://en.wikipedia.org/wiki/Revolving_door_(politics)
-corruption -- political https://en.wikipedia.org/wiki/Political_corruption
 cosmological models
 cosmological models -- alternative -- Janus = Jean-Pierre Petit's bimetric model with negative masses, fringe https://januscosmologicalmodel.com/
 cosmological models -- alternative -- Quantised Inertia = Mike McCulloch's theory deriving inertia from Unruh radiation, to replace dark matter, fringe https://physicsfromtheedge.blogspot.com/2024/11/a-potted-history-of-qi.html
@@ -314,6 +303,7 @@ counterfactuals -- useful if stimulating, not if regret = may evoke deleterious 
 counterfactuals = contrary to the actual facts. can be a tool for learning, problem-solving, and managing emotions https://www.sciencedirect.com/science/article/abs/pii/S0065260117300187
 courses après le repas
 creatine https://dynomight.net/creatine/
+entrapment = (bad) a practice in which a law enforcement agent or an agent of the state induces a person to commit a crime that the person would have otherwise been unlikely or unwilling to commit https://en.wikipedia.org/wiki/Entrapment
 creative process
 creativity -- begins at the edge = Change starts away from the spotlight. Then, it moves towards the center. That’s why the most interesting ideas at a conference never come from the main stage. They come from the hallways and the bar after sunset
 creativity -- constraints as an enabler for creativity = help us collapse the search space, and figure out innovative solutions to problems https://jordanlord.co.uk/blog/3-constraints/
@@ -337,7 +327,6 @@ culture -- differences -- https://www.youtube.com/watch?v=vi8pyS076a8
 culture -- Hofstede’s Dimensions http://www.na-businesspress.com/ajm/bergieleb_web12_1_.pdf
 culture -- itadakimasu = https://thetokyohermit.substack.com/p/itadakimasu-a-word-you-say-to-the
 culture -- taijin kyofusho = specific type of social anxiety, occurring primarily in Japanese culture, is called taijin kyofusho. Taijin kyofusho is characterized by an intense fear that one's body parts or functions displease, embarrass or are offensive to others. https://pubmed.ncbi.nlm.nih.gov/21911434/
-Current Population Survey (USA) https://www.bls.gov/opub/mlr/2018/article/the-current-population-survey-tracking-unemployment.htm
 curses -- curse of knowledge = person having a specialized knowledge assumse that other share in that k https://en.wikipedia.org/wiki/Curse_of_knowledge
 curses -- resource curse -- Dutch disease = a resource export boom strengthens the currency, hurting other export sectors (manufacturing) https://en.wikipedia.org/wiki/Dutch_disease
 curses -- resource curse = the paradox of plenty: Countries with an abundance of natural resources such as diamonds and fossil fuels tend to have less economic growth and worse development than countries with fewer natural resources https://en.wikipedia.org/wiki/Resource_curse
@@ -698,7 +687,6 @@ HIV epidemic https://www.datawrapper.de/blog/hiv-aids-epidemic-history
 Hock Principle = Simple, clear purpose and principles give rise to complex and intelligent behavior. Complex rules and regulations give rise to simple and stupid behavior.
 Hofstede's cultural dimensions theory = effects of a society's culture on the values of its members, and how these values relate to behavior https://en.wikipedia.org/wiki/Hofstede%27s_cultural_dimensions_theory
 holier-than-thou
-Holodomor = Soviet man-made famine in Ukraine, 1932–33, millions dead https://en.wikipedia.org/wiki/Holodomor
 hope -- trust in others = “On this day, I would like all of us to hope anew,” Pope Francis had written. “To revive our trust in others … for all of us are children of God.”
 hope = is it worth fighting? drowning rats experiment https://worldofwork.io/2019/07/drowning-rats-psychology-experiments/
 hopium
@@ -798,10 +786,17 @@ Jack Welch A/B/C players -- C = nonproducers, likely to "enervate" rather than "
 Jack Welch A/B/C players https://en.wikipedia.org/wiki/Vitality_curve#Ratings
 jaded by the status quo = outsiders = Sometimes you need folks who have a “beginner’s mind” when looking at a problem and haven’t been jaded by the status quo https://speedrun.substack.com/p/sr005-apps-reviewed-the-3-signals-that-get-startups-in
 job -- "only 4 jobs" = DPS, tank, healer, rogue https://x.com/chintanzalani/status/2038026663867330850
+job -- 1930 prediction of 15h/w ? = underestimated the elasticity of human wants https://www.citadelsecurities.com/news-and-insights/2026-global-intelligence-crisis/
 job -- anticipate the layoff = https://www.linkedin.com/posts/ken-schonberg-5270053_prepare-before-you-need-to-a-layoff-may-activity-7467379188560408576-YhrW
 job -- as creation = startup spirit, agency, disagreements
 job -- as extraction = (from the company) just trying to extract value from a company, it’s really important that people don’t dislike you https://blog.staysaasy.com/p/high-amplitude-disagreeableness
 job -- being glue https://read.zerosevzero.com/p/the-glue-held
+job -- bullshit jobs -- Box Tickers = People employed to allow an organization to claim it is doing something useful when it actually isn't (e.g., corporate compliance officers generating unread reports, or survey coordinators).
+job -- bullshit jobs -- Duct Tapers = Employees who exist only to temporarily fix problems caused by organizational negligence or bad management that should be fixed permanently (e.g., programmers patching broken legacy code that leadership refuses to replace, or airline desk agents whose sole job is apologizing for chronically delayed flights).
+job -- bullshit jobs -- Flunkies = Roles that exist solely to make someone else look or feel important (e.g., corporate receptionists in buildings that rarely get visitors, or superfluous executive assistants).
+job -- bullshit jobs -- Goons = Roles with an aggressive or manipulative element that only exist because other organizations employ them too (e.g., corporate lobbyists, PR specialists, telemarketers, and aggressive corporate lawyers).
+job -- bullshit jobs -- Taskmasters = Unnecessary superiors who create busywork for subordinates who do not need supervision, or who oversee the creation and delegation of bullshit tasks to others.
+job -- bullshit jobs = A Theory, Graeber defines a bullshit job as paid employment that is so completely pointless, unnecessary, or pernicious that even the employee cannot secretly justify its existence—though they must pretend otherwise. He classifies them into five types:
 job -- hugging = staying in a job one is unhappy with, out of fear of a bad job market https://ia.acs.org.au/article/2026/unhappy-workers-stay-put-in--job-hugging--trend.html
 job -- keep interviewing, even if employed = keep an ear to the ground. Keep that resume updated. Keep applying for those positions. When you bomb an interview while you're gainfully employed, the only thing lost is a little bit of time and effort. You might also learn something from the experience. https://www.reddit.com/r/ExperiencedDevs/comments/1sqtvxz/you_should_really_consider_interviewing_even/
 job -- O-ring vs. foolproof -- foolproof jobs = jobs characterized by diminishing returns to labor
@@ -810,9 +805,8 @@ job -- O-ring vs. foolproof https://en.wikipedia.org/wiki/O-ring_theory_of_econo
 job -- PIP -- prevention = make it easy to receive feedback, especially constructive feedback
 job -- PIP = https://www.reddit.com/r/csMajors/comments/1et7miz/what_you_need_to_know_about_performance/ https://www.businessinsider.com/pip-what-to-do-hr-exec-apply-job-2024-6
 job -- readiness
+job -- woman = case study https://www.linkedin.com/in/anita-brand/
 job -- you want to work for people who believe in you = critical for career success: you need someone who is unfailingly supportive of you, whether that's a friend, mentor, or manager
-jobs -- 1930 prediction of 15h/w ? = underestimated the elasticity of human wants https://www.citadelsecurities.com/news-and-insights/2026-global-intelligence-crisis/
-jobs -- woman = case study https://www.linkedin.com/in/anita-brand/
 Johari window = 2×2 of self-knowledge: known/unknown to self × known/unknown to others (open, blind, hidden, unknown) https://en.wikipedia.org/wiki/Johari_window
 joie de l’effort = "Satisfaction lies in the effort, not in the attainment" Gandhi
 joie du don
@@ -947,11 +941,13 @@ life -- happiness -- Stockdale = believe you will prevail in the end and turn th
 life -- high economic connectedness = https://julienreszka.com/blog/your-key-to-success-isn-t-more-luck-or-hard-work/
 life -- le petit pecheur
 life -- lines of life = most common to rarest: criticize > gossip > get involved > encourage > help
+life -- micromorts = a one-in-a-million chance of dying. Driving 1,000 km in Britain carries about one micromort, as does about seven hours of life for an average 30-year-old American. https://hugo0.com/micromorts/
 life -- my steak is too juicy and my lobster is too buttery
 life -- NPC = "such NPCs" https://boingboing.net/2024/08/14/theyre-such-npcs-why-elon-musk-thinks-youre-not-real.html
 life -- NPC = "watching life pass you by while doomscrolling on your phone" https://signalundefied.bearblog.dev/i-wanna-live-an-npc-life/
 life -- old people smell = https://www.theguardian.com/wellness/2026/sep/03/old-person-smell
 life -- reach one's full potential = "The will to win, the desire to succeed, the urge to reach your full potential … these are the keys that will unlock the door to personal excellence."
+life -- risk -- perspective = https://www.nytimes.com/2020/05/22/well/live/putting-the-risk-of-covid-19-in-perspective.html
 life -- stages -- 20+ boomerang = young adults moving back in with their parents https://en.wikipedia.org/wiki/Boomerang_Generation
 life -- stages -- 40+ sandwich = caring for both one's children and aging parents https://en.wikipedia.org/wiki/Sandwich_generation
 life -- stressors = depression, anxiety, burnout, suicidality, hopelessness, lethargy, anhedonia, feeling flat, worry, and the like are all different flavours of the same phenomena: the negative human response to internal or external stressors https://drericlevi.pages.dev/the-darker-side-of-being-a-doctor/
@@ -1432,6 +1428,14 @@ regulatory -- crackdown
 regulatory -- focus
 rejection sensitivity https://teachyourkids.substack.com/p/rejection-sensitivity-in-gifted-and
 relationship -- divorce -- litigation = https://www.dailyjournal.com/article/391828-7-deadly-sins-a-framework-for-family-law
+relationship -- Gottman
+relationship -- Gottman -- 4 horsemen -- Contempt = Communicating superiority or disgust — eye-rolling, sarcasm, mockery. Gottman considers contempt the single most dangerous relationship behavior, predicting not just divorce but also partners' rates of physical illness (Gottman & Levenson, 1992).
+relationship -- Gottman -- 4 horsemen -- Criticism = Attacking a partner's character rather than addressing a specific behavior. "You always leave a mess; you're so inconsiderate" rather than "I feel stressed when the kitchen is messy."
+relationship -- Gottman -- 4 horsemen -- Defensiveness = Responding to concerns with counter-complaints or victim posturing rather than taking any responsibility. "Well, you're not perfect either."
+relationship -- Gottman -- 4 horsemen -- Stonewalling = Emotional and communicative withdrawal — the classic "silent treatment" or emotional shutdown. Physiological monitoring reveals that stonewalling is often a response to emotional flooding rather than deliberate cruelty, but its effect on the relationship is corrosive.
+relationship -- Gottman -- 4 horsemen = https://www.simplypsychology.com/articles/relationship-satisfaction-predictors
+relationship -- Gottman -- 5:1 ratio = five positive interactions for every negative one https://scan.psychologieetserenite.com/en/blog/the-one-number-that-predicts-relationship-success
+relationship -- responsiveness = the degree to which a person feels their partner understands, validates, and genuinely cares for them https://www.simplypsychology.com/articles/relationship-satisfaction-predictors
 relationships -- 4 questions to test the strength https://www.today.com/health/behavior/4-questions-test-relationship-strength-rcna202125
 relationships -- how to Avoid Falling in Love with a Jerk: The Foolproof Way to Follow Your Heart Without Losing Your Mind
 relationships -- love at first sight = a “fantasy” that can clash with the reality of day-to-day life
@@ -1860,6 +1864,8 @@ work -- anger = don't https://www.seangoedecke.com/you-should-never-be-angry-at-
 work -- blue & white collar = https://ptrbrynt.com/posts/were-we-blue-collar-workers-all-along
 work -- bullshit jobs = https://aworkinglibrary.com/reading/bullshit-jobs
 work -- busy work https://en.wikipedia.org/wiki/Busy_work
+work -- career -- career limiting (action/move)
+work -- career https://en.wikipedia.org/wiki/List_of_obsolete_occupations
 work -- career lottery https://notnottalmud.substack.com/p/the-lottery-of-career-success-or
 work -- corporate slave (but also never achieving anything?)
 work -- ghostworking = looking busy in the office with strictly performative behaviors like carrying prop notebooks, scheduling fake meetings or typing random words https://www.linkedin.com/news/story/the-ghostworking-trend-explained-7359850/

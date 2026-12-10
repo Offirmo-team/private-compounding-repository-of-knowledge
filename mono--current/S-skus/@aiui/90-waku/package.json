@@ -1,0 +1,44 @@
+{
+	"name": "@aiui/waku",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"sideEffects": true,
+	"exports": {
+		".": "./module/src/pages/index.tsx"
+	},
+	"scripts": {
+		"_clean--pkg": "monorepo-script--clean-package …cache …dist",
+		"_start:waku__dev": "waku dev",
+		"build": "run-s build--vite",
+		"build--vite": "vite build",
+		"check": "run-s check:ts",
+		"check:ts": "echo \"@aiui/waku\" && tsc --noEmit",
+		"clean": "npm-run-all2 _clean--pkg",
+		"dev": "run-s clean watch:check:ts",
+		"start": "npm-run-all2 clean --parallel _start:main--vite",
+		"watch:check:ts": "tsc --noEmit --watch"
+	},
+	"dependencies": {
+		"@monorepo-private/assert": "workspace:*",
+		"@monorepo-private/css--framework": "workspace:*",
+		"hono": "catalog:",
+		"react": "catalog:",
+		"react-dom": "catalog:",
+		"tslib": "catalog:",
+		"waku": "catalog:"
+	},
+	"devDependencies": {
+		"@monorepo-private/config--typescript": "workspace:*",
+		"@monorepo-private/engine--browser--types": "workspace:*",
+		"@monorepo-private/scripts": "workspace:*",
+		"@monorepo-private/vite--config--default": "workspace:*",
+		"@types/node": "catalog:",
+		"@types/react": "catalog:",
+		"npm-run-all2": "catalog:",
+		"typescript": "catalog:",
+		"vite": "catalog:",
+		"vitest": "catalog:"
+	},
+	"// @infinite-monorepo/plugin--pm--package-json": "auto generated some content in this file"
+}

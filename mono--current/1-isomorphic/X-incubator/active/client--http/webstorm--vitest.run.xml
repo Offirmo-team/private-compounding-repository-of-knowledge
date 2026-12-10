@@ -1,8 +1,8 @@
 <component name="ProjectRunConfigurationManager">
-	<configuration default="false" name="@monorepo-private/http-client -- vitest" type="JavaScriptTestRunnerVitest">
+	<configuration default="false" name="@monorepo-private/client--http -- vitest" type="JavaScriptTestRunnerVitest">
 		<node-interpreter value="project" />
-		<vitest-package value="$PROJECT_DIR$/1-isomorphic/X-incubator/active/http-client/node_modules/vitest/" />
-		<working-dir value="$PROJECT_DIR$/1-isomorphic/X-incubator/active/http-client/" />
+		<vitest-package value="$PROJECT_DIR$/1-isomorphic/X-incubator/active/client--http/node_modules/vitest/" />
+		<working-dir value="$PROJECT_DIR$/1-isomorphic/X-incubator/active/client--http/" />
 		<vitest-options value="--dir module --exclude **/~~*/**" />
 		<envs />
 		<scope-kind value="ALL" />

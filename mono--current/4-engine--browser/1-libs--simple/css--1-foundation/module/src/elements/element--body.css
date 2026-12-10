@@ -3,7 +3,7 @@ body {
 	 * (Of course full-viewport webapps will need to cancel those default styles)
 	 */
 	max-width: var(--o⋄content-recommended-width);
-	margin: 0 max(1ch, (100vw - var(--o⋄content-recommended-width)) /2); /* intelligent centering with a minimum margin for small screens */
+	margin: 0 max(1ch, (100vw - var(--o⋄content-recommended-width)) / 2); /* intelligent centering with a minimum margin for small screens */
 
 	/* no padding needed since space is provided by this various margins:
 	 * vertical: content blocks have their own margins, ex. headers, paragraphs...

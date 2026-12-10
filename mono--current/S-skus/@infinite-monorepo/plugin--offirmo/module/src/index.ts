@@ -20,6 +20,7 @@ export const PLUGIN: Plugin = {
 		state.pkg_infos_resolver.declareꓽversion_override("typescript", "^6") // need to switch away from parse-ts-import
 		state.pkg_infos_resolver.declareꓽversion_override("@tsparticles/engine", "4.5.4") // possible takeover after this one https://npmx.dev/package/@tsparticles/engine
 		state.pkg_infos_resolver.declareꓽversion_override("@tsparticles/basic", "4.5.4") // sibling
+		state.pkg_infos_resolver.declareꓽversion_override("waku", "1.0.0-rc.6") // no v1 yet
 
 		return state
 	},

@@ -1,4 +1,5 @@
 export * from "./types.ts"
+export * from "./guard.ts"
 export * from "./selectors.ts"
 
 // for convenience

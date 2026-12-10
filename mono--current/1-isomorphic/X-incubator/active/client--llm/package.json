@@ -1,0 +1,31 @@
+{
+	"name": "@monorepo-private/client--llm",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"sideEffects": false,
+	"scripts": {
+		"_check": "run-s check:ts",
+		"check:ts": "echo \"@monorepo-private/client--llm\" && tsc --noEmit",
+		"dev": "run-s  watch:check:ts",
+		"sandbox": "node --env-file-if-exists=.env.local --localstorage-file=.node-ls.local ./module/##sandbox/openai--creds.ts",
+		"watch:check:ts": "tsc --noEmit --watch"
+	},
+	"dependencies": {
+		"@monorepo-private/assert": "workspace:*"
+	},
+	"devDependencies": {
+		"@monorepo-private/config--typescript": "workspace:*",
+		"@monorepo-private/scripts": "workspace:*",
+		"@types/node": "catalog:",
+		"npm-run-all2": "catalog:",
+		"openai": "catalog:",
+		"tslib": "catalog:",
+		"typescript": "catalog:",
+		"vitest": "catalog:"
+	},
+	"peerDependencies": {
+		"tslib": "catalog:"
+	},
+	"// @infinite-monorepo/plugin--pm--package-json": "auto generated some content in this file"
+}

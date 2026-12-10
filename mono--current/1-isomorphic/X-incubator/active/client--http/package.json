@@ -1,5 +1,5 @@
 {
-	"name": "@monorepo-private/http-client",
+	"name": "@monorepo-private/client--http",
 	"version": "0.0.1",
 	"private": true,
 	"type": "module",
@@ -9,7 +9,7 @@
 	},
 	"scripts": {
 		"_check": "run-s check:ts check:unit-tests",
-		"check:ts": "echo \"@monorepo-private/http-client\" && tsc --noEmit",
+		"check:ts": "echo \"@monorepo-private/client--http\" && tsc --noEmit",
 		"check:unit-tests": "run-s test",
 		"dev": "run-s  watch:check:ts",
 		"test": "run-s test--vitest",

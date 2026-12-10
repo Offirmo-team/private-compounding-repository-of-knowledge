@@ -1,0 +1,1 @@
+- https://blog.glyph.im/2026/09/serious-ai-product.html
