@@ -79,11 +79,11 @@ cryptography -- MAC/MIC = a short piece of information used for authenticating a
 cryptography -- salting https://en.wikipedia.org/wiki/Salt_(cryptography)
 cryptography -- SHA "Secure Cryptographic Hashing"
 cryptography -- using cryptography doesn't mean you're secure (attackers will look for a weaker link)
-CVE "Common Vulnerabilities and Exposures" = a catalog of publicly disclosed vulnerabilities and exposures. Each CVE includes a unique identifier, summary, associated metadata like the Common Weakness Enumeration (CWE) and Common Platform Enumeration (CPE), and a severity score that can range from None to Critical. The format of a CVE ID consists of a fixed prefix, the year of the disclosure and an arbitrary sequence number ​​like CVE-2017-0144. Memorable names such as "EternalBlue"  (CVE-2017-0144)  are often associated with high-profile exploits to enhance recall. https://blog.cloudflare.com/vulnerability-transparency-strengthening-security-through-responsible/#what-is-a-cve
+CVE "Common Vulnerabilities and Exposures" = a catalog of publicly disclosed vulnerabilities and exposures. Each CVE includes a unique identifier, summary, associated metadata like the Common Weakness Enumeration (CWE) and Common Platform Enumeration (CPE), and a severity score that can range from None to Critical. The format of a CVE ID consists of a fixed prefix, the year of the disclosure and an arbitrary sequence number like CVE-2017-0144. Memorable names such as "EternalBlue"  (CVE-2017-0144)  are often associated with high-profile exploits to enhance recall. https://blog.cloudflare.com/vulnerability-transparency-strengthening-security-through-responsible/#what-is-a-cve
 CVE -- CNA "CVE Numbering Authority" = an authorized party that  can assign CVE identifiers for vulnerabilities discovered within its products and ecosystems https://blog.cloudflare.com/vulnerability-transparency-strengthening-security-through-responsible/#what-is-a-cna
 CWE "Common Weakness Enumeration" = a community-developed list of common software and hardware weakness types that could have security ramifications https://cwe.mitre.org/about/new_to_cwe.html
 Cybersecurity Assessment Tool (CAT) https://cybercat.tools/#assessment
-cybervolunteer https://www.cisa.gov/audiences/high-risk-communities/cybervolunteerresourcecenter
+cyber volunteer https://www.cisa.gov/audiences/high-risk-communities/cybervolunteerresourcecenter
 dark web https://www.group-ib.com/blog/dark-web-fraud/
 DDoS -- interstitial challenge = https://developers.cloudflare.com/cloudflare-challenges/challenge-types/challenge-pages/
 DDoS -- report http://www.ddosreport.com

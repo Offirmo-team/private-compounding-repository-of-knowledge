@@ -569,6 +569,7 @@ functional programming
 GAFAM "Google, Amazon, Facebook, Apple, Microsoft"
 GAFAM -- "megacap companies"
 GAFAM -- Amazon https://www.vanityfair.com/news/story/inside-amazon-business-practices
+garbage collection -- when the missile blow up = https://bgslabs.org/blog/why-are-we-using-markdown/
 garbage collector
 general dependency injection and inversion of control problem
 geohash = compact representations of latitude and longitude https://en.wikipedia.org/wiki/Geohash
@@ -1269,6 +1270,7 @@ User Generated Content (UGC)
 UX "User Experience" = see dedicated file
 vaporware
 variables pointer / natives
+vendor lock-in = a scourge of software
 vendoring https://htmx.org/essays/vendoring/
 versioning -- outdated -- ecosystem drift https://nodejs.org/en/eol
 versioning -- outdated -- EOL "End-Of-Life" = no longer receive updates, including security patches https://nodejs.org/en/eol

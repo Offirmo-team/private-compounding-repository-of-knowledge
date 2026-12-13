@@ -2,11 +2,21 @@ $TTL 3600
 @	IN SOA dns104.ovh.net. tech.ovh.net. (2094996141 86400 3600 3600000 60)
         IN NS     dns104.ovh.net.
         IN NS     ns104.ovh.net.
+
+; ####### Email
         IN MX     1 mx1.mail.ovh.net.
         IN MX     5 mx2.mail.ovh.net.
         IN MX     100 mx3.mail.ovh.net.
+
+; root domain
         IN A     213.186.33.5
         IN TXT     "v=spf1 include:mx.ovh.com -all"
         IN TXT     "1|www.offirmo.ovh"
 www        IN A     213.186.33.5
 www        IN TXT     "3|welcome"
+
+; ####### Verifications
+; Github Org verified domain (no one else can publish GitHub pages on this domain)
+; https://github.com/organizations/offirmo-dot-ovh/settings/pages
+; https://docs.github.com/en/organizations/managing-organization-settings/verifying-or-approving-a-domain-for-your-organization
+_github-pages-challenge-offirmo-dot-ovh        IN TXT     "61a80b615ea8b372614b4986ff8c38"
