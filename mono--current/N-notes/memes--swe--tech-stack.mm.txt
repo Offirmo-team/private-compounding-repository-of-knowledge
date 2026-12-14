@@ -1,6 +1,7 @@
 2024-02 https://cep.dev/posts/every-infrastructure-decision-i-endorse-or-regret-after-4-years-running-infrastructure-at-a-startup/
 2024-11 https://vercel.com/blog/how-we-built-the-v0-ios-app
 2026-02 https://cpojer.net/posts/fastest-frontend-tooling
+? https://openbindings.com/
 [ ] +++ Technology Radar https://www.thoughtworks.com/en-us/radar https://www.thoughtworks.com/en-us/radar/tools
 [ ] example of stack 2026/11 https://shipfa.st/
 [ ] https://blog.cloudflare.com/voidzero-joins-cloudflare/

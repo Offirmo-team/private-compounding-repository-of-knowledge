@@ -245,3 +245,12 @@ alias  mono.@web-property-outfitter.generator--html--snippets='cd "$MONOREPO_ROO
 alias  mono.@web-property-outfitter.generator--svg='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@web-property-outfitter/35-generator--svg/; tabset --badge "@web-property-outfitter/generator--svg"'
 alias  mono.@web-property-outfitter.generator--website-entry-points='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@web-property-outfitter/40-generator--website-entry-points/; tabset --badge "@web-property-outfitter/generator--website-entry-points"'
 alias  mono.@web-property-outfitter.bin='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@web-property-outfitter/50-bin/; tabset --badge "@web-property-outfitter/bin"'
+
+### S-skus/@wp--offirmo.ovh/
+alias  mono.@wp--offirmo.ovh.subdomain--tbrpg.offirmo.ovh='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--offirmo.ovh/subdomain--tbrpg.offirmo.ovh/; tabset --badge "@wp--offirmo.ovh/subdomain--tbrpg.offirmo.ovh"'
+alias  mono.@wp--offirmo.ovh.subdomain--www.offirmo.ovh='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--offirmo.ovh/subdomain--www.offirmo.ovh/; tabset --badge "@wp--offirmo.ovh/subdomain--www.offirmo.ovh"'
+
+### S-skus/@wp--online-adventur.es/
+alias  mono.@wp--online-adventur.es.marketing='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--online-adventur.es/50-marketing/; tabset --badge "@wp--online-adventur.es/marketing"'
+alias  mono.@wp--online-adventur.es.web-property='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--online-adventur.es/80-web-property/; tabset --badge "@wp--online-adventur.es/web-property"'
+alias  mono.@wp--online-adventur.es.final--web-app='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--online-adventur.es/90-final--web-app/; tabset --badge "@wp--online-adventur.es/final--web-app"'

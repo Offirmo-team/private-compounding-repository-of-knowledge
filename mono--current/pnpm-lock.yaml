@@ -8458,6 +8458,230 @@ importers:
         specifier: 'catalog:'
         version: 5.1.2(@types/node@26.6.11)(vite@8.4.2)
 
+  S-skus/@wp--offirmo.ovh/subdomain--tbrpg.offirmo.ovh:
+    dependencies:
+      '@monorepo-private/assert':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/0-assert
+    devDependencies:
+      '@monorepo-private/config--typescript':
+        specifier: workspace:*
+        version: link:../../../0-meta/config--typescript
+      '@monorepo-private/scripts':
+        specifier: workspace:*
+        version: link:../../../0-meta/scripts
+      '@types/node':
+        specifier: 'catalog:'
+        version: 26.6.11
+      npm-run-all2:
+        specifier: 'catalog:'
+        version: 9.1.0
+      tslib:
+        specifier: 'catalog:'
+        version: 2.9.1
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.2(@types/node@26.6.11)(vite@8.4.2)
+
+  S-skus/@wp--offirmo.ovh/subdomain--www.offirmo.ovh:
+    dependencies:
+      '@monorepo-private/assert':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/0-assert
+      '@monorepo-private/marketing--creator':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/marketing--creator
+    devDependencies:
+      '@monorepo-private/config--typescript':
+        specifier: workspace:*
+        version: link:../../../0-meta/config--typescript
+      '@monorepo-private/fs--parent':
+        specifier: workspace:*
+        version: link:../../../3-engine--node/1-libs--simple/fs--parent
+      '@monorepo-private/scripts':
+        specifier: workspace:*
+        version: link:../../../0-meta/scripts
+      '@monorepo-private/spawn-correctly':
+        specifier: workspace:*
+        version: link:../../../3-engine--node/1-libs--simple/spawn-correctly
+      '@monorepo-private/timestamps':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/1-timestamps
+      '@monorepo-private/ts--types':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/1-ts--types
+      '@types/node':
+        specifier: 'catalog:'
+        version: 26.6.11
+      '@web-property-outfitter/generator--website-entry-points':
+        specifier: workspace:*
+        version: link:../../@web-property-outfitter/40-generator--website-entry-points
+      '@web-property-outfitter/input':
+        specifier: workspace:*
+        version: link:../../@web-property-outfitter/10-input
+      npm-run-all2:
+        specifier: 'catalog:'
+        version: 9.1.0
+      tslib:
+        specifier: 'catalog:'
+        version: 2.9.1
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.2(@types/node@26.6.11)(vite@8.4.2)
+
+  S-skus/@wp--online-adventur.es/50-marketing:
+    dependencies:
+      '@monorepo-private/assert':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/0-assert
+      '@monorepo-private/marketing--creator':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/marketing--creator
+    devDependencies:
+      '@monorepo-private/config--typescript':
+        specifier: workspace:*
+        version: link:../../../0-meta/config--typescript
+      '@monorepo-private/scripts':
+        specifier: workspace:*
+        version: link:../../../0-meta/scripts
+      '@monorepo-private/ts--types--hypermedia':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/ts--types--hypermedia
+      '@types/node':
+        specifier: 'catalog:'
+        version: 26.6.11
+      '@web-property-outfitter/input':
+        specifier: workspace:*
+        version: link:../../@web-property-outfitter/10-input
+      npm-run-all2:
+        specifier: 'catalog:'
+        version: 9.1.0
+      tslib:
+        specifier: 'catalog:'
+        version: 2.9.1
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.2(@types/node@26.6.11)(vite@8.4.2)
+
+  S-skus/@wp--online-adventur.es/80-web-property:
+    dependencies:
+      '@monorepo-private/assert':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/0-assert
+      '@tracer-bullet--web-app/marketing':
+        specifier: workspace:*
+        version: link:../../@tracer-bullet--web-app/50-marketing
+    devDependencies:
+      '@monorepo-private/config--typescript':
+        specifier: workspace:*
+        version: link:../../../0-meta/config--typescript
+      '@monorepo-private/fs--parent':
+        specifier: workspace:*
+        version: link:../../../3-engine--node/1-libs--simple/fs--parent
+      '@monorepo-private/scripts':
+        specifier: workspace:*
+        version: link:../../../0-meta/scripts
+      '@monorepo-private/spawn-correctly':
+        specifier: workspace:*
+        version: link:../../../3-engine--node/1-libs--simple/spawn-correctly
+      '@monorepo-private/timestamps':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/1-timestamps
+      '@monorepo-private/ts--types':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/1-ts--types
+      '@types/node':
+        specifier: 'catalog:'
+        version: 26.6.11
+      '@web-property-outfitter/generator--website-entry-points':
+        specifier: workspace:*
+        version: link:../../@web-property-outfitter/40-generator--website-entry-points
+      '@web-property-outfitter/input':
+        specifier: workspace:*
+        version: link:../../@web-property-outfitter/10-input
+      npm-run-all2:
+        specifier: 'catalog:'
+        version: 9.1.0
+      tslib:
+        specifier: 'catalog:'
+        version: 2.9.1
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.2(@types/node@26.6.11)(vite@8.4.2)
+
+  S-skus/@wp--online-adventur.es/90-final--web-app:
+    dependencies:
+      '@monorepo-private/assert':
+        specifier: workspace:*
+        version: link:../../../1-isomorphic/1-libs--simple/0-assert
+      '@monorepo-private/css--framework':
+        specifier: workspace:*
+        version: link:../../../4-engine--browser/1-libs--simple/css--2-framework
+      '@tracer-bullet--web-app/web-core':
+        specifier: workspace:*
+        version: link:../../@tracer-bullet--web-app/70-web-core
+      '@tracer-bullet--web-app/web-property':
+        specifier: workspace:*
+        version: link:../../@tracer-bullet--web-app/80-web-property
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+      react-dom:
+        specifier: 'catalog:'
+        version: 19.3.1(react@19.3.1)
+      tslib:
+        specifier: 'catalog:'
+        version: 2.9.1
+    devDependencies:
+      '@monorepo-private/config--typescript':
+        specifier: workspace:*
+        version: link:../../../0-meta/config--typescript
+      '@monorepo-private/engine--browser--types':
+        specifier: workspace:*
+        version: link:../../../4-engine--browser/0-dev-tools/engine--browser--types
+      '@monorepo-private/scripts':
+        specifier: workspace:*
+        version: link:../../../0-meta/scripts
+      '@monorepo-private/vite--config--default':
+        specifier: workspace:*
+        version: link:../../../4-engine--browser/0-dev-tools/vite--config--default
+      '@types/node':
+        specifier: 'catalog:'
+        version: 26.6.11
+      '@types/react':
+        specifier: 'catalog:'
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: 'catalog:'
+        version: 19.3.0(@types/react@19.3.3)
+      '@web-property-outfitter/bin':
+        specifier: workspace:*
+        version: link:../../@web-property-outfitter/50-bin
+      npm-run-all2:
+        specifier: 'catalog:'
+        version: 9.1.0
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+      vite:
+        specifier: 'catalog:'
+        version: 8.4.2(@types/node@26.6.11)(yaml@2.9.1)
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.2(@types/node@26.6.11)(vite@8.4.2)
+
 packages:
 
   '@babel/runtime@7.29.17':

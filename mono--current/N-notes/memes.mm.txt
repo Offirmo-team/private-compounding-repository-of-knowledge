@@ -303,7 +303,6 @@ counterfactuals -- useful if stimulating, not if regret = may evoke deleterious 
 counterfactuals = contrary to the actual facts. can be a tool for learning, problem-solving, and managing emotions https://www.sciencedirect.com/science/article/abs/pii/S0065260117300187
 courses après le repas
 creatine https://dynomight.net/creatine/
-entrapment = (bad) a practice in which a law enforcement agent or an agent of the state induces a person to commit a crime that the person would have otherwise been unlikely or unwilling to commit https://en.wikipedia.org/wiki/Entrapment
 creative process
 creativity -- begins at the edge = Change starts away from the spotlight. Then, it moves towards the center. That’s why the most interesting ideas at a conference never come from the main stage. They come from the hallways and the bar after sunset
 creativity -- constraints as an enabler for creativity = help us collapse the search space, and figure out innovative solutions to problems https://jordanlord.co.uk/blog/3-constraints/
@@ -472,6 +471,7 @@ emotions -- hot = anger, irritation, disgust
 employees exchange skills and time for money
 Energy distortion field = If you meet with them when you’re tired and defeated, you leave the room ready to run a marathon on a treadmill with max incline https://x.com/george__mack/status/1726164596019359840?lang=en
 English
+entrapment = (bad) a practice in which a law enforcement agent or an agent of the state induces a person to commit a crime that the person would have otherwise been unlikely or unwilling to commit https://en.wikipedia.org/wiki/Entrapment
 entrepreneurship -- billing -- free day https://blog.jpl-consulting.com/2011/05/the-free-day/
 entrepreneurship -- billing -- hourly rate vs fixed price
 envy -- "I wish people could see how ugly it is to be envious, and how obvious it is to those around you when that's what's happening" = (from narcissist dishonest) https://www.sandofsky.com/lambda-school/
@@ -714,6 +714,8 @@ ideas -- structuring -- "Pyramid Principle" = lead with the answer, then grouped
 identity -- "I’d tied my identity and reputation to hard work"
 idées = (no natural upper bound) ne s'usent que si l'on ne s'en sert pas (contre intuitif) https://en.wikipedia.org/wiki/Lindy_effect#History
 If I can't have it, neither can you = (crab mentality / panier de crabes) mindset of people who try to prevent others from gaining a favorable position, even if attaining such position would not directly impact those trying to stop them. It is usually summarized with the phrase: "If I can't have it, neither can you" https://en.wikipedia.org/wiki/Crab_mentality
+if not now, then when?
+if not us, then who?
 If people would just = Bad systems punish everyone for what a few might do, Good systems don't rely on goodwill but the people who were going to behave anyway barely even notice them https://herman.bearblog.dev/if-people-would-just/
 if you can’t explain something in simple terms, you don’t understand it https://kottke.org/17/06/if-you-cant-explain-something-in-simple-terms-you-dont-understand-it
 if you grow as a frog, you become a shinier, jump higher frog. But you need a kiss from the princess to become you. a core deep in oneself able to do things beyond ordinary

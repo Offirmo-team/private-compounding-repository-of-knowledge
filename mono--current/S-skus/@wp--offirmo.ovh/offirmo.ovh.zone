@@ -1,19 +1,22 @@
 $TTL 3600
-@	IN SOA dns104.ovh.net. tech.ovh.net. (2094996141 86400 3600 3600000 60)
+@	IN SOA dns104.ovh.net. tech.ovh.net. (2092749672 86400 3600 3600000 60)
         IN NS     dns104.ovh.net.
         IN NS     ns104.ovh.net.
 
-; ####### Email
+; ####### Email (unused)
         IN MX     1 mx1.mail.ovh.net.
         IN MX     5 mx2.mail.ovh.net.
         IN MX     100 mx3.mail.ovh.net.
+        IN TXT     "v=spf1 include:mx.ovh.com -all"
 
 ; root domain
+; -> to OVH which serves a permanent redirection + provides https for the root domain (NOT!!!)
         IN A     213.186.33.5
-        IN TXT     "v=spf1 include:mx.ovh.com -all"
-        IN TXT     "1|www.offirmo.ovh"
-www        IN A     213.186.33.5
-www        IN TXT     "3|welcome"
+     60 IN TXT     "4|https://www.offirmo.ovh"
+
+; subdomain -- www.
+; -> to GitHub pages https://github.com/offirmo-dot-ovh/www.offirmo.ovh/settings/pages
+www        IN CNAME     offirmo-dot-ovh.github.io.
 
 ; ####### Verifications
 ; Github Org verified domain (no one else can publish GitHub pages on this domain)

@@ -1,0 +1,47 @@
+{
+	"name": "@wp--online-adventur.es/final--web-app",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"sideEffects": true,
+	"exports": {
+		".": "./module/src/index.html"
+	},
+	"scripts": {
+		"_clean--pkg": "monorepo-script--clean-package …cache …dist",
+		"_start:main--vite": "vite --port 1981 --strictPort --logLevel info --open module/src/index.html",
+		"build": "run-s build--vite",
+		"build--vite": "vite build",
+		"check": "run-s check:ts",
+		"check:ts": "echo \"@wp--online-adventur.es/final--web-app\" && tsc --noEmit",
+		"clean": "npm-run-all2 _clean--pkg",
+		"dev": "run-s clean watch:check:ts",
+		"nightly": "web-property-outfitter__release --mode=continuous --spec-from=@tracer-bullet--web-app/web-property.SPECⵧnightly --build-area=./module/src --clean-script=clean --build-script=build --build-output=./dist --final-public=../../../../docs/@tracer-bullet--web-app/nightly/",
+		"start": "npm-run-all2 clean --parallel _start:main--vite",
+		"watch:check:ts": "tsc --noEmit --watch"
+	},
+	"dependencies": {
+		"@monorepo-private/assert": "workspace:*",
+		"@monorepo-private/css--framework": "workspace:*",
+		"@tracer-bullet--web-app/web-core": "workspace:*",
+		"@tracer-bullet--web-app/web-property": "workspace:*",
+		"react": "catalog:",
+		"react-dom": "catalog:",
+		"tslib": "catalog:"
+	},
+	"devDependencies": {
+		"@monorepo-private/config--typescript": "workspace:*",
+		"@monorepo-private/engine--browser--types": "workspace:*",
+		"@monorepo-private/scripts": "workspace:*",
+		"@monorepo-private/vite--config--default": "workspace:*",
+		"@types/node": "catalog:",
+		"@types/react": "catalog:",
+		"@types/react-dom": "catalog:",
+		"@web-property-outfitter/bin": "workspace:*",
+		"npm-run-all2": "catalog:",
+		"typescript": "catalog:",
+		"vite": "catalog:",
+		"vitest": "catalog:"
+	},
+	"// @infinite-monorepo/plugin--pm--package-json": "auto generated some content in this file"
+}

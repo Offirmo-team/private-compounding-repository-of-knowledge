@@ -579,6 +579,7 @@ search -- https://vespa.ai/ (NO OpenSearch)
 secrets https://docs.github.com/en/actions/concepts/security/secrets
 secrets management https://www.pulumi.com/what-is/what-is-secrets-management/
 security
+security -- domain name registration, DNS, hosting = don't use the same provider so that a compromise don't allow to access everything (from a domain recovery expert) https://www.reddit.com/r/Domains/comments/1gdpqdk/comment/miu1osc/
 serverless
 serverless -- challenges -- debugging sucks = but can be alleviated by fast dev-cycle, using unit tests, not including too much code in Lambda itself
 serverless -- challenges -- latency = https://www.unkey.com/blog/serverless-exit

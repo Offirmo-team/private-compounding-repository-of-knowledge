@@ -27,9 +27,6 @@ TODO review https://github.com/rudrankriyam/App-Store-Connect-CLI
 
 TODO evaluate https://posthog.com TODO auto "link tree" such as this complex one https://linktr.ee/infinex.xyz
 
-security -- domain name registration, DNS, hosting = don't use the same provider so that a compromise don't allow to
-access everything (from a domain recovery expert) https://www.reddit.com/r/Domains/comments/1gdpqdk/comment/miu1osc/
-
 TODO https://paulmillr.com/pgp_proof.txt TODO public-assets/ ex. logos
 
 TODO all sections of https://github.com/about TODO sitelinks?

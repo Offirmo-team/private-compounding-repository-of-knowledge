@@ -1,0 +1,9 @@
+{
+	_overrides: {
+		files: {
+			packageᐧjson: {
+				"scripts.nightly": "node ./module/src/++gen/index.ts",
+			},
+		},
+	},
+}
