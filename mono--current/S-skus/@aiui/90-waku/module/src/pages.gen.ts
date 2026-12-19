@@ -10,6 +10,8 @@ import type { getConfig as File_ChatsIndex_getConfig } from './pages/chats/index
 // prettier-ignore
 import type { getConfig as File_Index_getConfig } from './pages/index'
 // prettier-ignore
+import type { getConfig as File_WhomaiIndex_getConfig } from './pages/whomai/index'
+// prettier-ignore
 import type { getConfig as File_Layout_getConfig } from './pages/_layout'
 
 // prettier-ignore
@@ -17,6 +19,7 @@ type Page =
 | ({ path: '/about' } & GetConfigResponse<typeof File_About_getConfig>)
 | ({ path: '/chats' } & GetConfigResponse<typeof File_ChatsIndex_getConfig>)
 | ({ path: '/' } & GetConfigResponse<typeof File_Index_getConfig>)
+| ({ path: '/whomai' } & GetConfigResponse<typeof File_WhomaiIndex_getConfig>)
 
 // prettier-ignore
 type Layout =

@@ -1,0 +1,46 @@
+{
+	"name": "@monorepo-private/react--demo",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"sideEffects": false,
+	"exports": {
+		".": "./module/src/index.tsx"
+	},
+	"scripts": {
+		"_clean--pkg": "monorepo-script--clean-package …cache …dist",
+		"_start:storypad--vite": "vite --port 1981 --strictPort --logLevel info --open module/__fixtures/storypad/index.html",
+		"check": "run-s check:ts",
+		"check:ts": "echo \"@monorepo-private/react--demo\" && tsc --noEmit",
+		"clean": "npm-run-all2 _clean--pkg",
+		"dev": "run-s clean watch:check:ts",
+		"stories": "npm-run-all2 clean --parallel _start:storypad--vite",
+		"watch:check:ts": "tsc --noEmit --watch"
+	},
+	"dependencies": {
+		"@monorepo-private/assert": "workspace:*",
+		"@monorepo-private/css--framework": "workspace:*",
+		"@monorepo-private/font--mono--handwritten": "workspace:*",
+		"@monorepo-private/font--smallest": "workspace:*",
+		"@monorepo-private/react--error-boundary": "workspace:*"
+	},
+	"devDependencies": {
+		"@monorepo-private/config--typescript": "workspace:*",
+		"@monorepo-private/engine--browser--types": "workspace:*",
+		"@monorepo-private/scripts": "workspace:*",
+		"@monorepo-private/vite--config--default": "workspace:*",
+		"@types/node": "catalog:",
+		"npm-run-all2": "catalog:",
+		"react": "catalog:",
+		"react-dom": "catalog:",
+		"tslib": "catalog:",
+		"typescript": "catalog:",
+		"vite": "catalog:",
+		"vitest": "catalog:"
+	},
+	"peerDependencies": {
+		"react": "catalog:",
+		"tslib": "catalog:"
+	},
+	"// @infinite-monorepo/plugin--pm--package-json": "auto generated some content in this file"
+}

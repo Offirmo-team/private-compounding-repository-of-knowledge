@@ -1,0 +1,5 @@
+/** Theme **/
+
+.session {
+	--o⋄font-family--main: monospace; /* to be inherited by children */
+}

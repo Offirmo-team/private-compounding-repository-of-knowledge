@@ -49,7 +49,7 @@
 [ ] ? https://www.kitklarenberg.com/
 [ ] advice mallard
 [ ] Ash Lamb visuals https://www.linkedin.com/in/ashlamb/recent-activity/all/
-[ ] ex. of edited interview misleading https://paulgraham.com/wids.html
+[ ] example of edited interview misleading https://paulgraham.com/wids.html
 [ ] Futures studies https://en.wikipedia.org/wiki/Futures_studies + many concepts
 [ ] https://36questionsinlove.com/
 [ ] https://amir.rachum.com/mental-models/
@@ -133,7 +133,6 @@ bad randomness -- tool + color = hammer red
 baker’s dozen = due to law preventing sale theft
 baker’s dozen = The key to good hospitality is to delight your guests with an unexpected gift. If you run a hotel, leave a chocolate on the bed. If you run a bakery, give your customers one extra bagel. If you write a tweetstorm, share an extra idea.
 balayer devant sa porte
-barbarians at the gate = book on the 1988 RJR Nabisco leveraged buyout, emblem of corporate greed https://en.wikipedia.org/wiki/Barbarians_at_the_Gate
 base rate = the average outcome for an event over time. They’re like batting averages for life, and they work best with big sample sizes. For example, if you’re starting a business, avoid the restaurant business where margins are low and competition is high.
 be prepared
 be taken advantage of = (imaginary or not) "It’s not about the money – it just feels awful to be taken advantage of" https://ia.acs.org.au/article/2026/ceo-s-devious-chatgpt-scheme-falls-apart-in-court.html
@@ -189,6 +188,7 @@ brain -- fast & slow -- slow = real you
 brain -- left & right & hippocamp = (debunked?)
 brain -- reptilian
 brain -- rot = the sort of stuff that keeps you watching, but doesn’t provide lasting value https://en.wikipedia.org/wiki/Brain_rot
+brain -- spaced repetition = https://borretti.me/article/effective-spaced-repetition
 brain https://dailyneuron.com/aphantasia-mental-imagery-brain-network/
 brainstorming -- technique -- decoy = suggest sth bad as a bottom baseline to trigger defense of better alternatives
 brainstorming -- technique -- reverse = come up with ideas to make things worse https://www.mural.co/blog/reverse-brainstorming
@@ -233,7 +233,6 @@ cherchez la femme https://en.m.wikipedia.org/wiki/Cherchez_la_femme
 chess -- concepts https://randomlabs.ai/blog/slate
 chicken-and-egg
 child of deaf adult (CODA) https://en.wikipedia.org/wiki/Child_of_deaf_adult
-CHLCA "chimpanzee–human last common ancestor" https://en.wikipedia.org/wiki/Chimpanzee%E2%80%93human_last_common_ancestor
 cigarettes https://tohippo.com/what-the-hell-was-going-on-with-cigarette-ads-in-the-70s/
 circle of competence = Define the limits of your knowledge. Hint: the limits are smaller than you think. That’s because being an expert in one area doesn’t make you an expert in anything else. Be clear about what you know and don’t know.
 clearance -- "I was suspected of being a Japanese spy" https://milk.com/wall-o-shame/security_clearance.html
@@ -496,6 +495,7 @@ evil -- https://en.wikipedia.org/wiki/Marcel_Petiot
 evolution
 evolution -- adaptive radiation = not because the newly dominant group is "superior" to the old but usually because an extinction event eliminates the old, dominant group and makes way for the new one https://en.wikipedia.org/wiki/Adaptive_radiation
 evolution -- Algernon Argument = if it was this good, evolution would have selected. So it must have trade-offs. it https://gwern.net/drug-heuristic
+evolution -- CHLCA "chimpanzee–human last common ancestor" https://en.wikipedia.org/wiki/Chimpanzee%E2%80%93human_last_common_ancestor
 evolution -- Darwinism -- Universal && =  variety of approaches that extend the theory of Darwinism beyond its original domain of biological evolution on Earth. Universal Darwinism aims to formulate a generalized version of the mechanisms of variation, selection and heredity https://en.wikipedia.org/wiki/Universal_Darwinism
 evolution -- Darwinism = a theory of biological evolution developed by the English naturalist Charles Darwin (1809–1882) and his contemporaries. The theory states that all species of organisms arise and develop through the natural selection of small, inherited variations that increase the individual's ability to compete, survive, and reproduce https://en.wikipedia.org/wiki/Darwinism
 evolution -- evolution vs revolution
@@ -598,6 +598,7 @@ game theory -- the ultimatum game = consists of two players – the proposer and
 game theory -- zero-sum -- non-zero-sum = interacting parties' aggregate gains and losses can be less than or more than zero
 game theory -- zero-sum = two competing entities, where the result is an advantage for one side and an equivalent loss for the other https://en.wikipedia.org/wiki/Zero-sum_game
 gateway effect / gateway hypothesis = gateway drug (cannabis), gateway gambling (gacha games) = pathway to dangerous addictions https://www.library.hbs.edu/working-knowledge/the-15-billion-question-have-loot-boxes-turned-video-gaming-into-gambling
+gender -- boy/girl association -- shifting = https://namedaisy.com/blog/boy-names-that-became-girl-names
 gender -- no good things about boys = "Good things about boys? I’m really trying here, but I have to say I’m drawing a blank" https://lisamckaywriting.com/ten-good-things-about-boys-attaining-synthetic-happiness-one-gender-stereotype-at-a-time/
 genes -- kenya https://www.letsrun.com/news/2026/04/15930-sabastian-sawe-shatters-the-2-hour-barrier-at-2026-london-marathon/?_bhlid=1a1a4a8ee14d0acb7c63c750cfde547370c42111&utm_campaign=the-negative-split-software-engineering-effect&utm_medium=newsletter&utm_source=newsletter.manager.dev
 genetics -- linkage https://en.wikipedia.org/wiki/Genetic_linkage
@@ -983,6 +984,7 @@ lifeboat strategy = to avoid annihilation of the human race
 lifestyle
 lifestyle inflation
 lightning = https://www.quantamagazine.org/what-causes-lightning-the-answer-keeps-getting-more-interesting-20260506/
+like -- But where is Sonya? = little daughter dead 3mth old.
 Limited Life Experience + Overgeneralization = ADVICE https://blog.daryn.net/post/32264049/paul-buchheit-limited-life-experience
 Lindy effect = a theorized phenomenon by which the future life expectancy of some non-perishable things, like a technology or an idea, is proportional to their current age https://en.wikipedia.org/wiki/Lindy_effect
 linguistic -- Sapir–Whorf hypothesis = the language one speaks shapes how one thinks https://en.wikipedia.org/wiki/Linguistic_relativity
@@ -1020,6 +1022,7 @@ marketing -- KOL "key opinion leader" = marketing term to describe an individual
 marxist philosophy
 Maslow's pyramid
 mass surveillance -- Snowden 2013 https://www.theguardian.com/world/interactive/2013/nov/01/snowden-nsa-files-surveillance-revelations-decoded#section/1
+maturity -- judgment -- 3 qualities = (Warren Buffet) Enthusiasm, Intelligence, Integrity (last one critical, or the 2 other ones are very malicious)
 maturity = judgement of persons
 maturity = say sorry, not just act nice afterwards
 McNamara fallacy = deciding only on what's measurable, ignoring what isn't https://en.wikipedia.org/wiki/McNamara_fallacy
@@ -1169,6 +1172,7 @@ new year resolutions -- mid year reset
 next larger context = always design a thing by considering it in its next larger context — a chair in a room, a room in a house, a house in a city... https://skamille.medium.com/the-next-larger-context-3970afaa8fb2 (see also shearing layers)
 no conflict / safe conflict / extreme conflict
 no drug
+no man is an island = no self-made man = https://borretti.me/article/no-man-is-an-island/
 no pain no gain = not necessarily true
 no sugarcoating, no yes-men, no ego. "if you disagree with me and don't argue, you're worthless to me"
 Nobel prize learnings -- discovery vs recognition, with lag between
@@ -1279,6 +1283,7 @@ Planck’s Principle = Science doesn’t progress because people change their vi
 planned obsolescence = Instilling in the buyer the desire to own something a little newer, a little better, a little sooner than is necessary https://en.wikipedia.org/wiki/Planned_obsolescence#History
 planning fallacy
 plausible exaggeration = a core skill in finance
+pointing and calling = a method in occupational safety for avoiding mistakes by pointing at important indicators and verbally calling out their status https://en.wikipedia.org/wiki/Pointing_and_calling
 pointy-haired boss
 political correctness -- rise of = due to lack of other things to be morally pure about. Previous generations of prigs had been prigs mostly about religion and sex.
 political philosophy https://en.wikipedia.org/wiki/Political_philosophy
@@ -1338,6 +1343,7 @@ priorities -- 1 human extinction (incl. omnicide) https://en.wikipedia.org/wiki/
 priorities -- 2 global issues https://en.wikipedia.org/wiki/List_of_global_issues
 Prisoner's dilemma https://en.wikipedia.org/wiki/Prisoner%27s_dilemma
 privacy -- empowers individuals to reveal their identity when desired and only when desired
+private equity -- LBO -- barbarians at the gate = book on the 1988 RJR Nabisco leveraged buyout, emblem of corporate greed https://en.wikipedia.org/wiki/Barbarians_at_the_Gate
 private equity https://www.reuters.com/world/us/us-will-ban-large-institutional-investors-buying-single-family-homes-trump-says-2026-01-07/
 private equity https://www.theguardian.com/society/2026/mar/28/the-great-care-home-cash-grab-how-private-equity-turned-vulnerable-elderly-people-into-human-atms
 privilege
@@ -1439,6 +1445,7 @@ relationship -- Gottman -- 4 horsemen = https://www.simplypsychology.com/article
 relationship -- Gottman -- 5:1 ratio = five positive interactions for every negative one https://scan.psychologieetserenite.com/en/blog/the-one-number-that-predicts-relationship-success
 relationship -- responsiveness = the degree to which a person feels their partner understands, validates, and genuinely cares for them https://www.simplypsychology.com/articles/relationship-satisfaction-predictors
 relationships -- 4 questions to test the strength https://www.today.com/health/behavior/4-questions-test-relationship-strength-rcna202125
+relationships -- bad models = e.g. https://www.dazeddigital.com/life-culture/article/63139/1/sprinkle-sprinkle-why-hypergamy-is-trending-on-tiktok
 relationships -- how to Avoid Falling in Love with a Jerk: The Foolproof Way to Follow Your Heart Without Losing Your Mind
 relationships -- love at first sight = a “fantasy” that can clash with the reality of day-to-day life
 relationships -- regrets -- Madame Bovary
@@ -1690,7 +1697,6 @@ support the dream = "I’m Going to Dig a Hole" asking questions, not judging. S
 survival of the fittest / fit enough
 survivor’s guilt = the feeling of guilt that arises when a person survives a traumatic event while others do not https://en.wikipedia.org/wiki/Killing_of_Yoshihiro_Hattori#Aftermath
 swindlers, grafters, crooks, gold-brick men, fakirs, parasites, confidence men, bunco artists, and get-rich-quick Wallingfords
-SWOT
 SWOT "Strengths, Weaknesses, Opportunities, Threats"
 synaesthesia -- grapheme color https://otherthings.com/uw/syn/
 synaesthesia = It's estimated that around 4% of the world’s population are synesthetes: people with a neurological trait that enables them to enjoy additional perceptions in response to certain sensory or conceptual stimuli such as hearing sounds or music, tasting food or perceiving numbers or letters https://en.wikipedia.org/wiki/Synesthesia https://www.reddit.com/r/Synesthesia/
@@ -1774,12 +1780,14 @@ truth -- false documents -- hoaxes https://en.wikipedia.org/wiki/False_document#
 truth -- fiction is often the best fact -- gonzo https://en.wikipedia.org/wiki/Gonzo_journalism
 truth -- fully convinced vs probably https://christianity.stackexchange.com/questions/92352/believing-that-christianity-is-probably-true-vs-being-fully-convinced-that-ch
 truth -- verificationism = a statement is meaningful only if empirically verifiable (logical positivism) https://christianity.stackexchange.com/a/89891
+truth -- zombie stats = very weak https://trakkr.ai/trakkr-research/zombie-stats
 tsundoku = phenomenon of acquiring reading materials but letting them pile up in a home without reading them https://en.wikipedia.org/wiki/Tsundoku
 Turning Feedback into Action
 tycoon = highly successful businessman (oil and rail being in the typical industries)
 typography -- quotes https://smartquotesforsmartpeople.com/
 tyranny of the majority
 tyranny of the urgent https://www.psychologytoday.com/us/blog/human-flourishing-101/202309/how-to-conquer-the-tyranny-of-the-urgent
+un esprit sain dans un corps sain
 underdog spirit = What do you got? Hunger. Drive. Grit. Scrappiness. Independence. You’re on offense. You don’t have enough, which is why you’re dangerous. You have no choice but to be clever and creative. To make up for what you don’t have with something they can’t have: The underdog spirit. https://x.com/jasonfried/status/1656717766374875137
 understanding a problem and having real life experience with it are two different things https://x.com/TheWhiteWhaleV2/status/2022421870805401622
 unhinged = extremely irrational, crazy, or out-of-control behavior
@@ -1902,4 +1910,5 @@ you feel like shit -- 2. Emotional -- 4. Are you feeling dissociated, depersonal
 you feel like shit -- 2. Emotional -- 5. Are you feeling depressed, sad, or upset?
 you feel like shit -- 2. Emotional -- 6. Are you feeling lonely or in need of attention?
 you feel like shit = a self care ~"game" https://youfeellikeshit.com/
+your brain works best when your phone is away from your body = https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved
 yuppy = Young Urban Professionals

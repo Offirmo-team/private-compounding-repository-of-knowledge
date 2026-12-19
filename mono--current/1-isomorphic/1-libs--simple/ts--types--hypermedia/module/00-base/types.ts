@@ -3,14 +3,18 @@
 
 /////////////////////////////////////////////////
 
+export type ContentⳇSingleLine = string
+
+/////////////////////////////////////////////////
+
 // a single-line, free-form, short preferred naming
-export type ContentⳇDisplayName = string
+export type ContentⳇDisplayName = ContentⳇSingleLine
 
 // a single-line, free-form, short preferred naming intended at crediting/marketing
-export type ContentⳇPublicName = string // E.g. "Offirmo"
+export type ContentⳇPublicName = ContentⳇSingleLine // E.g. "Offirmo"
 
 // a single line, plain text, short title
-export type ContentⳇTitle = string // E.g. "The Boring RPG" or "La Joconde"
+export type ContentⳇTitle = ContentⳇSingleLine // E.g. "The Boring RPG" or "La Joconde"
 
 // is a short piece of text attached to something—most commonly an image, photo, illustration, chart, or video—that identifies it, explains it, or provides context.
 export type ContentⳇCaption = string // E.g. "Sydney Harbour at sunrise"
@@ -27,8 +31,7 @@ export interface WithLang {
 }
 
 export interface WithCharset {
-	charset?: never // Nothing. I use utf-8 everywhere by default.
-	// trivial to implement if needed.
+	charset?: never // Not needed yet: I use utf-8 everywhere by default. trivial to implement if needed.
 }
 
 export interface WithTitle {
@@ -37,4 +40,4 @@ export interface WithTitle {
 
 /////////////////////////////////////////////////
 
-import type { IETFLanguageType, Charset } from "@monorepo-private/ts--types"
+import type { IETFLanguageType } from "@monorepo-private/ts--types"

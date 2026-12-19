@@ -17,6 +17,9 @@ BE -- serverless https://punits.dev/blog/vercel-netlify-cloudflare-serverless-co
 BE -- ⚠ graph db = https://codingplainenglish.medium.com/we-replaced-sql-with-a-graph-db-then-nothing-made-sense-92dbc409b7a5
 case studies -- whitehouse 2026/03 https://blog.thereallo.dev/blog/decompiling-the-white-house-app
 CI/CD -- ? https://mergify.com/
+cloud -- AWS
+cloud -- cheapers -- https://betterstack.com/cloud = smaller, cheaper?
+cloud -- cheapers = beware of no support = https://betterstack.com/blog/hetzner-locks-our-servers/
 cloud -- Cloudflare
 CloudFlare = https://rwsdk.com/blog/why-cloudflare-unified-platform
 CMS -- listing https://docs.astro.build/en/guides/cms/
@@ -83,6 +86,7 @@ git -- https://codeberg.org/
 github -- .github-private
 GitHub -- ⚠ https://sfconservancy.org/GiveUpGitHub/
 GraphQL https://gql-tada.0no.co/
+hashicorp terraform debacle https://news.ycombinator.com/item?id=50889233
 https://npmx.dev/package/gitpick = Clone exactly what you need aka straightforward project scaffolding
 IaC -- pulumi https://www.pulumi.com/
 IaC -- terraform / opentofu = more established but strange syntax

@@ -709,10 +709,12 @@ l10n -- i18n -- pseudolocalization = [Lóôõrēĕėęm iìíîpsúûüũm]
 l10n -- i18n -- text size change https://www.w3.org/International/articles/article-text-size
 l10n -- truly local = more than just translation
 langs -- a few good ideas = https://prydt.xyz/blog/a-few-good-ideas-in-pl/
+langs -- austral = https://austral-lang.org/features
 langs -- Bend = massively parallel, high-level programming language https://github.com/HigherOrderCO/Bend
 langs -- C++ -- 26 https://thenewstack.io/coming-to-iso-c-26-standard-an-ai-acceleration-edge/
 langs -- C++ -- challenges -- not catching up https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast
 langs -- C++ -- challenges = as of 2026, crumbling under its own weight https://isocpp.org/files/papers/p0977r0.pdf
+langs -- C/C++ -- WORA = https://github.com/jart/cosmopolitan
 langs -- Clojure = ~lisp https://clojure.org/ https://clojure.org/guides/getting_started
 langs -- core = https://rtfeldman.com/roc-0.1.0
 langs -- E = https://www.crockford.com/ec/etut.html
@@ -729,6 +731,7 @@ langs -- JS -- runtimes https://buttondown.com/whatever_jamie/archive/the-many-m
 langs -- JSX = Javascript XML, from React
 langs -- Lean = Math language https://lean-lang.org/ https://overreacted.io/the-math-is-haunted/
 langs -- OCaml
+langs -- Pharo https://pharo.org/features
 langs -- rust -- ui = https://linebender.org/blog/next-100-guis/
 langs -- Rust https://www.rust-lang.org/
 langs -- swiftlang = from Apple https://x.com/awesomekling/status/1822236888188498031

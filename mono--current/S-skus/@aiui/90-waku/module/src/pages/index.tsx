@@ -12,6 +12,9 @@ export default async function HomePage() {
 			<p>{data.body}</p>
 			<Counter />
 			<Link to="/about" className="mt-4 inline-block underline">
+				AI UI chat
+			</Link>
+			<Link to="/chats" className="mt-4 inline-block underline">
 				About page
 			</Link>
 		</div>

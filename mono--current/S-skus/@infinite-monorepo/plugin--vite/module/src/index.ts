@@ -93,15 +93,21 @@ export const PLUGIN: Plugin = {
 							`vite ${VITE__COMMON_OPTIONS} --open ${path.join(PURE_MODULE_CONTENT_RELPATH, pkg_details.entrypointⵧmain.path‿rel)}`,
 						)
 					}
-					if (pkg_details.isꓽapp) {
-						state = StateLib.addꓽscript(
-							state,
-							node,
-							"start",
-							`${PKGꓽNPM_RUN_ALL} clean --parallel _start:main--vite`,
-						)
 
-						state = StateLib.addꓽscript(state, node, "build--vite", `vite build`)
+					if (pkg_details.isꓽapp) {
+						if (pkg_details.depsⵧnormal.has("waku")) {
+							// this is not a vite app
+							// this is handled by the waku plugin
+						} else {
+							state = StateLib.addꓽscript(
+								state,
+								node,
+								"start",
+								`${PKGꓽNPM_RUN_ALL} clean --parallel _start:main--vite`,
+							)
+
+							state = StateLib.addꓽscript(state, node, "build--vite", `vite build`)
+						}
 					}
 				}
 

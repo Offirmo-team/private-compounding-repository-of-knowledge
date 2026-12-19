@@ -1,9 +1,4 @@
-import "../styles.css"
-import type { ReactNode } from "react"
-
-import { Footer } from "../components/footer"
-import { Header } from "../components/header"
-import { Setup } from "../components/setup"
+/////////////////////////////////////////////////
 
 type RootLayoutProps = { children: ReactNode }
 
@@ -47,3 +42,12 @@ export const getConfig = async () => {
 }
 
 //import "@monorepo-private/css--framework"
+
+/////////////////////////////////////////////////
+
+import "../styles.css"
+import type { ReactNode } from "react"
+
+import { Footer } from "../components/footer"
+import { Header } from "../components/header"
+import { Setup } from "../components/setup"

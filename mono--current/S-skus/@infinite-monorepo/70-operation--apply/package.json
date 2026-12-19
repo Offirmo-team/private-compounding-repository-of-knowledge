@@ -40,6 +40,7 @@
 		"@infinite-monorepo/plugin--typescript": "workspace:*",
 		"@infinite-monorepo/plugin--unit-tests": "workspace:*",
 		"@infinite-monorepo/plugin--vite": "workspace:*",
+		"@infinite-monorepo/plugin--waku": "workspace:*",
 		"@infinite-monorepo/spec--load": "workspace:*",
 		"@infinite-monorepo/state": "workspace:*",
 		"@monorepo-private/assert": "workspace:*",

@@ -1,0 +1,2 @@
+- Google https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+-

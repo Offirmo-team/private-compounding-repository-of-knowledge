@@ -1,14 +1,7 @@
 /////////////////////////////////////////////////
 
-export default async function Page() {
-	const data = await whoami()
-
-	return (
-		<>
-			<title>Chats</title>
-			I am <code>{data}</code>
-		</>
-	)
+export default function Page() {
+	return <Session />
 }
 
 export const getConfig = async () => {
@@ -19,6 +12,5 @@ export const getConfig = async () => {
 
 /////////////////////////////////////////////////
 
+import { Session } from "@aiui/web-core"
 import { Link } from "waku"
-
-import { whoami } from "../../server/react-server-functions/whoami/index.ts"

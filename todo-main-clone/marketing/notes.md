@@ -34,6 +34,13 @@ Why did the pirate's PR get rejected? Too many arrr-guments in one function.
 
 ### environment for CC
 
+https://smallsharpsoftwaretools.com/tutorials/gnu-mac/
+
+https://smallsharpsoftwaretools.com/tutorials/mise/
+
+https://github.com/sharkdp/fd
+
+
 bash, jq etc.
 
 

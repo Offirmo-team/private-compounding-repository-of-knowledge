@@ -1,1 +1,4 @@
 - https://blog.glyph.im/2026/09/serious-ai-product.html
+- https://vcresearch.berkeley.edu/news/using-ai-just-10-minutes-erodes-your-ability-persist-hard-things
+- https://newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling
+- https://sergeykuhne.com/blog/fighting-ai-brain-fry

@@ -10,16 +10,15 @@
 	"scripts": {
 		"_clean--pkg": "monorepo-script--clean-package …cache …dist",
 		"_start:waku__dev": "waku dev",
-		"build": "run-s build--vite",
-		"build--vite": "vite build",
 		"check": "run-s check:ts",
 		"check:ts": "echo \"@aiui/waku\" && tsc --noEmit",
 		"clean": "npm-run-all2 _clean--pkg",
 		"dev": "run-s clean watch:check:ts",
-		"start": "npm-run-all2 clean --parallel _start:main--vite",
+		"start": "npm-run-all2 clean --parallel _start:waku__dev",
 		"watch:check:ts": "tsc --noEmit --watch"
 	},
 	"dependencies": {
+		"@aiui/web-core": "workspace:*",
 		"@monorepo-private/assert": "workspace:*",
 		"@monorepo-private/css--framework": "workspace:*",
 		"hono": "catalog:",

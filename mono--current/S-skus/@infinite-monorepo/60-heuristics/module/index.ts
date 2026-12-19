@@ -25,18 +25,23 @@ export function isꓽignored_file(entry: FileEntry): boolean {
 
 	if (
 		[
-			// BINARY assets = leaf nodes (no deps) or docs
+			/////// BINARY assets = leaf nodes (no deps) or docs
+			// images
 			".gif",
 			".heic",
 			".jpg",
-			".mp3",
-			".otf",
-			".pdf",
 			".png",
-			".ttf",
 			".webp",
+			// do NOT add .svg, this is non-binary source code with deps!
+			// fonts
+			".otf",
+			".ttf",
 			".woff",
-			// do NOT add .svg, this is source code with deps!
+			".woff2",
+			// audio
+			".mp3",
+			// other
+			".pdf",
 		].includes(entry.ext)
 	) {
 		return true

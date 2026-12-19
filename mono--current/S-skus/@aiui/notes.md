@@ -12,3 +12,16 @@ https://ui-sdk.dev/docs/core
 https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events
 
 https://drewdevault.com/blog/The-next-chat-app/
+
+https://developers.cloudflare.com/changelog/post/2026-10-02-introducing-web-search-api/
+
+## harness
+
+- pointing and calling?
+
+## context management
+
+## prompts
+
+explain
+[https://worksinprogress.co/issue/the-seven-vices-of-highly-effective-victorians/](https://worksinprogress.co/issue/the-seven-vices-of-highly-effective-victorians/)

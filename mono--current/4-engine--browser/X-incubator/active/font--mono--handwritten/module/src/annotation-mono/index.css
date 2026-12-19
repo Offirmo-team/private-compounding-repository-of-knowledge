@@ -1,0 +1,34 @@
+/*********************/
+
+@font-face {
+	font-family: "AnnotationMono--raw";
+	src: url("AnnotationMono--variable--v0.4.woff2");
+}
+
+.omr⋄fontꘌAnnotationMono--raw {
+	--o⋄font-family--main: "AnnotationMono--raw", monospace; /* to be inherited by children */
+	font-family: var(--o⋄font-family--main); /* repeated to take effect */
+}
+
+/*********************/
+
+@font-face {
+	font-family: "AnnotationMono";
+	src: url("AnnotationMono--variable--v0.4.woff2");
+	/*size-adjust: 75%;
+	ascent-override: 87%;
+	descent-override: 20%;
+	line-gap-override: 0%;*/
+}
+
+.omr⋄fontꘌAnnotationMono {
+	--o⋄font-family--main: "AnnotationMono", monospace; /* to be inherited by children */
+	font-family: var(--o⋄font-family--main); /* repeated to take effect */
+	/*line-height: 1; /* comic fonts are to be used in small balloons + don't have ascend/descend, hence look better lh1, cf. Blambot tip #7 */
+	/*font-stretch: 150%;*/
+	/*letter-spacing: .02em;*/
+	/*font-synthesis: style small-caps weight position;*/
+	/* font-variant-numeric */
+}
+
+/*********************/

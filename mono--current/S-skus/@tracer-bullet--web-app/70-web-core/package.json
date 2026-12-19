@@ -23,6 +23,7 @@
 		"@monorepo-private/css--framework": "workspace:*",
 		"@monorepo-private/page-loaded": "workspace:*",
 		"@monorepo-private/react--background-img": "workspace:*",
+		"@monorepo-private/react--demo": "workspace:*",
 		"@monorepo-private/react--error-boundary": "workspace:*",
 		"@monorepo-private/utils--async": "workspace:*",
 		"react-dom": "catalog:"

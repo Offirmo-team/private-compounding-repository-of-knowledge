@@ -30,6 +30,10 @@ ydl
 - https://www.youtube.com/watch?v=MgxV0XD79uA
 
 
+bg
+- inspo https://commons.wikimedia.org/wiki/Template:Potd/2004-11
+
+
 misc
 - proxy
   - FF in wasm https://fzakaria.com/2026/11/23/2035-came-early
@@ -39,15 +43,28 @@ misc
 - monitoring https://smallsharpsoftwaretools.com/tutorials/monitor-with-updo/
 
 
-https://news.ycombinator.com/item?id=50691676
+to check (blocked)
+- https://news.ycombinator.com/item?id=50691676
+- https://webb.page/?ref=uchu.style
+- https://annas-archive.gl/
+- https://wisdomtable.ai/
+- https://www.fast.ai/posts/2026-12-09-problem-finding/
 
 
 
 reverse
-- https://dev.to/dailycontext/our-looping-factory-cut-dev-page-load-time-by-75-and-counting-1hnf
-- https://dev.to/dailycontext/design-for-churn-5c6h
 - https://dev.to/erikch/top-5-ai-agent-patterns-for-frontend-devs-5g5m
 - https://dev.to/cole_halton_42f71d71b809b/claude-codes-tool-descriptions-changed-in-9-of-february-releases-and-44-in-october-a5k
 - https://dev.to/aobaworks/claude-code-hooks-not-working-8-fixes-and-a-debug-script-58jc
 - https://dev.to/reporails/claude-code-ignoring-claudemd-see-whats-in-its-context-3j8m
 - https://www.digwebinterface.com/
+
+
+Docus
+- https://en.wikipedia.org/wiki/Amazonia_(film)
+- https://en.wikipedia.org/wiki/The_White_Planet
+- https://en.wikipedia.org/wiki/Benji_the_Hunted
+- https://fr.wikipedia.org/wiki/Le_Peuple_migrateur
+- https://www.giantfreakinrobot.com/ent/scifi/25-best-space-movies.html
+- https://en.wikipedia.org/wiki/March_of_the_Penguins
+- https://en.wikipedia.org/wiki/Seasons_(2015_film)

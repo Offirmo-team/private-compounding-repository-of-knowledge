@@ -82,8 +82,8 @@ cryptography -- using cryptography doesn't mean you're secure (attackers will lo
 CVE "Common Vulnerabilities and Exposures" = a catalog of publicly disclosed vulnerabilities and exposures. Each CVE includes a unique identifier, summary, associated metadata like the Common Weakness Enumeration (CWE) and Common Platform Enumeration (CPE), and a severity score that can range from None to Critical. The format of a CVE ID consists of a fixed prefix, the year of the disclosure and an arbitrary sequence number like CVE-2017-0144. Memorable names such as "EternalBlue"  (CVE-2017-0144)  are often associated with high-profile exploits to enhance recall. https://blog.cloudflare.com/vulnerability-transparency-strengthening-security-through-responsible/#what-is-a-cve
 CVE -- CNA "CVE Numbering Authority" = an authorized party that  can assign CVE identifiers for vulnerabilities discovered within its products and ecosystems https://blog.cloudflare.com/vulnerability-transparency-strengthening-security-through-responsible/#what-is-a-cna
 CWE "Common Weakness Enumeration" = a community-developed list of common software and hardware weakness types that could have security ramifications https://cwe.mitre.org/about/new_to_cwe.html
-Cybersecurity Assessment Tool (CAT) https://cybercat.tools/#assessment
 cyber volunteer https://www.cisa.gov/audiences/high-risk-communities/cybervolunteerresourcecenter
+Cybersecurity Assessment Tool (CAT) https://cybercat.tools/#assessment
 dark web https://www.group-ib.com/blog/dark-web-fraud/
 DDoS -- interstitial challenge = https://developers.cloudflare.com/cloudflare-challenges/challenge-types/challenge-pages/
 DDoS -- report http://www.ddosreport.com
@@ -179,6 +179,7 @@ privacy pass -- issuance protocol https://www.rfc-editor.org/rfc/rfc9578.html
 privacy pass -- token
 privacy pass = ???
 private relay -- iCloud = "ensures that no single party handling user data has complete information on both who the user is and what they are trying to access." = Internet privacy service from Apple that allows users with iOS 15, iPadOS 15, or macOS Monterey on (...) their devices and an iCloud+ subscription, to connect to the Internet and browse with Safari in a more secure and private way  https://blog.cloudflare.com/icloud-private-relay/
+privileged access = a level of access which can bypass security controls, or which can modify the security controls restricting its own access. Example a dev with admin rights on their laptop.
 production-grade cryptography
 public DNS resolvers = 1.1.1.1 8.8.8.8 9.9.9.9 https://blog.cloudflare.com/quad9-withdrawal-from-france/
 pwned = https://haveibeenpwned.com/API/v3 https://github.com/BlinqOSS/is-pwned
@@ -257,6 +258,7 @@ timed-release encryption scheme = to encrypt messages toward the future that any
 TLS "Transport Layer Security"
 Tor "The Onion Routing" network https://en.wikipedia.org/wiki/Tor_(network)
 Tor -- .onion
+Tor -- challenges = example https://kaba.cx/posts/20261020_Tor/
 Tor -- onion addresses
 Tor -- oniux = Kernel-level Tor isolation for any Linux app  https://blog.torproject.org/introducing-oniux-tor-isolation-using-linux-namespaces/
 Tor -- relay https://blog.torproject.org/happy-families/

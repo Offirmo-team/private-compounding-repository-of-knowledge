@@ -114,6 +114,9 @@ alias  mono.@monorepo-private.rich-text-format--to-react='cd "$MONOREPO_ROOT__CU
 alias  mono.@monorepo-private.soft-execution-context--browser='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/2-libs--cross-cutting/soft-execution-context--browser/; tabset --badge "@monorepo-private/soft-execution-context--browser"'
 alias  mono.@monorepo-private.universal-debug-api--browser='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/2-libs--cross-cutting/universal-debug-api--browser/; tabset --badge "@monorepo-private/universal-debug-api--browser"'
 
+### 4-engine--browser/3-libs--advanced/
+alias  mono.@monorepo-private.react--demo='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/3-libs--advanced/react--demo/; tabset --badge "@monorepo-private/react--demo"'
+
 ### 4-engine--browser/X-incubator/active/
 alias  mono.@monorepo-private.assets--background='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/assets--background/; tabset --badge "@monorepo-private/assets--background"'
 alias  mono.@monorepo-private.assets--heroes='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/assets--heroes/; tabset --badge "@monorepo-private/assets--heroes"'
@@ -122,11 +125,9 @@ alias  mono.@monorepo-private.font--comics='cd "$MONOREPO_ROOT__CURRENT"; mise i
 alias  mono.@monorepo-private.font--mono--handwritten='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/font--mono--handwritten/; tabset --badge "@monorepo-private/font--mono--handwritten"'
 alias  mono.@monorepo-private.font--pixel='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/font--pixel/; tabset --badge "@monorepo-private/font--pixel"'
 alias  mono.@monorepo-private.font--smallest='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/font--smallest/; tabset --badge "@monorepo-private/font--smallest"'
-alias  mono.@monorepo-private.llmui='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/llmui/; tabset --badge "@monorepo-private/llmui"'
 alias  mono.@monorepo-private.ohateoas-browser--react='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/ohateoas-browser--react/; tabset --badge "@monorepo-private/ohateoas-browser--react"'
 alias  mono.@monorepo-private.react--hyperspace='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/react--hyperspace/; tabset --badge "@monorepo-private/react--hyperspace"'
 alias  mono.@monorepo-private.react--starry-sky='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/react--starry-sky/; tabset --badge "@monorepo-private/react--starry-sky"'
-alias  mono.@monorepo-private.react--window='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/react--window/; tabset --badge "@monorepo-private/react--window"'
 alias  mono.@monorepo-private.rich-text-format--devtools='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/rich-text-format--devtools/; tabset --badge "@monorepo-private/rich-text-format--devtools"'
 
 ### 7-multimorphic/@oh-my-rpg/
@@ -136,6 +137,7 @@ alias  mono.@oh-my-rpg.state--meta='cd "$MONOREPO_ROOT__CURRENT"; mise install; 
 alias  mono.@oh-my-rpg.state--prng='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 7-multimorphic/@oh-my-rpg/state--prng/; tabset --badge "@oh-my-rpg/state--prng"'
 
 ### S-skus/@aiui/
+alias  mono.@aiui.web-core='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@aiui/70-web-core/; tabset --badge "@aiui/web-core"'
 alias  mono.@aiui.waku='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@aiui/90-waku/; tabset --badge "@aiui/waku"'
 
 ### S-skus/@fantasy-workout/
@@ -190,6 +192,7 @@ alias  mono.@infinite-monorepo.plugin--typescript='cd "$MONOREPO_ROOT__CURRENT";
 alias  mono.@infinite-monorepo.plugin--unit-tests='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@infinite-monorepo/plugin--unit-tests/; tabset --badge "@infinite-monorepo/plugin--unit-tests"'
 alias  mono.@infinite-monorepo.plugin--vite='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@infinite-monorepo/plugin--vite/; tabset --badge "@infinite-monorepo/plugin--vite"'
 alias  mono.@infinite-monorepo.plugin--vscode='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@infinite-monorepo/plugin--vscode/; tabset --badge "@infinite-monorepo/plugin--vscode"'
+alias  mono.@infinite-monorepo.plugin--waku='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@infinite-monorepo/plugin--waku/; tabset --badge "@infinite-monorepo/plugin--waku"'
 alias  mono.@infinite-monorepo.X-test-package='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@infinite-monorepo/X-test-package/; tabset --badge "@infinite-monorepo/X-test-package"'
 
 ### S-skus/@rpg--modern/
@@ -248,6 +251,10 @@ alias  mono.@web-property-outfitter.bin='cd "$MONOREPO_ROOT__CURRENT"; mise inst
 
 ### S-skus/@wp--offirmo.ovh/
 alias  mono.@wp--offirmo.ovh.subdomain--tbrpg.offirmo.ovh='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--offirmo.ovh/subdomain--tbrpg.offirmo.ovh/; tabset --badge "@wp--offirmo.ovh/subdomain--tbrpg.offirmo.ovh"'
+alias  mono.@wp--offirmo.ovh.subdomain--test--aws-cloudfront.offirmo.ovh='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--offirmo.ovh/subdomain--test--aws-cloudfront.offirmo.ovh/; tabset --badge "@wp--offirmo.ovh/subdomain--test--aws-cloudfront.offirmo.ovh"'
+alias  mono.@wp--offirmo.ovh.subdomain--test--cloudflare-workers.offirmo.ovh='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--offirmo.ovh/subdomain--test--cloudflare-workers.offirmo.ovh/; tabset --badge "@wp--offirmo.ovh/subdomain--test--cloudflare-workers.offirmo.ovh"'
+alias  mono.@wp--offirmo.ovh.subdomain--test--github-pages.offirmo.ovh='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--offirmo.ovh/subdomain--test--github-pages.offirmo.ovh/; tabset --badge "@wp--offirmo.ovh/subdomain--test--github-pages.offirmo.ovh"'
+alias  mono.@wp--offirmo.ovh.subdomain--test--netlify.offirmo.ovh='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--offirmo.ovh/subdomain--test--netlify.offirmo.ovh/; tabset --badge "@wp--offirmo.ovh/subdomain--test--netlify.offirmo.ovh"'
 alias  mono.@wp--offirmo.ovh.subdomain--www.offirmo.ovh='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@wp--offirmo.ovh/subdomain--www.offirmo.ovh/; tabset --badge "@wp--offirmo.ovh/subdomain--www.offirmo.ovh"'
 
 ### S-skus/@wp--online-adventur.es/

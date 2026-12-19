@@ -11,6 +11,7 @@ export function Root(props: Props) {
 			<BackgroundImg bg={BG} _debug={false} />
 			<div className="o⋄usable-viewport" style={{ position: "relative" }}>
 				<pre className="o⋄bg-colorꘌtransparent">Hello, world!</pre>
+				<Demo />
 			</div>
 		</div>
 	)
@@ -20,3 +21,4 @@ export function Root(props: Props) {
 
 import { BG } from "@monorepo-private/assets--background/sunny-sky_by-LisadiKaprio"
 import { BackgroundImg } from "@monorepo-private/react--background-img"
+import { Demo } from "@monorepo-private/react--demo"

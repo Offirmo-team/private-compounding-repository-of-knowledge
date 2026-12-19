@@ -1,1 +1,3 @@
-{}
+{
+	hasꓽside_effects: true, // CSS + asset registration
+}

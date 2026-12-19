@@ -26,6 +26,7 @@ const plugins: Record<string, Plugin> = {
 	pluginꓽtypescript,
 	pluginꓽunit_tests,
 	pluginꓽvite,
+	pluginꓽwaku,
 	pluginꓽyarnᝍᝍv1,
 }
 
@@ -535,6 +536,7 @@ import pluginꓽturborepo from "@infinite-monorepo/plugin--turborepo"
 import pluginꓽtypescript from "@infinite-monorepo/plugin--typescript"
 import pluginꓽunit_tests from "@infinite-monorepo/plugin--unit-tests"
 import pluginꓽvite from "@infinite-monorepo/plugin--vite"
+import pluginꓽwaku from "@infinite-monorepo/plugin--waku"
 import { loadꓽspecⵧchainⵧraw } from "@infinite-monorepo/spec--load"
 import * as StateLib from "@infinite-monorepo/state"
 import { reportꓽstep_completed, type FileOutputPresent, type State } from "@infinite-monorepo/state"

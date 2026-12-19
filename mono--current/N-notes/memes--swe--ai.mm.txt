@@ -72,6 +72,7 @@
 2026-09-x = trying to 1) regulatory capture 2) abdicate of responsibility and blame https://www.theregister.com/ai-and-ml/2026/09/14/big-ai-sets-out-its-terms-for-regulatory-capture-and-calls-it-pace-the-frontier/5296067
 2026-09-x Dario Amodei "we must pace the frontier" https://darioamodei.com/post/we-must-pace-the-frontier
 2026-10 SI "Super Intelligence" = https://www.si.gov/
+2026-11-03 Revolut switches to self-hosted open weight models https://x.com/guillermoflor/status/2117379073785696395
 2026-11-13 case study of vibe-coding debacle: Humble Bundle https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/
 [ ] https://claude.dev/
 [ ] https://earendil.com/
@@ -80,6 +81,7 @@
 [ ] https://www.braintrust.dev/docs/reference/glossary
 [ ] https://www.datacamp.com/blog/llm-interview-questions
 [ ] https://www.lorikeetcx.ai/blog
+[ ] models -- from Google https://blog.google/innovation-and-ai/models-and-research/
 [ ] security https://blog.cloudflare.com/cyber-frontier-models/
 [ ] security MAESTRO https://bishopfox.com/blog/taking-maestro-in-stride-ai-threat-modeling-frameworks https://medium.com/@parvbajaj2000/from-stride-to-maestro-why-traditional-threat-modeling-falls-short-for-agentic-ai-d7e0b31923e7
 agent experience -- AXI -- 01 Token-efficient output = Use TOON format for ~40% token savings over JSON
@@ -130,6 +132,7 @@ agents -- building -- system prompt -- 2 goal = what it is trying to achieve
 agents -- building -- system prompt -- 3 reasoning = how to think
 agents -- building -- system prompt -- 4 format = what the final answer must look like
 agents -- building -- system prompt -- 5 tools = when to use tools
+agents -- building -- system prompt -- examples = https://github.com/asgeirtj/system_prompts_leaks
 agents -- building -- try a worflow first = may be enough: "Agentic systems often trade latency and cost for better task performance, and you should consider when this tradeoff makes sense" https://www.anthropic.com/engineering/building-effective-agents
 agents -- building -- WWWWK -- It doesn’t matter how cool your capabilities are = What users want is often at odds with what’s coolest
 agents -- building -- WWWWK -- Set up observability and evaluation from day one
@@ -278,6 +281,7 @@ challenges -- Adversarial User -- hate, extremism, illicit, attack planning, sel
 challenges -- Adversarial User -- jailbreaks
 challenges -- Adversarial User -- to themselves e.g. Mental health, Emotional reliance, Self-harm https://deploymentsafety.openai.com/gpt-5-4-thinking/disallowed-content-evaluations-with-challenging-prompts
 challenges -- AI autonomy is harder than it seems -- List of predictions for autonomous Tesla vehicles by Elon Musk https://en.wikipedia.org/wiki/List_of_predictions_for_autonomous_Tesla_vehicles_by_Elon_Musk
+challenges -- AI pilling = examples "pentest is loser thinking" https://raed.dev/blog/posts/proton-loser-thinking
 challenges -- asymmetry = the time saved is small and visible, and the cost of an unverified error is large and arrives later.
 challenges -- babysitting the AI = don’t want to spend more time correcting the AI than using it
 challenges -- bad data -- influence = e.g. https://responsiblestatecraft.org/israel-influence-chatgpt/
@@ -306,6 +310,10 @@ challenges -- deceptions = Pretends Partial Answer is Complete, Gives Overconfid
 challenges -- deployment gap = between lab/demo to actual use
 challenges -- deskilling of operators = "frog in a well" leading to inability to troubleshoot => Research. Think. Control. Argue. Challenge. https://dontpastetheai.com/student/
 challenges -- economic disruption
+challenges -- end game -- no more relationships -- 1. Other people exist = AI disintermediates everyone, so that we no longer need each other
+challenges -- end game -- no more relationships -- 2. other ppl want to hang out with you = When people’s sensorium becomes an infinite firehose of AI-generated superstimulus, why would they hang out with anyone?
+challenges -- end game -- no more relationships -- 3. You want to hang out with other ppl = The people in the AI utopia will have no skills, no education, no accomplishments. We’ll be lucky if they are even literate. They will not be worth talking to, and you won’t want to hang out with them.
+challenges -- end game -- no more relationships = +++ https://borretti.me/article/we-wont-just-hang-out
 challenges -- existential = https://en.wikipedia.org/wiki/Existential_risk_from_artificial_intelligence
 challenges -- first-mover disadvantage = OpenAI, Anthropic & Nvidia may not end up on top https://en.wikipedia.org/wiki/Law_of_the_handicap_of_a_head_start
 challenges -- frontier scarcity = access to frontier AI will soon be limited by economic and security constraints https://writing.antonleicht.me/p/cut-off
@@ -698,6 +706,7 @@ luddites -- neo-luddites
 luddites = not so simple, learnings from their stories https://www.lesswrong.com/posts/w3kjXWmgos56e3Z4u/learning-from-the-luddites-implications-for-a-modern-ai
 made out of meat = short sci-fi with aliens puzzled we are not machines http://www.terrybisson.com/theyre-made-out-of-meat-2/
 marketplaces -- https://agent-skills.md/
+MASS 'Multi-Agent Self-Supervision' = repeatedly optimizes multi-agent workflows, then distills collective intelligence from multi-agent systems and uses it as a self-supervision signal for RSI https://pub.sakana.ai/mass/
 material discovery = https://discoveredmaterials.com/research/#acecb9a5
 maths https://gowers.wordpress.com/2026/08/12/what-sort-of-maths-are-llms-good-at/
 MCP -- challenges -- overall -- vs. CLI -- tax = Every layer — Data → API → MCP — introduces an abstraction tax https://justin.poehnelt.com/posts/mcp-abstraction-tax/
@@ -749,8 +758,10 @@ Model Hardware Standard = some interface for AI to control lab equipment https:/
 model parity = Who topped the latest benchmark? Who had the most parameters?
 model welfare = essentially worrying about the “mental health” of AI bots and agents https://www.404media.co/someone-torturing-llms-in-a-robot-prison-has-triggered-the-dumbest-debate-in-ai-yet/
 models -- abliteration = identify and surgically remove some internal representations (e.g. responsible for content refusal) without retraining or fine-tuning, preserving the core language capabilities https://github.com/elder-plinius/OBLITERATUS
+models -- audio-visual dialogue = https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
 models -- beliefs = judgments a model appears to be forming about a user during a conversation: age, wealth, education level, gender... https://slashdot.org/story/25/05/24/1946203/people-should-know-about-the-beliefs-llms-form-about-them-while-conversing
 models -- cost effectiveness https://bestmodelforyourbudget.terrydjony.com/
+models -- cybersecurity = https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 models -- DE = Kolibri https://tej.as/blog/aleph-alpha-kolibri
 models -- efficiency
 models -- fast followers = 6-9 months behind the frontier (may be distillation)
@@ -1065,6 +1076,7 @@ tokenmaxxing -- Meta's "Claudeonomics" leaderboard
 tokenmaxxing = side-effect of using token consumption as a benchmark for productivity
 tokens -- BPE "Byte Pair Encoding" = a way of converting text into tokens
 tokens = https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them
+tokens/day worldwide https://tokensperday.com/
 tools -- declaration = should be self-explanatory, so developers understand how it works and can use it immediately, without having to look at the outputs and retry https://docs.google.com/document/d/1rtU1fRPS0bMqd9abMG_hc6K9OAI6soUy3Kh00toAgyk/
 tools -- server-side vs. client-side = https://docs.langchain.com/oss/javascript/langchain/tools#headless-tools
 TOON "Token-Oriented Object Notation" = compact, human-readable encoding of JSON data for LLM prompts https://toonformat.dev/

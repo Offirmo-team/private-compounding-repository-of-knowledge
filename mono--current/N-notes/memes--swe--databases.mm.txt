@@ -98,9 +98,12 @@ data store -- sequential consistency https://jepsen.io/consistency/models/sequen
 data store -- tombstone = a deleted record in a replica of a distributed data store. The tombstone is necessary, as distributed data stores use eventual consistency, where only a subset of nodes where the data is stored must respond before an operation is considered to be successful.  https://en.wikipedia.org/wiki/Tombstone_(data_store)
 data types -- pg -- integer, smallint, bigint
 data types -- pg = https://orm.drizzle.team/docs/column-types/pg
+data warehouse = https://posthog.com/blog/moving-off-duckdb
 DBMS (Database Management System)
 DevSecOps https://www.bytebase.com/
 differential dataflow = a data-parallel programming framework designed to efficiently process large volumes of data and to quickly respond to arbitrary changes in input collections https://github.com/TimelyDataflow/differential-dataflow
+file systems = +++ https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/
+financial transactions database = https://github.com/tigerbeetle/tigerbeetle
 git-based https://github.com/dolthub/dolt
 graph
 in-memory
