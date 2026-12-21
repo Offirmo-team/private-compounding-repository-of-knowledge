@@ -40,6 +40,7 @@ https://smallsharpsoftwaretools.com/tutorials/mise/
 
 https://github.com/sharkdp/fd
 
+https://micahkepe.com/blog/jsongrep/
 
 bash, jq etc.
 

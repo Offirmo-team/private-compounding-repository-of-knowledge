@@ -3,9 +3,10 @@ Ideas:
 - semantic, don't make me select a model
 - caching
   - normalization
+  - https://www.reddit.com/r/ClaudeCode/comments/1u0068l/i_built_an_l1l2_cache_for_my_ai_coding_assistant/
 - system one etc.
   - https://developers.openai.com/api/docs/guides/decisions
-- live model switch, e.g. to chatgpt if claude can't generate image
+- live model switch, e.g. to ChatGPT if claude can't generate image
 - Rich text
 - https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/
 - auto integrate best practices https://claude.dev/blog/getting-the-most-out-of-opus-5-5/

@@ -104,6 +104,7 @@ DevSecOps https://www.bytebase.com/
 differential dataflow = a data-parallel programming framework designed to efficiently process large volumes of data and to quickly respond to arbitrary changes in input collections https://github.com/TimelyDataflow/differential-dataflow
 file systems = +++ https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/
 financial transactions database = https://github.com/tigerbeetle/tigerbeetle
+geospatial = e.g. postGIS https://postgis.net/
 git-based https://github.com/dolthub/dolt
 graph
 in-memory
@@ -146,6 +147,7 @@ pg "PostgreSQL" = https://www.postgresql.org/
 pg -- backup https://thebuild.com/blog/pgxbackup-continuity-support-for-pgbackrest/
 pg -- durable exec = https://lucumr.pocoo.org/2025/11/3/absurd-workflows/
 pg -- exam https://www.postgresql.org/about/news/call-for-technical-members-3233/
+pg -- extensions -- beware of compatibility! = https://postgis.net/development/compatibility/
 pg -- full text search = https://planetscale.com/blog/introducing-tin
 pg -- job queue https://github.com/timgit/pg-boss
 pg -- pgmq

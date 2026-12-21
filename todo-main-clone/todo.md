@@ -16,7 +16,6 @@ Hello worlds
 
 
 mbo
-- fun https://threejs.org/
 - https://nyaa.sh/reviews/mac-mini-m6-emulation
 - cool https://loficities.com/
 
@@ -53,6 +52,7 @@ to check (blocked)
 
 
 reverse
+- https://dev.to/jasmin/series/40295
 - https://dev.to/erikch/top-5-ai-agent-patterns-for-frontend-devs-5g5m
 - https://dev.to/cole_halton_42f71d71b809b/claude-codes-tool-descriptions-changed-in-9-of-february-releases-and-44-in-october-a5k
 - https://dev.to/aobaworks/claude-code-hooks-not-working-8-fixes-and-a-debug-script-58jc
