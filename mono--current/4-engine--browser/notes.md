@@ -6,3 +6,8 @@
   - dislexia
   - Apple https://developer.apple.com/fonts/
   - GitHub https://monaspace.githubnext.com/
+
+effects
+
+- gradients https://feralui.dev/gradients
+- toys https://vectoys.com/toys

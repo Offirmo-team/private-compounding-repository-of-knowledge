@@ -25,3 +25,5 @@ https://developers.cloudflare.com/changelog/post/2026-10-02-introducing-web-sear
 
 explain
 [https://worksinprogress.co/issue/the-seven-vices-of-highly-effective-victorians/](https://worksinprogress.co/issue/the-seven-vices-of-highly-effective-victorians/)
+
+window https://code.claude.com/docs/en/context-window

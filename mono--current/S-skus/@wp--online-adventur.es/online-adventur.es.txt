@@ -1,0 +1,48 @@
+;;
+;; Domain:     online-adventur.es.
+;; Exported:   2026-12-22 21:19:59
+;;
+;; This file is intended for use for informational and archival
+;; purposes ONLY and MUST be edited before use on a production
+;; DNS server.  In particular, you must:
+;;   -- update the SOA record with the correct authoritative name server
+;;   -- update the SOA record with the contact e-mail address information
+;;   -- update the NS record(s) with the authoritative name servers for this domain.
+;;
+;; For further information, please consult the BIND documentation
+;; located on the following website:
+;;
+;; http://www.isc.org/
+;;
+;; And RFC 1035:
+;;
+;; http://www.ietf.org/rfc/rfc1035.txt
+;;
+;; Please note that we do NOT offer technical support for any use
+;; of this zone data, the BIND name server, or any other third-party
+;; DNS software.
+;;
+;; Use at your own risk.
+;; SOA Record
+online-adventur.es	3600	IN	SOA	crystal.ns.cloudflare.com. dns.cloudflare.com. 2054964099 10000 2400 604800 3600
+
+;; NS Records
+online-adventur.es.	86400	IN	NS	crystal.ns.cloudflare.com.
+online-adventur.es.	86400	IN	NS	hassan.ns.cloudflare.com.
+
+;; A Records
+online-adventur.es.	1	IN	A	75.2.60.5 ; cf_tags=cf-proxied:true
+
+;; CNAME Records
+test.online-adventur.es.	1	IN	CNAME	online-adventures.github.io. ; cf_tags=cf-proxied:true
+www.online-adventur.es.	1	IN	CNAME	online-adventures.netlify.app. ; cf_tags=cf-proxied:true
+
+;; MX Records
+online-adventur.es.	1	IN	MX	100 mx3.mail.ovh.net.
+online-adventur.es.	1	IN	MX	5 mx2.mail.ovh.net.
+online-adventur.es.	1	IN	MX	1 mx1.mail.ovh.net.
+
+;; TXT Records
+_github-pages-challenge-online-adventures.online-adventur.es.	1	IN	TXT	"79bc4aaafd8fe95463d544a220b92f"
+online-adventur.es.	1	IN	TXT	"v=spf1 include:mx.ovh.com -all"
+online-adventur.es.	1	IN	TXT	"1|www.online-adventur.es"
