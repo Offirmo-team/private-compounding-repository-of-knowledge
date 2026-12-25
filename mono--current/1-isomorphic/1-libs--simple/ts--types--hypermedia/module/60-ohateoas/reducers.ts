@@ -4,13 +4,13 @@ import type { Immutable } from "@monorepo-private/ts--types"
 import {
 	type ReducerAction,
 	ACTION_TYPEꘌNOOP,
-	type ActionNoop,
+	type Actionⳇnoop,
 	ACTION_TYPEꘌUPDATE_TO_NOW,
-	type ActionUpdateToNow,
+	type Actionⳇupdate_to_now,
 	ACTION_TYPEꘌSET,
-	type ActionSet_,
+	type Actionⳇset_,
 	ACTION_TYPEꘌHACK,
-	type ActionHack_,
+	type Actionⳇhack_,
 } from "./types.ts"
 
 /////////////////////////////////////////////////
@@ -32,27 +32,27 @@ function createꓽaction<SomeAction extends ReducerAction>(
 	} as SomeAction
 }
 
-function createꓽactionꘌnoop(): ActionNoop {
-	return createꓽaction<ActionNoop>({
+function createꓽactionꘌnoop(): Actionⳇnoop {
+	return createꓽaction<Actionⳇnoop>({
 		type: ACTION_TYPEꘌNOOP,
 	})
 }
 
-function createꓽactionꘌupdate_to_now(): ActionUpdateToNow {
-	return createꓽaction<ActionUpdateToNow>({
+function createꓽactionꘌupdate_to_now(): Actionⳇupdate_to_now {
+	return createꓽaction<Actionⳇupdate_to_now>({
 		type: ACTION_TYPEꘌUPDATE_TO_NOW,
 	})
 }
 
-function createꓽactionꘌset<State>(new_state: State): ActionSet_<State> {
-	return createꓽaction<ActionSet_<State>>({
+function createꓽactionꘌset<State>(new_state: State): Actionⳇset_<State> {
+	return createꓽaction<Actionⳇset_<State>>({
 		type: ACTION_TYPEꘌSET,
 		new_state,
 	})
 }
 
-function createꓽactionꘌhack<State>(custom_reducer: (state: Immutable<State>) => Immutable<State>): ActionHack_<State> {
-	return createꓽaction<ActionHack_<State>>({
+function createꓽactionꘌhack<State>(custom_reducer: (state: Immutable<State>) => Immutable<State>): Actionⳇhack_<State> {
+	return createꓽaction<Actionⳇhack_<State>>({
 		type: ACTION_TYPEꘌHACK,
 		custom_reducer,
 	})

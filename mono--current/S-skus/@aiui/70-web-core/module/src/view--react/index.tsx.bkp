@@ -1,0 +1,265 @@
+/////////////////////////////////////////////////
+/// <reference types="@types/dom-chromium-ai" />
+
+"use client"
+
+export interface SessionⳇProps {
+	restored_state?: undefined | Immutable<Partial<StateLib.Session>>
+}
+
+export function Session({ restored_state }: SessionⳇProps) {
+	const [state, setꓽstate] = React.useState<Immutable<StateLib.Session>>(StateLib.create(restored_state))
+	const [chromeBuiltinAISession, setꓽchromeBuiltinAISession] = React.useState<LanguageModel | undefined>(undefined)
+
+	const chrome_ai_session = React.useRef<null | Promise<LanguageModel>>(null)
+
+	React.useEffect(() => {
+		return () => {
+			chromeBuiltinAISession?.destroy()
+		}
+	}, [chromeBuiltinAISession])
+
+	const onꓽprompt = React.useCallback(function _onꓽprompt(message: string) {
+		onꓽinteraction()
+
+		console.log("onꓽprompt()", { message })
+
+		setꓽstate((previous) => {
+			return StateLib.prompt(previous, { text: message })
+		})
+
+		if (!chrome_ai_session.current) {
+			chrome_ai_session.current = createꓽChromeBuiltinAISession(StateLib.toꓽChromeBuiltInPrompt(state))
+		}
+
+		chrome_ai_session.current.then((model) => {
+			const input: LanguageModelPrompt = [
+				{
+					role: "user",
+					content: message,
+				},
+			]
+
+			console.log("prompting…", { model, input })
+			model.prompt(input).then((result) => {
+				console.log("inference result =", result)
+			})
+		})
+	}, [])
+
+	return (
+		<div key={state.uid} className="session o⋄border-colorꘌancillary">
+			<h3>
+				Chat: <code>[{state.uid}]</code> {StateLib.getꓽname(state)}
+			</h3>
+
+			<PastMessages session={state} />
+
+			<InProgress session={state} />
+
+			<hr />
+
+			<InputArea onSubmit={onꓽprompt} />
+		</div>
+	)
+}
+
+/////////////////////////////////////////////////
+
+function onꓽinteraction() {
+	void createꓽChromeBuiltinAISession()
+}
+
+// MUST be called from a user interaction (ex. click handler)
+// or ~"cannot initiate without a user gesture" when the model needs downloading
+async function createꓽChromeBuiltinAISession(
+	initialPrompts: LanguageModelCreateOptions["initialPrompts"] = [],
+): Promise<LanguageModel | undefined> {
+	if (!globalThis.LanguageModel) return undefined // SSR or unsupported browser
+
+	const core_options: LanguageModelCreateCoreOptions = {
+		// https://developer.chrome.com/docs/ai/prompt-api#add_expected_input_and_output
+		expectedInputs: [
+			{
+				type: "text",
+				languages: ["en"],
+			},
+			{
+				type: "audio",
+			},
+			{
+				type: "image",
+			},
+		],
+		expectedOutputs: [
+			// only text is supported as of 2026/12
+			{
+				type: "text",
+				languages: ["en"],
+			},
+			{ type: "tool-call" }, // from error msg
+		],
+		tools: [
+			//LanguageModelTool[];
+			{
+				name: "get_weather",
+				description: "Get current weather for a city.",
+				inputSchema: {
+					type: "object",
+					properties: {
+						city: { type: "string", description: "City name" },
+					},
+					required: ["city"],
+				},
+				execute: async (...args) => {
+					console.log("Tool called!", args)
+					return "maybe sunny"
+				},
+			},
+		],
+	}
+
+	const create_options: LanguageModelCreateOptions = {
+		...core_options,
+
+		//signal?: AbortSignal;
+		monitor(m) {
+			m.addEventListener("downloadprogress", (e) => {
+				console.log(`Downloaded ${e.loaded * 100}%`)
+			})
+		},
+
+		initialPrompts,
+	}
+
+	console.log("creating a model with", create_options)
+
+	return LanguageModel.create(create_options)
+}
+
+/////////////////////////////////////////////////
+
+interface PastMessagesⳇProps {
+	session: Immutable<StateLib.Session>
+}
+function PastMessages({ session }: PastMessagesⳇProps) {
+	return (
+		<div key="pm" className="o⋄border-colorꘌancillary">
+			{session.content.length === 0 && <p>Your word is my command…</p>}
+			{session.content.map((line) => {
+				return (
+					<p key={line.uid}>
+						{line.in_progress ? "⏳" : line.interrupted ? "❌" : "✅"}
+						<code>{line.uid}</code>
+						{line.text}
+					</p>
+				)
+			})}
+		</div>
+	)
+}
+
+/////////////////////////////////////////////////
+
+interface InProgressⳇProps {
+	session: Immutable<StateLib.Session>
+}
+
+function InProgress({ session }: InProgressⳇProps) {
+	return (
+		<div className="o⋄border-colorꘌancillary">
+			{session.in_progressⵧinference && (
+				<p>
+					<label htmlFor="in_progressⵧinference">Inferring…</label>
+					<progress id="in_progressⵧinference" />
+				</p>
+			)}
+			{session.in_progressⵧtool_call && (
+				<p>
+					<label htmlFor="in_progressⵧtool_call">Calling tool…</label>
+					<progress id="in_progressⵧtool_call" />
+				</p>
+			)}
+		</div>
+	)
+}
+
+/////////////////////////////////////////////////
+
+interface InputAreaⳇProps {
+	onSubmit: (message: string) => void
+}
+
+function InputArea({ onSubmit }: InputAreaⳇProps) {
+	const [value, setValue] = React.useState<string>(
+		"what's the weather in Sydney?",
+		//"explain the main points of https://eli.thegreenplace.net/2026/rusty-thoughts-on-parse-dont-validate/ (I'm a TS dev)",
+	)
+	const isꓽempty = value.trim().length === 0
+
+	function handleꓽsubmit(e: React.SubmitEvent<HTMLFormElement>) {
+		e.preventDefault()
+		if (isꓽempty) return
+
+		onSubmit(value.trim())
+		setValue("")
+	}
+
+	return (
+		<div className="input-area">
+			<form onSubmit={handleꓽsubmit}>
+				<textarea
+					className="o⋄widthꘌ100pc"
+					rows={5}
+					style={{
+						resize: "vertical",
+						minHeight: "5lh",
+						//border: "none",
+					}}
+					name="message"
+					value={value}
+					onChange={(e) => setValue(e.target.value)}
+					onKeyDown={submitꓽonꓽctrl_enter}
+				/>
+				<button type="submit" disabled={isꓽempty}>
+					Submit
+				</button>
+			</form>
+		</div>
+	)
+}
+
+function submitꓽonꓽctrl_enter(e: React.KeyboardEvent<HTMLTextAreaElement>) {
+	if (e.key !== "Enter") return
+	if (!(e.ctrlKey || e.metaKey)) return // metaKey = Cmd on macOS
+	if (e.nativeEvent.isComposing) return // IME composition in progress (CJK input etc.)
+
+	e.preventDefault()
+	// requestSubmit() (unlike submit()) fires the "submit" event → goes through onSubmit
+	e.currentTarget.form?.requestSubmit()
+}
+
+/////////////////////////////////////////////////
+
+/*
+export interface Props {
+	item: Immutable<ChatUIⳇItem>
+}
+
+export function ChatUiItem() {
+	return <>TODO</>
+}
+*/
+
+/////////////////////////////////////////////////
+
+import type { LanguageModel } from "@types/dom-chromium-ai"
+
+import "@monorepo-private/css--framework/css"
+import "@monorepo-private/font--mono--handwritten/css"
+import * as React from "react"
+
+import { assert_from, assertⵧnever_reached, assert } from "@monorepo-private/assert"
+import type { Immutable } from "@monorepo-private/ts--types"
+
+import * as StateLib from "../01-ontology/session/index.ts"

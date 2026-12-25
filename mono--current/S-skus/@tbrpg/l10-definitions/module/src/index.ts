@@ -5,5 +5,5 @@ export * from "./item.ts"
 export * from "./lib-sxc.ts"
 export * from "./logger.ts"
 
-// for convenience when dealing with elements (which have a UUID)
+// for convenience when dealing with elements (which have a UID)
 export { xxx_test_unrandomize_element } from "@monorepo-private/uuid"

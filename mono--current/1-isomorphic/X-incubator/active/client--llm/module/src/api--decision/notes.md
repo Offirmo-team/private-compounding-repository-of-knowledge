@@ -1,2 +1,4 @@
-- Google https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
--
+- Google
+  - https://github.com/explainers-by-googlers/decisions-api
+  - https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
+- https://dev.to/playfulprogramming/exploring-chromes-decisions-api-with-a-game-of-guess-who-3oe7

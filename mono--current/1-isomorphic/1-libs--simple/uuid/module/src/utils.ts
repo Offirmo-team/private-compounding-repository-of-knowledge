@@ -1,14 +1,12 @@
-import type { UUID, WithUUID } from "./types.ts"
-
 /////////////////////////////////////////////////
 
-function xxx_test_unrandomize_element<T extends WithUUID>(x: Readonly<T>, hint?: UUID): T {
+export function xxx_test_unrandomize_element<T extends WithUID>(x: Readonly<T>, hint?: UID): T {
 	return {
 		...x,
-		uuid: hint || "uu1~test~test~test~test~",
+		uid: hint || "uu1~test~test~test~test~",
 	}
 }
 
 /////////////////////////////////////////////////
 
-export { xxx_test_unrandomize_element }
+import type { UID, WithUID } from "./types.ts"

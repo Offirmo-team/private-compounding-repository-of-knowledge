@@ -5,7 +5,7 @@ import { type AchievementSnapshot } from "@tbrpg/state--achievements"
 import { getꓽitem as _get_item, getꓽitem_in_slot as _get_item_in_slot } from "@tbrpg/state--inventory"
 
 import { type Immutable } from "@monorepo-private/ts--types"
-import { type UUID } from "@monorepo-private/uuid"
+import { type UID } from "@monorepo-private/uuid"
 /////////////////////
 
 import type { UState } from "../types.ts"
@@ -29,15 +29,15 @@ function appraise_player_power(u_state: Immutable<UState>): number {
 	return power
 }
 
-function find_element(u_state: Immutable<UState>, uuid: UUID): Immutable<Element> | AchievementSnapshot | null {
+function find_element(u_state: Immutable<UState>, uid: UID): Immutable<Element> | AchievementSnapshot | null {
 	// only inventory for now
 	let possible_achievement: AchievementSnapshot | null = null
 	try {
-		possible_achievement = getꓽachievement_snapshot_by_temporary_id(u_state, uuid)
+		possible_achievement = getꓽachievement_snapshot_by_temporary_id(u_state, uid)
 	} catch (err) {
 		// not found, swallow
 	}
-	return possible_achievement || _get_item(u_state.inventory, uuid)
+	return possible_achievement || _get_item(u_state.inventory, uid)
 }
 
 function getꓽpending_engagements(

@@ -3,7 +3,7 @@
 import { InventorySlot } from "@tbrpg/definitions"
 
 import { type Immutable, enforceꓽimmutable } from "@monorepo-private/offirmo-state"
-import { type UUID } from "@monorepo-private/uuid"
+import { type UID } from "@monorepo-private/uuid"
 
 import { compareꓽitemsⵧby_slot_then_strength } from "./compare.ts"
 import { SCHEMA_VERSION } from "./consts.ts"
@@ -39,10 +39,10 @@ function _auto_sort(state: Immutable<State>): Immutable<State> {
 	}
 }
 
-function _internal_remove_item_from_unslotted(state: Immutable<State>, uuid: UUID): Immutable<State> {
-	const new_unslotted = state.unslotted.filter((i) => i.uuid !== uuid)
+function _internal_remove_item_from_unslotted(state: Immutable<State>, uid: UID): Immutable<State> {
+	const new_unslotted = state.unslotted.filter((i) => i.uid !== uid)
 	if (new_unslotted.length === state.unslotted.length)
-		throw new Error(`state-inventory: can’t remove item #${uuid}, not found!`)
+		throw new Error(`state-inventory: can’t remove item #${uid}, not found!`)
 
 	// removing won't change the sort order, so no need to auto-sort
 	return {
@@ -65,19 +65,19 @@ function add_item(state: Immutable<State>, item: Item): Immutable<State> {
 	})
 }
 
-function remove_item_from_unslotted(state: Immutable<State>, uuid: UUID): Immutable<State> {
+function remove_item_from_unslotted(state: Immutable<State>, uid: UID): Immutable<State> {
 	return _internal_remove_item_from_unslotted(
 		{
 			...state,
 			revision: state.revision + 1,
 		},
-		uuid,
+		uid,
 	)
 }
 
-function equip_item(state: Immutable<State>, uuid: UUID): Immutable<State> {
-	const item_to_equip = state.unslotted.find((i) => i.uuid === uuid)
-	if (!item_to_equip) throw new Error(`state-inventory: can’t equip item #${uuid}, not found!`)
+function equip_item(state: Immutable<State>, uid: UID): Immutable<State> {
+	const item_to_equip = state.unslotted.find((i) => i.uid === uid)
+	if (!item_to_equip) throw new Error(`state-inventory: can’t equip item #${uid}, not found!`)
 
 	const target_slot = item_to_equip.slot
 
@@ -92,7 +92,7 @@ function equip_item(state: Immutable<State>, uuid: UUID): Immutable<State> {
 		},
 		revision: state.revision + 1,
 	}
-	new_state = _internal_remove_item_from_unslotted(new_state, item_to_equip.uuid)
+	new_state = _internal_remove_item_from_unslotted(new_state, item_to_equip.uid)
 	if (item_previously_in_slot) {
 		new_state.unslotted = [...new_state.unslotted, item_previously_in_slot]
 	}

@@ -12,7 +12,7 @@ import { type Weapon, MAX_ENHANCEMENT_LEVEL, create, generate_random_demo_weapon
 function assert_shape(weapon: Readonly<Weapon>) {
 	expect(Object.keys(weapon)).to.have.lengthOf(9)
 
-	expect(weapon.uuid).to.equal("uu1~test~test~test~test~")
+	expect(weapon.uid).to.equal("uu1~test~test~test~test~")
 
 	expect(weapon.element_type).to.be.a("string")
 	expect(Enum.isType(ElementType, weapon.element_type)).to.be.true

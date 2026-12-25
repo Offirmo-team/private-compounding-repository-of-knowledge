@@ -1563,6 +1563,11 @@
 					type: "normal",
 				},
 				{
+					fqname: "zod",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
 					fqname: "tslib",
 					isꓽmonorepo: false,
 					type: "peer",
@@ -1574,6 +1579,11 @@
 				},
 				{
 					fqname: "@monorepo-private/scripts",
+					isꓽmonorepo: true,
+					type: "dev",
+				},
+				{
+					fqname: "@monorepo-private/ts--types",
 					isꓽmonorepo: true,
 					type: "dev",
 				},
@@ -1607,12 +1617,12 @@
 			isꓽphantom: false,
 			isꓽpublic: false,
 			layer: 0,
-			monorepo_deps_count: 4,
+			monorepo_deps_count: 5,
 			path‿rel: "1-isomorphic/1-libs--simple/uuid/",
 			precedence_group: 1,
 			precedence_pkg: 999,
 			precedence_subgroup: 1,
-			sibling_deps_count: 2,
+			sibling_deps_count: 3,
 		},
 		{
 			deps: [
@@ -5012,6 +5022,11 @@
 					type: "normal",
 				},
 				{
+					fqname: "limit-once",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
 					fqname: "tslib",
 					isꓽmonorepo: false,
 					type: "peer",
@@ -7842,6 +7857,41 @@
 					type: "normal",
 				},
 				{
+					fqname: "@monorepo-private/sync-store",
+					isꓽmonorepo: true,
+					type: "normal",
+				},
+				{
+					fqname: "@monorepo-private/timestamps",
+					isꓽmonorepo: true,
+					type: "normal",
+				},
+				{
+					fqname: "@monorepo-private/ts--types--hypermedia",
+					isꓽmonorepo: true,
+					type: "normal",
+				},
+				{
+					fqname: "@monorepo-private/uuid",
+					isꓽmonorepo: true,
+					type: "normal",
+				},
+				{
+					fqname: "@openfeature/core",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
+					fqname: "@openfeature/web-sdk",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
+					fqname: "typescript-string-enums",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
 					fqname: "react",
 					isꓽmonorepo: false,
 					type: "peer",
@@ -7862,6 +7912,11 @@
 					type: "dev",
 				},
 				{
+					fqname: "@monorepo-private/offirmo-state",
+					isꓽmonorepo: true,
+					type: "dev",
+				},
+				{
 					fqname: "@monorepo-private/scripts",
 					isꓽmonorepo: true,
 					type: "dev",
@@ -7872,17 +7927,32 @@
 					type: "dev",
 				},
 				{
-					fqname: "@monorepo-private/ts--types--hypermedia",
-					isꓽmonorepo: true,
-					type: "dev",
-				},
-				{
 					fqname: "@monorepo-private/vite--config--default",
 					isꓽmonorepo: true,
 					type: "dev",
 				},
 				{
+					fqname: "@types/chai",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+				{
+					fqname: "@types/dom-chromium-ai",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+				{
 					fqname: "@types/node",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+				{
+					fqname: "@types/react",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+				{
+					fqname: "chai",
 					isꓽmonorepo: false,
 					type: "dev",
 				},
@@ -7926,7 +7996,7 @@
 			isꓽphantom: false,
 			isꓽpublic: false,
 			layer: 0,
-			monorepo_deps_count: 9,
+			monorepo_deps_count: 13,
 			path‿rel: "S-skus/@aiui/70-web-core/",
 			precedence_group: 99,
 			precedence_pkg: 70,
@@ -7949,6 +8019,36 @@
 				{
 					fqname: "@monorepo-private/css--framework",
 					isꓽmonorepo: true,
+					type: "normal",
+				},
+				{
+					fqname: "@opentelemetry/api",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
+					fqname: "@opentelemetry/auto-instrumentations-web",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
+					fqname: "@opentelemetry/context-zone",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
+					fqname: "@opentelemetry/core",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
+					fqname: "@opentelemetry/instrumentation",
+					isꓽmonorepo: false,
+					type: "normal",
+				},
+				{
+					fqname: "@opentelemetry/sdk-trace",
+					isꓽmonorepo: false,
 					type: "normal",
 				},
 				{
@@ -17291,6 +17391,66 @@
 			path‿rel: "S-skus/@wp--online-adventur.es/90-final--web-app/",
 			precedence_group: 99,
 			precedence_pkg: 90,
+			precedence_subgroup: 11,
+			sibling_deps_count: 0,
+			sku: "@wp--online-adventur.es",
+		},
+		{
+			deps: [
+				{
+					fqname: "@monorepo-private/assert",
+					isꓽmonorepo: true,
+					type: "normal",
+				},
+				{
+					fqname: "tslib",
+					isꓽmonorepo: false,
+					type: "peer",
+				},
+				{
+					fqname: "@monorepo-private/config--typescript",
+					isꓽmonorepo: true,
+					type: "dev",
+				},
+				{
+					fqname: "@monorepo-private/scripts",
+					isꓽmonorepo: true,
+					type: "dev",
+				},
+				{
+					fqname: "@types/node",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+				{
+					fqname: "npm-run-all2",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+				{
+					fqname: "tslib",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+				{
+					fqname: "typescript",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+				{
+					fqname: "vitest",
+					isꓽmonorepo: false,
+					type: "dev",
+				},
+			],
+			fqname: "@wp--online-adventur.es/subdomain--www.online-adventur.es",
+			isꓽphantom: false,
+			isꓽpublic: false,
+			layer: 0,
+			monorepo_deps_count: 3,
+			path‿rel: "S-skus/@wp--online-adventur.es/subdomain--www.online-adventur.es/",
+			precedence_group: 99,
+			precedence_pkg: 999,
 			precedence_subgroup: 11,
 			sibling_deps_count: 0,
 			sku: "@wp--online-adventur.es",

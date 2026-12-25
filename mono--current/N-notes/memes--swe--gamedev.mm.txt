@@ -94,8 +94,10 @@ fun & cool -- true heroism
 fun -- a theory of fun for game design https://www.theoryoffun.com/
 gacha (gateway to gambling?)
 game as a harness = https://kylekukshtel.com/ai-harness-engineering-game-development-claude-code
+games -- Baldur’s Gate II = https://www.filfre.net/2026/12/baldurs-gate-ii/
 games -- Civilization 1 https://github.com/rajko-horvat/OpenCiv1
 games -- Civilization 3 https://openciv3.org/
+games -- Deus Ex = https://www.filfre.net/2026/11/deus-ex/
 games -- Doom
 games -- Pixie Hollow = "From that moment on, I was completely drawn into the world of fairies—it even deepened my love for nature. I can’t even remember how many hours I spent online day to night. There was always so much to do: gathering ingredients, dyeing clothes, shopping for new outfits, decorating my home, and playing Bubble Bounce, Firefly Light-Up, and Water Web. Pure magic. Please look at the photos and just feel the nostalgia with me 😔 btw, my in-game name was Cutesky" https://www.reddit.com/r/PixieHollow/comments/1kitzr2/any_pixies_out_there/
 games -- polybius = urban legend about a mysterious arcade video game https://en.wikipedia.org/wiki/Polybius_(urban_legend)

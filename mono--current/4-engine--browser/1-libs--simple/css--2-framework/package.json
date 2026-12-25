@@ -23,7 +23,8 @@
 	},
 	"dependencies": {
 		"@monorepo-private/assert": "workspace:*",
-		"@monorepo-private/style-once": "workspace:*"
+		"@monorepo-private/style-once": "workspace:*",
+		"limit-once": "catalog:"
 	},
 	"devDependencies": {
 		"@monorepo-private/config--typescript": "workspace:*",

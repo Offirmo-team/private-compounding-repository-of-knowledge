@@ -55,6 +55,7 @@ canary -- tokens = https://canarytokens.org/
 Capture The Flag (CTF) competitions = hacking contests consisting of challenges in categories such as web security, cryptography, reverse engineering, exploitation which are open to everyone
 castle-and-moat concept (legacy) = In castle-and-moat security, it is hard to obtain access from outside the network, but everyone inside the network is trusted by default. The problem with this approach is that once an attacker gains access to the network, they have free rein over everything inside. https://www.cloudflare.com/learning/security/glossary/what-is-zero-trust/
 cat-phishing
+certificates -- OneCRL = dynamic certificates revocation https://blog.mozilla.org/security/2015/03/03/revoking-intermediate-certificates-introducing-onecrl/
 checkout fraud = scalpers https://www.kasada.io/use-cases/checkout-fraud/
 china-nexus
 CIS benchmarks https://www.cisecurity.org/insights/blog/getting-to-know-the-cis-benchmarks
@@ -63,6 +64,7 @@ cloud -- Cloudbleed https://en.m.wikipedia.org/wiki/Cloudbleed
 compartmentalize - so your system is not all or nothing
 content scrapping = can be anti-competitive https://www.kasada.io/use-cases/content-scraping/
 Content security policy (CSP) https://web.dev/articles/csp
+cost asymmetry = example an attacker who guesses 2^32 S3 URLs will cost your service at least $1,700 on your AWS bill https://medium.com/@maciej.pocwierz/how-an-empty-s3-bucket-can-make-your-aws-bill-explode-934a383cb8b1
 CPE "Common Platform Enumeration" = a structured naming scheme for information technology systems, software, and packages. Based upon the generic syntax for Uniform Resource Identifiers (URI) https://nvd.nist.gov/products/cpe https://en.wikipedia.org/wiki/Common_Platform_Enumeration
 credential stealer = harvests browser data, SSH keys, npm tokens, GitHub CLI credentials, AWS secrets, and cryptocurrency wallets
 cryptographic safe = safe custody service for various technology owners who require secure offline storage of their cryptographic materials and other highly sensitive information
@@ -114,6 +116,7 @@ hacking kingpin = no remorse https://www.bbc.com/news/articles/cm2w0pvg4wko
 have I been pwned? https://www.troyhunt.com/
 high-risk communities = activists, journalists, human rights defenders, academics, and other employees associated with civil society organizations that are at heightened risk of being targeted by cyber threat actors because of their identity or work https://www.cisa.gov/audiences/high-risk-communities
 https://pwn.watch/ live pwn
+IDOR "Indirect Object Reference" = occurs when a resource can be accessed directly by its ID even when the user does not have proper authorization to access it. IDOR is a common mistake when using a separate service for storing files, such as a publicly readable Amazon S3 bucket. https://alexsci.com/blog/uuids-and-idor/
 In-the-Wild (ITW) exploit
 input -- never trust any input!
 input -- validate input from all untrusted sources - use whitelists not blacklists
@@ -122,8 +125,8 @@ input -- validation -- levels -- semantic validation = correctness of their valu
 input -- validation -- levels -- syntactic validation = correct syntax of structured fields (e.g. SSN, date, currency symbol).
 input -- validation -- levels : Syntactical and Semantic
 input -- validation aka data validation = testing of any input (or data) provided by a user or application against expected criteria i.e. to confirm that the data is in the correct format and within the constraints set by the application
-Internet Security Research Group (ISRG) https://www.abetterinternet.org/
 iphone lockdown mode = an optional, extreme protection that’s designed for the very few individuals who, because of who they are or what they do, might be personally targeted by some of the most sophisticated digital threats. Most people are never targeted by attacks of this nature. https://support.apple.com/en-us/105120
+ISRG "Internet Security Research Group" = https://www.abetterinternet.org/
 keep it simple - complexity increases the likelihood of security holes
 keep your attack surface to a minimum
 KEV "Known Exploited Vulnerability" = https://www.cisa.gov/known-exploited-vulnerabilities-catalog
@@ -139,17 +142,16 @@ list -- deny list = opposite of allowlist. It operates on an allow by default po
 living-off-the-Land techniques
 make sure you fail securely
 Malicious File Upload
-managed detection and response (MDR) = ~outsourced security https://expel.com/
+MDR "managed detection and response" = ~outsourced security https://expel.com/
 memory safe -- rewrites https://www.memorysafety.org/
 MFA = email, SMS, biometrics, FIDO keys, and authenticator apps. If an attacker gains access to either of these sources, they can gain access to the resource that the authentication source protects. https://expel.com/blog/poisonseed-downgrading-fido-key-authentications-to-fetch-user-accounts/
 Microsegmentation = practice of breaking up security perimeters into small zones to maintain separate access for separate parts of the network https://www.cloudflare.com/learning/security/glossary/what-is-zero-trust/
 MITRE = "the most important company you’ve never heard of" https://www.fastcompany.com/3017927/30mitre https://www.mitre.org/who-we-are
 network ACL
 network security -- lateral movement = when an attacker moves within a network after gaining access to that network. Lateral movement can be difficult to detect even if the attacker's entry point is discovered, because the attacker will have gone on to compromise other parts of the network. https://www.cloudflare.com/learning/security/glossary/what-is-lateral-movement/
-NIST "United States National Institute of Standards and Technology"  https://blog.cloudflare.com/nist-sp-1300-85/
+NIST "[US] National Institute of Standards and Technology"  https://blog.cloudflare.com/nist-sp-1300-85/
 NIST -- Computer Security Resource Center https://csrc.nist.gov/
 OAuth 2.0 PKCE flow = ???
-OneCRL = dynamic certificates revocation https://blog.mozilla.org/security/2015/03/03/revoking-intermediate-certificates-introducing-onecrl/
 OWASP Top 10:2025 -- A01:2025 - Broken Access Control
 OWASP Top 10:2025 -- A02:2025 - Security Misconfiguration
 OWASP Top 10:2025 -- A03:2025 - Software Supply Chain Failures
@@ -165,7 +167,7 @@ passkeys -- 2026/05 update = https://www.dashlane.com/blog/passkeys-long-way
 passkeys -- advocacy = https://scotthelme.co.uk/passkeys-are-not-a-trap/
 passkeys -- test https://github.com/Dashlane/passkeys-resources
 passkeys = a modern cryptographic alternative to passwords and seed phrases. Passkeys combine something you have (a physical device such as a laptop, mobile phone, or a security key like YubiKey) with something you are or know (a fingerprint, face, or PIN) to generate a cryptographic public/private key pair that secures an account.
-password -- peppering (pwd managers) https://passwordbits.com/salting-passwords/
+password -- peppering = (pwd managers) https://passwordbits.com/salting-passwords/
 permission systems = should be at ~OS level or false sense of security https://goldstein.lol/posts/deno-security/
 persistent, self-updating background daemon = bad https://news.ycombinator.com/item?id=50060694
 phone unlocking https://osservatorionessuno.org/blog/2026/05/demystifying-phone-unlocking-tools-a-technical-overview/
@@ -262,6 +264,7 @@ Tor -- challenges = example https://kaba.cx/posts/20261020_Tor/
 Tor -- onion addresses
 Tor -- oniux = Kernel-level Tor isolation for any Linux app  https://blog.torproject.org/introducing-oniux-tor-isolation-using-linux-namespaces/
 Tor -- relay https://blog.torproject.org/happy-families/
+toxic assets = They taint anything they touch. If they end up in logs, then logs must be kept secret. If they end up in URLs, then browser history must be kept secret. This is no small challenge. https://alexsci.com/blog/uuids-and-idor/
 tracing cookie https://www.buchodi.com/chatgpt-now-knows-what-you-do-on-other-websites-via-ad-collector/
 tracking devices = aka. airTag, tag compared security https://blog.adafruit.com/2026/03/05/tiles-security-is-so-bad-its-a-feature-for-stalkers/
 Trusted Execution Environments (TEEs, sometimes referred to as “enclaves”) are processing environments that enable secure execution of code by isolating themselves from the host system’s operating system, kernel, and hypervisor. This isolation is often achieved through hardware separation, making it difficult (but not impossible) for external systems to tamper with or inspect enclave processes. https://a16zcrypto.com/posts/article/trusted-execution-environments-tees-primer/

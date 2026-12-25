@@ -154,7 +154,7 @@ function create(
 
 	// TODO check multiple charac gain (should not happen)
 	return {
-		uuid: generate_uuid(),
+		uid: generate_uuid(),
 		hid,
 		good,
 		encounter: type === AdventureType.fight ? create_monster(rng, { level: character.attributes.level }) : null,

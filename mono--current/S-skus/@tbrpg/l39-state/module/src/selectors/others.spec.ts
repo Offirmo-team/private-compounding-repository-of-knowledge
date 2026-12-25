@@ -17,7 +17,7 @@ describe(`${LIB} - selectors - others`, function () {
 
 				const armor = u_state.inventory.slotted.armor
 
-				const element = find_element(u_state, armor!.uuid)
+				const element = find_element(u_state, armor!.uid)
 
 				expect(element).to.deep.equal(armor)
 			})

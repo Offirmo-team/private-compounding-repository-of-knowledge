@@ -1,11 +1,11 @@
 import type { BaseUState } from "@monorepo-private/offirmo-state"
 import type { PRNGState } from "@monorepo-private/random"
-import type { UUID } from "@monorepo-private/uuid"
+import type { UID } from "@monorepo-private/uuid"
 
 /////////////////////////////////////////////////
 
 interface State extends BaseUState {
-	uuid: UUID // for caching / debug. Do not mind.
+	uuid: UID // for caching / debug. Do not mind.
 
 	// underlying @monorepo-private/random state
 	prng_state: PRNGState

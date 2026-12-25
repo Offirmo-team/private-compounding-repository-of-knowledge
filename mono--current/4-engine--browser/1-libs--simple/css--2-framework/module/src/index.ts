@@ -1,4 +1,13 @@
+/////////////////////////////////////////////////
+
 import "./index.css"
-//import './**/*.@(js|jsx|ts|tsx)'
-import "./advanced/controls.ts"
-import "./atomic/atomic--dimension.ts"
+
+export function installꓽoffirmo__framework() {
+	_ic()
+	_id()
+}
+
+/////////////////////////////////////////////////
+
+import { install as _ic } from "./advanced/controls.ts"
+import { install as _id } from "./atomic/atomic--dimension.ts"

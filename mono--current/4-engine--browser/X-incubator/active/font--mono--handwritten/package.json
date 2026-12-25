@@ -6,7 +6,8 @@
 	"sideEffects": true,
 	"exports": {
 		".": "./module/src/index.tsx",
-		"./annotation-mono": "./module/src/annotation-mono/_entrypoint.ts"
+		"./annotation-mono": "./module/src/annotation-mono/_entrypoint.ts",
+		"./css": "./module/src/annotation-mono/index.css"
 	},
 	"scripts": {
 		"_check": "run-s check:ts",

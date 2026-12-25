@@ -191,8 +191,8 @@ change -- type -- experiment – temporary change intended to be visible to a sm
 change -- type -- technical only – invisible to customers
 change -- type -- user-facing – permanent change that users will notice
 change = what causes most of the failures
-changelog -- conventional https://github.com/conventional-changelog
-changelog -- standard https://keepachangelog.com/  https://common-changelog.org/
+changelog -- conventional = https://github.com/conventional-changelog
+changelog -- standard = https://keepachangelog.com/  https://common-changelog.org/
 CHOP "chat-oriented programming"
 CI (Continuous Integration) https://www.browserstack.com/guide/difference-between-continuous-integration-and-continuous-delivery
 CI -- merge queue
@@ -287,9 +287,10 @@ considered harmful -- NODE_ENV
 consistency = lack of consistency is the primary long-term killer of large codebases, because it makes it impossible to make any general improvements https://www.seangoedecke.com/large-established-codebases/
 constraints = "A developer vibe-coding a side project a dozen people will ever run, and a team keeping a ten-year-old enterprise system alive for another quarter, share almost no constraints worth naming, and most of the advice in circulation is really one of those two people telling the other how to live" https://x.com/addyosmani/status/2066595308629594363
 constructor
+containers -- docker
 containers -- podman https://docs.podman.io/en/latest/Introduction.html
-content age rating -- "Common Sense" Media (private org) https://www.commonsensemedia.org/about-us/our-mission/about-our-ratings
-content age rating -- culture = Different cultures have different standards for what is age-appropriate: some find graphic violence more acceptable than nudity, and some vice versa.
+content age rating -- "Common Sense" Media = private org https://www.commonsensemedia.org/about-us/our-mission/about-our-ratings
+content age rating -- culture = different cultures have different standards for what is age-appropriate: some find graphic violence more acceptable than nudity, and some vice versa.
 content age rating -- G (General) = aka Safe for School, Appropriate for ages 13+
 content age rating -- identify = content need to be identified and labelled as safe or unsafe for each age rating. Given the volume, human review may not be a practical option.
 content age rating -- PG (Parental Guidance) = aka Not Safe For School (NSFS) = Appropriate for ages 15+
@@ -528,6 +529,8 @@ express
 expressions -- immutable, statically analysable switches = e.g. prod/staging https://github.com/WinterTC55/proposal-minimum-common-api/issues/89
 extreme programming
 FAANG https://www.faangfire.com/
+feature flags -- concepts https://openfeature.dev/docs/category/concepts
+feature flags -- standard = https://openfeature.dev/
 feedback loop -- speed needed
 fields -- brownfield development = problem spaces needing the development and deployment of new software systems in the immediate presence of existing (legacy) software applications/systems https://en.wikipedia.org/wiki/Brownfield_(software_development)
 fields -- greenfield development = brand new software development projects that are not constrained by prior work

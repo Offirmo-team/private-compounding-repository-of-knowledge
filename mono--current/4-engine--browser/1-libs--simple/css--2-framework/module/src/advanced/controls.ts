@@ -1,20 +1,23 @@
 /////////////////////////////////////////////////
-
 // https://hackernoon.com/removing-that-ugly-focus-ring-and-keeping-it-too-6c8727fefcd2
-let has_seenꓽkey_usageⵧtab = false // so far
 
-const DEBUG = false
+const DEBUG = true
 
-/////////////////////
+/////////////////////////////////////////////////
 
-window.addEventListener("keydown", function onꓽkeydown(evt) {
-	if (evt.keyCode === 9) {
-		// tab => "I am a keyboard user"
-		if (DEBUG) console.info(`[@monorepo-private/css--framework] Keyboard usage detected! (tab key)`)
+export const install = once(() => {
+	window.addEventListener("keydown", function onꓽkeydown(evt) {
+		if (evt.key === "Tab") {
+			// tab => "I am a keyboard user"
+			if (DEBUG) console.info(`[@monorepo-private/css--framework] Keyboard usage detected! (tab key)`)
 
-		has_seenꓽkey_usageⵧtab = true
-		document.body.classList.add("user-is-tabbing")
+			document.body.classList.add("user-is-tabbing")
 
-		window.removeEventListener("keydown", onꓽkeydown)
-	}
+			window.removeEventListener("keydown", onꓽkeydown)
+		}
+	})
 })
+
+/////////////////////////////////////////////////
+
+import { once } from "limit-once"

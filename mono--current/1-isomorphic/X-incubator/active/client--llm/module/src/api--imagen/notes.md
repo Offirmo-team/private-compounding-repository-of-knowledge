@@ -1,1 +1,2 @@
-https://openai.com/index/introducing-images-2-6/
+- https://openai.com/index/introducing-images-2-6/
+- https://dev.to/googleai/nano-banana-is-back-with-everything-you-asked-for-and-even-more-3d6l?bb=265105

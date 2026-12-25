@@ -1,4 +1,5 @@
 #metoo
++++ a country is a farm
 /acc -- eu = https://eu-acc.com/
 1751-06-24 start of globalization with the founding of Manilla https://mail.blockworks.com/p/hard-money-is-bad-money
 1856 LLC "limited liability corporation" = is the greatest single discovery of modern times “Even steam and electricity are far less important than the limited liability corporation” https://blockworks.co/news/uniswap-duna-decentralization
@@ -16,7 +17,6 @@
 6 innovations that made the modern world = Glass, Cold, Sound, Clean, Time, Light https://www.theguardian.com/books/2014/oct/03/how-we-got-to-now-by-steven-johnson-six-innovations-made-modern-world
 6 stages big cycle https://x.com/RayDalio/status/2022788750388998543
 [ ] list of books to learn history https://paulgraham.com/raq.html
-a country is a farm
 a prohibition is only as strong as its enforcement
 A sheng of rice earns gratitude, a dou of rice earns enmity = Give someone a small measure of rice (sheng, about one liter) in a crisis, and they feel deep thankfulness. Give them a huge measure (dou, about ten liters), and they begin to expect it, grow greedy, and eventually resent you when it stops or when they feel overly indebted. Core lesson: Excessive, unconditional, or long-term financial and material handouts can foster dependency, breed entitlement, and turn a benefactor into an enemy. Kindness works best with boundaries and moderation.
 Abenomics = the economic strategy implemented by Shinzo Abe of Japan and is comprised of three arrows: monetary policy, fiscal stimulus and structural reforms https://coinmarketcap.com/academy/glossary/abenomics
@@ -237,6 +237,11 @@ https://whoisinspace.com/
 https://worldoffinewine.com/news-features/did-charles-darwin-save-wine
 https://www.construction-physics.com/p/how-an-oil-refinery-works
 https://www.famillechretienne.fr/40361/article/remi-brague-nous-voyons-lislam-avec-des-lunettes-chretiennes
+human progress -- global culture of sharing scientific research publicly = https://simmsreeve.com/blog/lucky/
+human progress -- global shared web = https://simmsreeve.com/blog/lucky/
+human progress -- GPU research = https://simmsreeve.com/blog/lucky/
+human progress -- open-source community = https://simmsreeve.com/blog/lucky/
+human progress -- unrestrictive global copyright law = https://simmsreeve.com/blog/lucky/
 human space flight https://mceglowski.substack.com/p/radiation-tradeoffs-for-mars
 industrial catastrophes = https://e360.yale.edu/digest/deepwater-horizon-deep-sea-recovery
 ineffective gov interventions = https://www.experimental-history.com/p/we-need-more-goat-sacrifices
@@ -272,6 +277,7 @@ loi du talion
 mafia -- https://en.wikipedia.org/wiki/Five_Families
 mafia -- Racketeer Influenced and Corrupt Organizations (RICO) Act =  1970 U.S. federal law designed to combat organized crime by targeting the leaders of criminal enterprises rather than just subordinates. It allows prosecutors to charge individuals with a "pattern of racketeering" (at least two acts within 10 years) for crimes committed on behalf of an organization.
 making big things
+many small decisions could have led to a dead end in human progress = https://simmsreeve.com/blog/lucky/
 martial arts https://en.wikipedia.org/wiki/Historical_European_martial_arts
 mass surveillance https://www.schneier.com/blog/archives/2026/09/25-years-of-mass-surveillance-is-enough.html
 maths https://www.quantabooks.org/books/six-math-essentials/
@@ -297,6 +303,7 @@ origin of life on Earth -- lithopanspermia = spallation + limited burning (no mo
 paleoartist https://en.wikipedia.org/wiki/Julius_T._Csotonyi
 peace treaties -- oldest https://www.livescience.com/archaeology/ancient-egyptians/we-have-found-traces-of-peace-thousands-of-years-old-fragment-of-worlds-oldest-known-peace-treaty-found-in-turkey
 peaceful transition of power = from a leadership to another, e.g. election, independance... https://en.wikipedia.org/wiki/Peaceful_transition_of_power
+planet -- temperature = https://www.explainxkcd.com/wiki/index.php/1732:_Earth_Temperature_Timeline
 pollution -- 12xx https://en.wikipedia.org/wiki/Pea_soup_fog
 population renewal
 potholes = https://thewalrus.ca/montreal-potholes/

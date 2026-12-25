@@ -16,7 +16,7 @@ function compare_weapons_by_potential(a: Immutable<Weapon>, b: Immutable<Weapon>
 	if (a_dmg !== b_dmg) return b_dmg - a_dmg
 
 	// fallback to other attributes
-	return compareꓽitemsⵧby_quality(a, b) || a.uuid.localeCompare(b.uuid)
+	return compareꓽitemsⵧby_quality(a, b) || a.uid.localeCompare(b.uid)
 }
 
 /////////////////////

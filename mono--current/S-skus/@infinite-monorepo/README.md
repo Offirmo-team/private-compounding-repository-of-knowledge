@@ -5,7 +5,15 @@
 
 ```json5
 {
+  name: "foo",
   description: "Intelligently pretty-print a JS object (and by extension, JSON), on node or browser",
+  license: "MIT", // this is a fork, credits due!
+  version: "0.0.2",
+  hasꓽside_effects: true,
+  isꓽapp: true,
+  status: "refactoring",
+  target: "browser",
+
   _overrides: {
     dependencies: {
       chalk: { type: "optional" },

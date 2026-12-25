@@ -22,7 +22,9 @@ function renderꓽmanager(state: ObservableState): HTMLElement {
 
 	// render the full UI:
 	import("@monorepo-private/css--foundation")
-	import("@monorepo-private/css--framework")
+	void import("@monorepo-private/css--framework").then(({ installꓽoffirmo__framework }) =>
+		installꓽoffirmo__framework(),
+	)
 	import("./index.css")
 
 	// 1. side panel

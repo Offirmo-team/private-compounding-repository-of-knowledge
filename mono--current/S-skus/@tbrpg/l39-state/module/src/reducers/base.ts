@@ -10,7 +10,7 @@ import * as InventoryState from "@tbrpg/state--inventory"
 import { complete_or_cancel_eager_mutation_propagating_possible_child_mutation } from "@monorepo-private/offirmo-state"
 import { type TimestampUTCMs, getꓽUTC_timestamp‿ms } from "@monorepo-private/timestamps"
 import { type Immutable } from "@monorepo-private/ts--types"
-import { type UUID } from "@monorepo-private/uuid"
+import { type UID } from "@monorepo-private/uuid"
 /////////////////////
 
 import { LIB } from "../consts.ts"
@@ -98,11 +98,11 @@ function update_to_now(
 
 interface EquipItemParams {
 	now_ms?: TimestampUTCMs // will be inferred if not provided
-	uuid: UUID
+	uid: UID
 }
 function equip_item(
 	previous_state: Immutable<State>,
-	{ now_ms = getꓽUTC_timestamp‿ms(), uuid }: EquipItemParams,
+	{ now_ms = getꓽUTC_timestamp‿ms(), uid }: EquipItemParams,
 ): Immutable<State> {
 	let state = previous_state
 	state = {
@@ -111,7 +111,7 @@ function equip_item(
 
 		u_state: {
 			...state.u_state,
-			inventory: InventoryState.equip_item(state.u_state.inventory, uuid),
+			inventory: InventoryState.equip_item(state.u_state.inventory, uid),
 			revision: previous_state.u_state.revision + 1,
 		},
 	}
@@ -121,14 +121,14 @@ function equip_item(
 
 interface SellItemParams {
 	now_ms?: TimestampUTCMs // will be inferred if not provided
-	uuid: UUID
+	uid: UID
 }
 function sell_item(
 	previous_state: Immutable<State>,
-	{ now_ms = getꓽUTC_timestamp‿ms(), uuid }: SellItemParams,
+	{ now_ms = getꓽUTC_timestamp‿ms(), uid }: SellItemParams,
 ): Immutable<State> {
 	let state = previous_state
-	state = _sell_item(state, uuid)
+	state = _sell_item(state, uid)
 	state = {
 		...state,
 		last_user_investment_tms: now_ms,

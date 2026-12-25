@@ -1,0 +1,17 @@
+/** Theme **/
+
+.session {
+	--o⋄font-family--main: monospace; /* to be inherited by children */
+
+	& code.id {
+		font-size: xx-small;
+	}
+}
+
+.session__content {
+}
+
+.session__content__line {
+	display: flex;
+	flex-direction: column;
+}

@@ -5,7 +5,7 @@ import * as RichText from "@monorepo-private/rich-text-format"
 import type { Immutable } from "@monorepo-private/ts--types"
 
 function renderꓽachievement_snapshotⵧshort(achievement_snapshot: Immutable<AchievementSnapshot>): RichText.Document {
-	const { uuid, icon, name, status, completion_rate } = achievement_snapshot
+	const { uid, icon, name, status, completion_rate } = achievement_snapshot
 
 	const builder = RichText.fragmentⵧinline().addClass("achievement", `achievement--${status}`)
 
@@ -48,13 +48,13 @@ function renderꓽachievement_snapshotⵧshort(achievement_snapshot: Immutable<A
 		builder.pushWeak(` - ${Math.round(percentage)}%`)
 	}*/
 
-	builder.addHints({ uuid })
+	builder.addHints({ uid })
 
 	return builder.done()
 }
 
 function renderꓽachievement_snapshotⵧdetailed(achievement_snapshot: Immutable<AchievementSnapshot>): RichText.Document {
-	const { uuid, icon, name, description, lore, status, completion_rate } = achievement_snapshot
+	const { uid, icon, name, description, lore, status, completion_rate } = achievement_snapshot
 	const element_tags = ["achievement"]
 
 	const builder = RichText.fragmentⵧblock().addClass("achievement")
@@ -116,7 +116,7 @@ function renderꓽachievement_snapshotⵧdetailed(achievement_snapshot: Immutabl
 		builder.pushWeak(`“${lore_text}“`, { classes: ["achievement__lore"] }).pushLineBreak()
 	}
 
-	builder.addHints({ uuid })
+	builder.addHints({ uid })
 
 	return builder.done()
 }
@@ -127,9 +127,9 @@ function renderꓽachievements_snapshot(
 	const builder = RichText.listⵧunordered().addClass("achievements-snapshot")
 
 	ordered_achievement_snapshots.forEach((achievement_snapshot) => {
-		const { uuid } = achievement_snapshot
-		//console.log(uuid)
-		builder.addSub(renderꓽachievement_snapshotⵧshort(achievement_snapshot), { id: uuid })
+		const { uid } = achievement_snapshot
+		//console.log(uid)
+		builder.addSub(renderꓽachievement_snapshotⵧshort(achievement_snapshot), { id: uid })
 	})
 
 	const $doc_list = builder.done()

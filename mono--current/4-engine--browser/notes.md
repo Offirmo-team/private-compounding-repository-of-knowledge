@@ -1,3 +1,10 @@
+## exports
+
+With the new React "server functions" / "use client" / "use server" model, needs to be tricky with exporting code that
+uses `window`.
+
+## tosort
+
 - button sounds https://buttons.joshwcomeau.com/
 - fonts
   - visually impaired

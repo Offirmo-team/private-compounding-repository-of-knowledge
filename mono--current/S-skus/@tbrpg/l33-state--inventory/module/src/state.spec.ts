@@ -100,7 +100,7 @@ describe(`${LIB} - state`, function () {
 			const item2: Item = generate_random_demo_weapon()
 			let state = create()
 			state = add_item(state, item1)
-			state = remove_item_from_unslotted(state, item1.uuid)
+			state = remove_item_from_unslotted(state, item1.uid)
 			state = add_item(state, item2)
 			expect(get_item_count(state), "item count").to.equal(1)
 			expect(state.unslotted[0]).to.deep.equal(item2)
@@ -142,7 +142,7 @@ describe(`${LIB} - state`, function () {
 			let state = create()
 			state = add_item(state, item1)
 			state = add_item(state, item2)
-			state = remove_item_from_unslotted(state, item1.uuid)
+			state = remove_item_from_unslotted(state, item1.uid)
 			expect(get_item_count(state), "item count").to.equal(1)
 			expect(state.unslotted).to.have.lengthOf(1)
 			expect(state.unslotted[0]).to.deep.equal(item2)
@@ -151,10 +151,10 @@ describe(`${LIB} - state`, function () {
 		it("should NOT remove from slots, only from backpack", function () {
 			let state = create()
 			state = add_item(state, DUMMY_ITEM)
-			state = equip_item(state, DUMMY_ITEM.uuid)
+			state = equip_item(state, DUMMY_ITEM.uid)
 
 			function remove_one() {
-				state = remove_item_from_unslotted(state, DUMMY_ITEM.uuid)
+				state = remove_item_from_unslotted(state, DUMMY_ITEM.uid)
 			}
 			expect(remove_one).to.throw("can’t remove item")
 			expect(remove_one).to.throw("not found")
@@ -177,7 +177,7 @@ describe(`${LIB} - state`, function () {
 			expect(get_equipped_item_count(state), "e1").to.equal(0)
 			expect(get_unequipped_item_count(state), "u1").to.equal(1)
 			expect(get_item_count(state), "i1").to.equal(1)
-			state = equip_item(state, DUMMY_ITEM.uuid)
+			state = equip_item(state, DUMMY_ITEM.uid)
 			expect(get_equipped_item_count(state), "e2").to.equal(1)
 			expect(get_unequipped_item_count(state), "u2").to.equal(0)
 			expect(get_item_count(state), "i1").to.equal(1)
@@ -188,7 +188,7 @@ describe(`${LIB} - state`, function () {
 
 			const item1: Item = generate_random_demo_weapon()
 			state = add_item(state, item1)
-			state = equip_item(state, item1.uuid)
+			state = equip_item(state, item1.uid)
 
 			expect(get_equipped_item_count(state), "e").to.equal(1)
 			expect(get_unequipped_item_count(state), "u").to.equal(0)
@@ -198,7 +198,7 @@ describe(`${LIB} - state`, function () {
 
 			const item2: Item = generate_random_demo_weapon()
 			state = add_item(state, item2)
-			state = equip_item(state, item2.uuid)
+			state = equip_item(state, item2.uid)
 
 			expect(get_equipped_item_count(state), "e").to.equal(1)
 			expect(get_unequipped_item_count(state), "u").to.equal(1)
@@ -228,7 +228,7 @@ describe(`${LIB} - state`, function () {
 			state = add_item(state, item1)
 			state = add_item(state, item2)
 			state = add_item(state, item3)
-			state = remove_item_from_unslotted(state, item1.uuid)
+			state = remove_item_from_unslotted(state, item1.uid)
 
 			const yielded_items = Array.from(iterables_unslotted(state))
 			//console.log(yielded_items)

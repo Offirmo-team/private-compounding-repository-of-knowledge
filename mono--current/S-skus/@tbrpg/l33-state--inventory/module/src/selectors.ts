@@ -5,7 +5,7 @@ import { type Armor } from "@tbrpg/logic--armors"
 import { type Weapon } from "@tbrpg/logic--weapons"
 
 import type { Immutable } from "@monorepo-private/ts--types"
-import { type UUID } from "@monorepo-private/uuid"
+import { type UID } from "@monorepo-private/uuid"
 
 import { type Item, type State } from "./types.ts"
 
@@ -27,14 +27,14 @@ function get_item_count(state: Immutable<State>): number {
 	return get_equipped_item_count(state) + get_unequipped_item_count(state)
 }
 
-function get_unslotted_item(state: Immutable<State>, uuid: UUID): Immutable<Item> | null {
-	const item: Item | undefined | null = state.unslotted.find((i) => i.uuid === uuid)
+function get_unslotted_item(state: Immutable<State>, uid: UID): Immutable<Item> | null {
+	const item: Item | undefined | null = state.unslotted.find((i) => i.uid === uid)
 	return item ? item : null
 }
 
-function getꓽitem(state: Immutable<State>, uuid: UUID): Immutable<Item> | null {
-	let item: Item | undefined | null = get_unslotted_item(state, uuid)
-	item = item || Object.values(state.slotted).find((i) => !!i && i.uuid === uuid)
+function getꓽitem(state: Immutable<State>, uid: UID): Immutable<Item> | null {
+	let item: Item | undefined | null = get_unslotted_item(state, uid)
+	item = item || Object.values(state.slotted).find((i) => !!i && i.uid === uid)
 	return item ? item : null
 }
 

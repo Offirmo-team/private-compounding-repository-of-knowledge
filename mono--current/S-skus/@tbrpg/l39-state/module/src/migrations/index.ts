@@ -153,6 +153,8 @@ const migrate_to_16x: LastMigrationStep<State, any> = (SXC, legacy_state, hints,
 	return state
 }
 
+// TODO migrate to 16 uuid -> uid
+
 const migrate_to_15: MigrationStep = (SXC, legacy_state, hints, previous, legacy_schema_version) => {
 	if (legacy_schema_version < 14) legacy_state = previous(SXC, legacy_state, hints)
 

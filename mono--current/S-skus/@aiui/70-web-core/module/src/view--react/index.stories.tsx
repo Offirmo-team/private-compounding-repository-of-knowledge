@@ -2,13 +2,13 @@
 
 import { create } from "../01-ontology/item/reducers.ts"
 
-import { type Props, ChatUiItem } from "./index.tsx"
+import { type SessionⳇProps, ChatUiItem } from "./index.tsx"
 
 export default {
 	component: ChatUiItem,
 	args: {
 		item: create(),
-	} satisfies Props,
+	} satisfies SessionⳇProps,
 } satisfies Meta‿v3
 
 /////////////////////////////////////////////////

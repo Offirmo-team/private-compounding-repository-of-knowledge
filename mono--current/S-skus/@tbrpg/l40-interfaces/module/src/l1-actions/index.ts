@@ -70,8 +70,8 @@ export interface ActionAcknowledgeEngagementMsgSeen extends BaseReducerAction, A
 	uids: Array<PendingEngagementUId>
 }
 
-export type ActionSet = ActionSet_<State>
-export type ActionHack = ActionHack_<State>
+export type ActionSet = Actionⳇset_<State>
+export type ActionHack = Actionⳇhack_<State>
 
 export type TBRPGAction =
 	| ActionPlay
@@ -84,8 +84,8 @@ export type TBRPGAction =
 	| ActionStartSession
 	| ActionRefreshLoggedInInfos
 	| ActionAcknowledgeEngagementMsgSeen
-	| ActionUpdateToNow
-	| ActionNoop
+	| Actionⳇupdate_to_now
+	| Actionⳇnoop
 	| ActionSet
 	| ActionHack
 
@@ -99,8 +99,8 @@ export function getꓽaction_types(): string[] {
 /////////////////////////////////////////////////
 
 export {
-	type ActionUpdateToNow,
-	type ActionNoop,
+	type Actionⳇupdate_to_now,
+	type Actionⳇnoop,
 
 	// for convenience
 	createꓽaction,
@@ -122,15 +122,15 @@ import {
 	createꓽaction__base,
 	createꓽaction,
 	ACTION_TYPEꘌUPDATE_TO_NOW,
-	type ActionUpdateToNow,
+	type Actionⳇupdate_to_now,
 	createꓽactionꘌupdate_to_now,
 	ACTION_TYPEꘌNOOP,
-	type ActionNoop,
+	type Actionⳇnoop,
 	createꓽactionꘌnoop,
 	ACTION_TYPEꘌHACK,
-	type ActionHack_,
+	type Actionⳇhack_,
 	createꓽactionꘌhack,
 	ACTION_TYPEꘌSET,
-	type ActionSet_,
+	type Actionⳇset_,
 	createꓽactionꘌset,
 } from "@monorepo-private/ts--types--hypermedia"

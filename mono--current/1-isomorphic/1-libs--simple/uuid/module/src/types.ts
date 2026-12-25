@@ -1,11 +1,10 @@
 /////////////////////////////////////////////////
 
-type UUID = string
+// Unique IDentifier
+export type UID = string
 
-interface WithUUID {
-	readonly uuid: UUID
+export interface WithUID {
+	readonly uid: UID
 }
 
 /////////////////////////////////////////////////
-
-export { type UUID, type WithUUID }

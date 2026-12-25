@@ -1,21 +1,23 @@
-import { describe, it, expect, expectTypeOf } from "vitest"
-
-import type { UUID, WithUUID } from "./types.ts"
+import type { UID, WithUID } from "./types.ts"
 
 /////////////////////////////////////////////////
 
 describe("@monorepo-private/uuid - types", () => {
-	it("should allow extending WithUUID", () => {
-		interface Test extends WithUUID {
-			another: UUID
+	it("should allow extending WithUID", () => {
+		interface Test extends WithUID {
+			another: UID
 		}
 
-		expectTypeOf<Test>().toHaveProperty("uuid").toEqualTypeOf<UUID>()
-		expectTypeOf<Test>().toHaveProperty("another").toEqualTypeOf<UUID>()
-		expectTypeOf<Test>().toExtend<WithUUID>()
+		expectTypeOf<Test>().toHaveProperty("uid").toEqualTypeOf<UID>()
+		expectTypeOf<Test>().toHaveProperty("another").toEqualTypeOf<UID>()
+		expectTypeOf<Test>().toExtend<WithUID>()
 
-		const test: Test = { uuid: "uu1", another: "uu1" }
+		const test: Test = { uid: "uu1", another: "uu1" }
 		// @ts-expect-error uuid is readonly
-		test.uuid = "uu2"
+		test.uid = "uu2"
 	})
 })
+
+/////////////////////////////////////////////////
+
+import { describe, it, expect, expectTypeOf } from "vitest"

@@ -17,7 +17,7 @@ describe(`${LIB} - selectors - inventory`, function () {
 
 				const armor = state.u_state.inventory.slotted.armor
 
-				const price = appraise_item_value(state.u_state, armor!.uuid)
+				const price = appraise_item_value(state.u_state, armor!.uid)
 
 				expect(price).to.equal(1)
 			})

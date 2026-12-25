@@ -6,7 +6,9 @@ import type { PathsForPages, GetConfigResponse, SearchCodecsForPages } from 'wak
 // prettier-ignore
 import type { getConfig as File_About_getConfig } from './pages/about'
 // prettier-ignore
-import type { getConfig as File_ChatsIndex_getConfig } from './pages/chats/index'
+import type { getConfig as File_ChatsIdIndex_getConfig } from './pages/chats/[id]/index'
+// prettier-ignore
+import type { getConfig as File_ChatsNewIndex_getConfig } from './pages/chats/new/index'
 // prettier-ignore
 import type { getConfig as File_Index_getConfig } from './pages/index'
 // prettier-ignore
@@ -17,7 +19,9 @@ import type { getConfig as File_Layout_getConfig } from './pages/_layout'
 // prettier-ignore
 type Page =
 | ({ path: '/about' } & GetConfigResponse<typeof File_About_getConfig>)
-| ({ path: '/chats' } & GetConfigResponse<typeof File_ChatsIndex_getConfig>)
+| ({ path: '/chats/[id]' } & GetConfigResponse<typeof File_ChatsIdIndex_getConfig>)
+| { path: '/chats'; render: 'static' }
+| ({ path: '/chats/new' } & GetConfigResponse<typeof File_ChatsNewIndex_getConfig>)
 | ({ path: '/' } & GetConfigResponse<typeof File_Index_getConfig>)
 | ({ path: '/whomai' } & GetConfigResponse<typeof File_WhomaiIndex_getConfig>)
 

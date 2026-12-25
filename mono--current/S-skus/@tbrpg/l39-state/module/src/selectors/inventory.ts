@@ -6,22 +6,22 @@ import { is_full } from "@tbrpg/state--inventory"
 import { type Item, getꓽitem as _get_item, getꓽitem_in_slot as _get_item_in_slot } from "@tbrpg/state--inventory"
 
 import { type Immutable } from "@monorepo-private/ts--types"
-import { type UUID } from "@monorepo-private/uuid"
+import { type UID } from "@monorepo-private/uuid"
 /////////////////////
 
 import type { UState } from "../types.ts"
 
 /////////////////////
 
-function appraise_item_value(u_state: Immutable<UState>, uuid: UUID): number {
-	const item = _get_item(u_state.inventory, uuid)
+function appraise_item_value(u_state: Immutable<UState>, uid: UID): number {
+	const item = _get_item(u_state.inventory, uid)
 	if (!item) throw new Error("appraise_item_value(): No item!")
 
 	return appraise_sell_value(item)
 }
 
-function appraise_item_power(u_state: Immutable<UState>, uuid: UUID): number {
-	const item = _get_item(u_state.inventory, uuid)
+function appraise_item_power(u_state: Immutable<UState>, uid: UID): number {
+	const item = _get_item(u_state.inventory, uid)
 	if (!item) throw new Error("appraise_item_power(): No item!")
 
 	return appraise_power(item)
@@ -35,8 +35,8 @@ function getꓽitem_in_slot(u_state: Immutable<UState>, slot: InventorySlot): Im
 	return _get_item_in_slot(u_state.inventory, slot)
 }
 
-function getꓽitem(u_state: Immutable<UState>, uuid: UUID): Immutable<Item> | null {
-	return _get_item(u_state.inventory, uuid)
+function getꓽitem(u_state: Immutable<UState>, uid: UID): Immutable<Item> | null {
+	return _get_item(u_state.inventory, uid)
 }
 
 function find_best_unequipped_armor(u_state: Immutable<UState>): Immutable<Armor> | null {

@@ -16,7 +16,7 @@ import * as WalletState from "@tbrpg/state--wallet"
 
 import { type TimestampUTCMs } from "@monorepo-private/timestamps"
 import { type Immutable } from "@monorepo-private/ts--types"
-import { type UUID } from "@monorepo-private/uuid"
+import { type UID } from "@monorepo-private/uuid"
 /////////////////////
 
 import { appraise_item_value, is_inventory_full } from "../selectors/index.ts"
@@ -96,14 +96,14 @@ function _receive_item(state: Immutable<State>, item: Item): Immutable<State> {
 	}
 }
 
-function _sell_item(state: Immutable<State>, uuid: UUID): Immutable<State> {
-	const price = appraise_item_value(state.u_state, uuid)
+function _sell_item(state: Immutable<State>, uid: UID): Immutable<State> {
+	const price = appraise_item_value(state.u_state, uid)
 
 	return {
 		...state,
 		u_state: {
 			...state.u_state,
-			inventory: InventoryState.remove_item_from_unslotted(state.u_state.inventory, uuid),
+			inventory: InventoryState.remove_item_from_unslotted(state.u_state.inventory, uid),
 			wallet: WalletState.add_amount(state.u_state.wallet, Currency.coin, price),
 		},
 	}
@@ -196,7 +196,7 @@ function _auto_make_room(state: Immutable<State>, options: { DEBUG?: boolean } =
 
 				if (e.quality === ItemQuality.common || freed_count === 0) {
 					//console.log('    - selling:', e)
-					state = _sell_item(state, e.uuid)
+					state = _sell_item(state, e.uid)
 					freed_count++
 					return
 				}

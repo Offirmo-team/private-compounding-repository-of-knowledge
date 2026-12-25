@@ -69,11 +69,14 @@
 2026-09-16 Jev / "system one" https://typesafe.ai/blog/introducing-system-one-models-and-jev
 2026-09-16 Model Welfare https://mustafa-suleyman.ai/a-warning-about-model-welfare
 2026-09-27 AI companies in fierce arms race to demonstrate their model is the most existentially threatening to humanity https://thecivilian.co.nz/2026/09/27/ai-companies-in-fierce-arms-race-to-demonstrate-their-model-is-the-most-existentially-threatening-to-humanity/ https://calnewport.com/its-time-to-investigate-the-ai-labs/
+2026-11-03 (claims of) weight-space programming https://honnibal.dev/blog/astra-read-write-misleading https://rikiyat.github.io/blog/weight-space-programming/
 2026-09-x = trying to 1) regulatory capture 2) abdicate of responsibility and blame https://www.theregister.com/ai-and-ml/2026/09/14/big-ai-sets-out-its-terms-for-regulatory-capture-and-calls-it-pace-the-frontier/5296067
 2026-09-x Dario Amodei "we must pace the frontier" https://darioamodei.com/post/we-must-pace-the-frontier
 2026-10 SI "Super Intelligence" = https://www.si.gov/
 2026-11-03 Revolut switches to self-hosted open weight models https://x.com/guillermoflor/status/2117379073785696395
 2026-11-13 case study of vibe-coding debacle: Humble Bundle https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/
+2026-12-19 official announcement of AI research prevention in Claude https://x.com/Sam_McCandlish/status/2134118897267728668
+2026-12-20 "time to declaude" = https://x.com/ylecun/status/2134295429923676256
 [ ] https://claude.dev/
 [ ] https://earendil.com/
 [ ] https://github.com/earendil-works
@@ -628,6 +631,7 @@ HiTL "Human-in-the-Loop" = integrate human judgment and oversight into automated
 HiTL -- "human-in-the-lead" = AI model where humans set intent and make judgments,
 HiTL = the only part of the loop with skin in the game https://nooneshappy.com/article/appearing-productive-in-the-workplace/
 HNSW "Hierarchical Navigable Small World" = graph for vector search https://www.pinecone.io/learn/series/faiss/hnsw/
+hooks -- troubleshooting = https://dev.to/aobaworks/claude-code-hooks-not-working-8-fixes-and-a-debug-script-58jc
 Horseless Age energy = https://www.vanderbiltcupraces.com/blog/article/greg_os_garage_the_first_automobile_publication_the_horseless_age
 https://pirateface.co/ = AI models preservation
 Hugging Face = "the GitHub of machine learning" = the collaboration platform for the machine learning community https://www.techtarget.com/whatis/definition/Hugging-Face huggingface.co
@@ -639,6 +643,8 @@ imagen -- Discrete Variational Auto Encoder (DVAE) = interesting low level read 
 imagen -- outpainting
 imagen -- techniques -- silhouette image
 imagen -- techniques -- underdrawings = https://samcollins.blog/underdrawings
+in Chrome browser -- built-in LLM = https://developer.chrome.com/docs/ai/built-in
+in Chrome browser = https://developer.chrome.com/docs/ai
 inference -- control -- control vector = a vector (technically a list of vectors, one per layer) that you can apply to model activations during inference to control the model's behavior without additional prompting https://vgel.me/posts/representation-engineering/
 inference -- control -- Representation Engineering (RepE) = an approach to enhancing the transparency of AI systems that draws on insights from cognitive neuroscience https://arxiv.org/abs/2310.01405
 inference = what happens when we prompt
@@ -995,6 +1001,7 @@ solutions -- https://www.snowflake.com/
 solutions -- identity platform for humans & AI agents = ??? https://stytch.com/
 solutions -- langchain = https://docs.langchain.com/oss/javascript/langchain/overview
 solutions -- langsmith = a framework-agnostic platform for building, debugging, and deploying AI agents and LLM applications https://docs.langchain.com/langsmith/home
+lineage = audit of how much is new or from the training data, e.g. open source, researcher's chats... https://www.garygitton.com/notes/rattle-lineage-audit
 solutions -- openRouter https://openrouter.ai/workspaces/default/keys
 solutions -- OpenWebUi https://openwebui.com/
 solutions -- security -- credentials https://github.com/onecli/onecli
@@ -1011,7 +1018,7 @@ standards -- open -- MCP "Model Context Protocol" https://modelcontextprotocol.i
 standards -- open -- MPP "Machine Payments Protocol" = (Stripe) https://stripe.com/blog/machine-payments-protocol
 standards -- open -- skills = https://agentskills.io/specification
 standards -- open -- UCP "universal commerce protocol" = (Google) https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/
-standards -- open -- WebMCP https://github.com/webmachinelearning/webmcp
+standards -- open -- WebMCP = https://github.com/webmachinelearning/webmcp
 stochastic
 stochastic -- non-&& = deterministic systems, models, or effects that lack random, probabilistic elements, meaning the same inputs always yield the same, predictable outputs https://www.mcherm.com/deterministic-programming-with-llms.html
 student/teacher pattern = an expensive teacher model that taught a cheaper student model

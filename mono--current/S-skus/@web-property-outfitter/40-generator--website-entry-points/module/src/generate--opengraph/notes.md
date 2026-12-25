@@ -1,1 +1,2 @@
-https://nextjs.org/docs/app/getting-started/metadata-and-og-images#static-open-graph-images
+- https://nextjs.org/docs/app/getting-started/metadata-and-og-images#static-open-graph-images
+- IMPORTANT: lang https://www.htmhell.dev/adventcalendar/2026/1/

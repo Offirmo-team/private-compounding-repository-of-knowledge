@@ -1,5 +1,12 @@
-/** Theme **/
+/** Structural **/
 
 .session {
-	--o⋄font-family--main: monospace; /* to be inherited by children */
+}
+
+.session__content {
+	display: flex;
+	flex-direction: column;
+}
+
+.session__content__line {
 }

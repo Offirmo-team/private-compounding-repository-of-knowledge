@@ -64,8 +64,11 @@ button:active:not(:disabled) {
 /* Reset the default appearance
  * https://css-tricks.com/html5-progress-element/
  * https://snook.ca/archives/html_and_css/animating-progress
+ *
+ * NOTE any styling de-style an ":indeterminate" progress, hence opting out of those ones (seen Chrome 2026/12)
+ * TODO fix "indeterminate" (is it possible?)
  */
-progress {
+progress:not(:indeterminate) {
 	--o⋄color⁚progress--bg: var(--o⋄color⁚bg--highlight--1);
 	--o⋄color⁚progress-border: var(--o⋄color⁚bg--highlight--1);
 	--o⋄color⁚progress-bar: var(--o⋄color⁚fg--main);

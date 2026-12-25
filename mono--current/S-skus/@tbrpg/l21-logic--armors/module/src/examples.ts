@@ -14,7 +14,7 @@ import type { Armor } from "./types.ts"
 /////////////////////
 
 const DEMO_ARMOR_1: Immutable<Armor> = enforceꓽimmutable<Armor>({
-	uuid: "uu1~test~demo~armor~0001",
+	uid: "uu1~test~demo~armor~0001",
 	element_type: ElementType.item,
 	slot: InventorySlot.armor,
 	base_hid: ARMOR_BASES[0]!.hid,
@@ -26,7 +26,7 @@ const DEMO_ARMOR_1: Immutable<Armor> = enforceꓽimmutable<Armor>({
 })
 
 const DEMO_ARMOR_2: Immutable<Armor> = enforceꓽimmutable<Armor>({
-	uuid: "uu1~test~demo~armor~0002",
+	uid: "uu1~test~demo~armor~0002",
 	element_type: ElementType.item,
 	slot: InventorySlot.armor,
 	base_hid: ARMOR_BASES[1]!.hid,

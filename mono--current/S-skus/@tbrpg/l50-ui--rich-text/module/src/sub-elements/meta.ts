@@ -55,7 +55,7 @@ function render_account_info(state: Immutable<Meta.State>, extra: Immutable<{[k:
 	const meta_infos = extra
 
 	/* TODO rework
-	meta_infos['internal user id'] = m.uuid
+	meta_infos['internal user id'] = m.uid
 	meta_infos['telemetry allowed'] = String(m.allow_telemetry)
 	if (m.email) meta_infos['email'] = m.email
 

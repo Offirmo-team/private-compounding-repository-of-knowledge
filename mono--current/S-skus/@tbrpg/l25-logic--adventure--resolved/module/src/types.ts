@@ -1,14 +1,7 @@
-import { type Armor } from "@tbrpg/logic--armors"
-import { type Monster } from "@tbrpg/logic--monsters"
-import { type Weapon } from "@tbrpg/logic--weapons"
-import { Enum } from "typescript-string-enums"
-
-import { type UUID } from "@monorepo-private/uuid"
-
 /////////////////////////////////////////////////
 
 // Note: matches @see AdventureArchetype['outcome']
-const GainType = Enum(
+export const GainType = Enum(
 	"level",
 	"health",
 	"mana",
@@ -24,10 +17,9 @@ const GainType = Enum(
 	"improvementⵧweapon",
 	"improvementⵧarmor",
 )
-type GainType = Enum<typeof GainType> // eslint-disable-line no-redeclare
+export type GainType = Enum<typeof GainType> // eslint-disable-line no-redeclare
 
-interface ResolvedAdventure {
-	readonly uuid: UUID
+export interface ResolvedAdventure extends WithUID {
 	hid: string
 	good: boolean
 	encounter: Monster | null
@@ -51,6 +43,9 @@ interface ResolvedAdventure {
 
 /////////////////////////////////////////////////
 
-export { GainType, type ResolvedAdventure }
+import { type Armor } from "@tbrpg/logic--armors"
+import { type Monster } from "@tbrpg/logic--monsters"
+import { type Weapon } from "@tbrpg/logic--weapons"
+import { Enum } from "typescript-string-enums"
 
-/////////////////////
+import { type UID, type WithUID } from "@monorepo-private/uuid"

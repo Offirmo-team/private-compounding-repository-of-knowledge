@@ -70,7 +70,7 @@ const DEMO_STATE: Immutable<State> = enforceꓽimmutable<State>(
 							qualifier2_hid: "twink",
 							quality: "artifact",
 							slot: "armor",
-							uuid: "uu1dVeWKOZSUO6TwAutd0gDr",
+							uid: "uu1dVeWKOZSUO6TwAutd0gDr",
 						},
 						weapon: {
 							base_hid: "scythe",
@@ -81,7 +81,7 @@ const DEMO_STATE: Immutable<State> = enforceꓽimmutable<State>(
 							qualifier2_hid: "twink",
 							quality: "artifact",
 							slot: "weapon",
-							uuid: "uu1IM5DRoi1a14hvaLCPPltm",
+							uid: "uu1IM5DRoi1a14hvaLCPPltm",
 						},
 					},
 					unslotted: [
@@ -94,7 +94,7 @@ const DEMO_STATE: Immutable<State> = enforceꓽimmutable<State>(
 							qualifier2_hid: "noob",
 							quality: "common",
 							slot: "weapon",
-							uuid: "uu1SCAdaa62Dv-QHaaDQ7Nwf",
+							uid: "uu1SCAdaa62Dv-QHaaDQ7Nwf",
 						} as Weapon,
 						{
 							base_hid: "shoes",
@@ -105,7 +105,7 @@ const DEMO_STATE: Immutable<State> = enforceꓽimmutable<State>(
 							qualifier2_hid: "mercenary",
 							quality: "legendary",
 							slot: "armor",
-							uuid: "uu15ixnqBzBX_IMsvJ2WV-sS",
+							uid: "uu15ixnqBzBX_IMsvJ2WV-sS",
 						} as Armor,
 						{
 							base_hid: "socks",
@@ -116,7 +116,7 @@ const DEMO_STATE: Immutable<State> = enforceꓽimmutable<State>(
 							qualifier2_hid: "noob",
 							quality: "common",
 							slot: "armor",
-							uuid: "uu1PJz7O5R5LLDmPYVUdGu77",
+							uid: "uu1PJz7O5R5LLDmPYVUdGu77",
 						} satisfies Armor,
 					],
 					unslotted_capacity: 20,
@@ -141,7 +141,7 @@ const DEMO_STATE: Immutable<State> = enforceꓽimmutable<State>(
 					good: true,
 					encounter: null,
 					hid: "found_random_mushroom",
-					uuid: "uu1FXVTOup-drVDr9t-nXR3a",
+					uid: "uu1FXVTOup-drVDr9t-nXR3a",
 				},
 				meta: {
 					is_logged_in: true,
@@ -194,7 +194,7 @@ const DEMO_STATE: Immutable<State> = enforceꓽimmutable<State>(
 						seed: -54321,
 						call_count: 6504,
 					},
-					uuid: "uu1IZxPCefT_N5wrZtkgVg3Q",
+					uid: "uu1IZxPCefT_N5wrZtkgVg3Q",
 				},
 				progress: {
 					achievements: {

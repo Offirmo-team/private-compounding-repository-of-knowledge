@@ -90,11 +90,11 @@ function create(
 
 		const starting_weapon = create_weapon(rng, STARTING_WEAPON_SPEC)
 		state = _receive_item(state, starting_weapon)
-		state = equip_item(state, { now_ms, uuid: starting_weapon.uuid })
+		state = equip_item(state, { now_ms, uid: starting_weapon.uid })
 
 		const starting_armor = create_armor(rng, STARTING_ARMOR_SPEC)
 		state = _receive_item(state, starting_armor)
-		state = equip_item(state, { now_ms, uuid: starting_armor.uuid })
+		state = equip_item(state, { now_ms, uid: starting_armor.uid })
 
 		state = _refresh_achievements(state) // there are some initial achievements
 		state = _ack_all_engagements(state) // clear engagements that may have been created by noisy initial achievements, distracting

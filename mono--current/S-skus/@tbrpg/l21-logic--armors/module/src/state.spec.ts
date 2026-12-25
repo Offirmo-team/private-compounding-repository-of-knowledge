@@ -12,7 +12,7 @@ import { type Armor, MAX_ENHANCEMENT_LEVEL, create, generate_random_demo_armor, 
 function assert_shape(armor: Readonly<Armor>) {
 	expect(Object.keys(armor)).to.have.lengthOf(9)
 
-	expect(armor.uuid).to.equal("uu1~test~test~test~test~")
+	expect(armor.uid).to.equal("uu1~test~test~test~test~")
 
 	expect(armor.element_type).to.be.a("string")
 	expect(Enum.isType(ElementType, armor.element_type)).to.be.true
@@ -64,7 +64,7 @@ describe(`${LIB} - state`, function () {
 				}),
 			)
 			expect(armor).to.deep.equal({
-				uuid: "uu1~test~test~test~test~",
+				uid: "uu1~test~test~test~test~",
 				element_type: ElementType.item,
 				slot: InventorySlot.armor,
 				base_hid: "socks",

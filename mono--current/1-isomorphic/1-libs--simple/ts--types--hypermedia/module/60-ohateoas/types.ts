@@ -10,10 +10,10 @@ export interface BaseReducerAction {
 	}
 }
 export interface ReducerAction extends BaseReducerAction {
-	type: string // a unique identifier of this action TODO type is too generic! should be name instead? or Id?
-	// html form uses name TODO rename
-
-	[k: string]: any // TODO better type
+	// a unique identifier of this action
+	// "type" seems to be the canonical name in flux/redux
+	// we prefix it with _ to not conflict with the action itself
+	_type: string
 }
 
 // https://react.dev/reference/react/useReducer#parameters
@@ -22,37 +22,38 @@ export type Reducer<State, Action = ReducerAction> = (
 	previous_state: Immutable<State>,
 	action: Immutable<Action>,
 ) => Immutable<State>
-export type ReducerWithoutAction<State> = (previous_state: Immutable<State>) => Immutable<State>
 
-export type ReducerMap<State, Action extends ReducerAction> = Record<Action["type"], Reducer<State, Action>>
+export type ReducerⵧWithoutAction<State> = (previous_state: Immutable<State>) => Immutable<State>
+
+export type ReducerⵧMap<State, Action extends ReducerAction> = Record<Action["_type"], Reducer<State, Action>>
 
 /////////////////////////////////////////////////
 // generic actions
 
 // classic TState
 export const ACTION_TYPEꘌUPDATE_TO_NOW = "utilⵧupdate_to_now"
-export interface ActionUpdateToNow extends ReducerAction {
-	type: typeof ACTION_TYPEꘌUPDATE_TO_NOW
+export interface Actionⳇupdate_to_now extends ReducerAction {
+	_type: typeof ACTION_TYPEꘌUPDATE_TO_NOW
 }
 
 // do nothing
 export const ACTION_TYPEꘌNOOP = "utilⵧnoop"
-export interface ActionNoop extends ReducerAction {
-	type: typeof ACTION_TYPEꘌNOOP
+export interface Actionⳇnoop extends ReducerAction {
+	_type: typeof ACTION_TYPEꘌNOOP
 }
 
 // for ex. restoring a game from cloud or a previous save
 export const ACTION_TYPEꘌSET = "utilⵧset"
-export interface ActionSet_<State> extends ReducerAction {
-	type: typeof ACTION_TYPEꘌSET
+export interface Actionⳇset_<State> extends ReducerAction {
+	_type: typeof ACTION_TYPEꘌSET
 	new_state: State
 }
 
 // for debug / hacks = ex. replenishing energy during local tests
 // should never make it to the server!
 export const ACTION_TYPEꘌHACK = "utilⵧhack"
-export interface ActionHack_<State> extends ReducerAction {
-	type: typeof ACTION_TYPEꘌHACK
+export interface Actionⳇhack_<State> extends ReducerAction {
+	_type: typeof ACTION_TYPEꘌHACK
 	custom_reducer: (state: Immutable<State>) => Immutable<State>
 }
 

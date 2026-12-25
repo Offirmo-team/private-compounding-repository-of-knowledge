@@ -487,6 +487,7 @@ ops -- toil
 optimizing anything other than the bottleneck is an illusion = if you optimize before the bottleneck, you'll have a backlog of materials (data? jobs/tasks?) at the bottleneck. If you optimize after the bottleneck, you'll have idle
 orchestrator -- kubernetes
 organizations
+OTLP (OpenTelemetry Protocol) = the vendor-neutral wire standard in OpenTelemetry for sending telemetry data—traces, metrics, logs, and (in development) profiles—from apps or collectors to observability backends
 outage -- generic mitigations -- blocklist
 outage -- generic mitigations -- code rollback
 outage -- generic mitigations -- data rollback
@@ -646,8 +647,9 @@ telemetry -- logs https://opentelemetry.io/docs/concepts/observability-primer/#l
 telemetry -- maps = Relationship information between time spans can be used to produce maps for services
 telemetry -- metrics -- application-based vs time-based
 telemetry -- metrics -- Metrics Semantic Conventions https://opentelemetry.io/docs/specs/semconv/general/metrics/
-telemetry -- metrics = Time spans can be aggregated by their attributes to produce metrics.
-telemetry -- openTelemetry https://opentelemetry.io/docs/concepts/observability-primer/
+telemetry -- metrics = time spans can be aggregated by their attributes to produce metrics.
+telemetry -- OTEL "openTelemetry" https://opentelemetry.io/docs/concepts/observability-primer/
+telemetry -- OTEL -- backends https://developers.cloudflare.com/ai-gateway/observability/otel-integration/#common-otel-backends
 telemetry -- see [[observability]]
 telemetry -- signals = system outputs that describe the underlying activity of the operating system and applications running on a platform. A signal can be something you want to measure at a specific point in time, like temperature or memory usage, or an event that goes through the components of your distributed system that you’d like to trace. You can group different signals together to observe the inner workings of the same piece of technology under different angles. https://opentelemetry.io/docs/concepts/signals/
 telemetry -- span -- events = events can happen during a time span

@@ -6,6 +6,7 @@
 2023-09 React -- server components https://www.joshwcomeau.com/react/server-components/
 2024 https://socket.dev/blog/tc39-advances-10-ecmascript-proposals-key-features-to-watch
 2026 clear website https://www.si.gov/
+2advanced.com/
 [ ] +++ https://dev.to/anze_kop1tar/acronyms-you-should-know-when-going-to-a-job-interview-369l
 [ ] 37signals suite https://stimulus.hotwired.dev/
 [ ] advanced architecture -- Background Synchronization API
@@ -75,6 +76,7 @@ architecture -- MVVM
 architecture -- SPC "Store-Presenter-Component" = Presenters operate on the stores, Components are unaware of S&P, they're wired together by the factories and react to store changes
 architecture -- SSR, ISR, CSR, PPR = see [rendering]
 ARIA "Accessible Rich Internet Applications" https://www.w3.org/WAI/ARIA/apg/
+AT (Assistive technology) = products, equipment, and systems that enhance learning, working, and daily living for persons with disabilities https://www.atia.org/home/at-resources/what-is-at/
 awards -- awwwards https://www.awwwards.com/websites/developer/
 Backends For Frontends (BFF) https://samnewman.io/patterns/architectural/bff/
 background patterns https://heropatterns.com/
@@ -285,6 +287,7 @@ figures -- 10 rules for better figures -- Rule 09: Message Trumps Beauty
 figures -- 10 rules for better figures -- Rule 10: Get the Right Tool
 figures -- 10 rules for better figures https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1003833
 fingerprinting https://amiunique.org/fingerprint https://github.com/fingerprintjs/fingerprintjs
+flash = https://ruffle.rs/
 flash of -- empty state = "you have no friends"
 flash of -- fallback font (FOFT)
 flash of -- Undefined Custom Elements (FOUCE) https://www.abeautifulsite.net/posts/flash-of-undefined-custom-elements/
@@ -459,7 +462,9 @@ puppeteer https://pptr.dev/
 PWA https://whatpwacando.today/ https://web.dev/learn/pwa
 quality -- why so rare? https://linear.app/blog/why-is-quality-so-rare
 React
-React
+React -- "use client" -- useEffect() = client is also executed during SSR, useEffect is the clean way to only execute in browser
+React -- "use client" = marks a boundary. Doesn't mean "browser only": It means "also send this code to the browser" https://react.dev/reference/rsc/use-client
+React -- "use server" = means "wrap this/those functions as server calls" https://react.dev/reference/rsc/use-server
 React -- 3 ways to store variables = https://www.readwriterachel.com/things-i-learned/2026/04/23/back-to-basics-react-variables.html
 React -- Building Bulletproof React Components = +++ https://shud.in/thoughts/build-bulletproof-react-components
 React -- error boundary = BEWARE it doesn't catch everything! https://github.com/bvaughn/react-error-boundary
@@ -467,6 +472,7 @@ React -- hooks
 React -- render props https://github.com/donavon/render-props/tree/develop
 React -- RSC "React server components" https://www.joshwcomeau.com/react/server-components/
 React -- RSC = architecture https://aurorascharff.no/posts/component-architecture-for-react-server-components/
+React -- server components = complex https://tonyalicea.dev/blog/understanding-react-server-components/ https://tanstack.com/blog/react-server-components https://www.developerway.com/posts/server-actions-for-data-fetching https://www.developerway.com/posts/react-server-components-performance https://dev.to/thebitforge/i-stopped-fighting-react-server-components-heres-what-finally-made-it-4cho
 React -- server… -- actions https://www.developerway.com/posts/server-actions-for-data-fetching
 React -- server… -- components
 React -- server… -- side rendering
@@ -478,11 +484,17 @@ realtime -- patterns -- push state
 realtime -- patterns -- push state diff
 realtime updates https://zknill.io/posts/how-to-adopt-realtime/
 redirections https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Redirections
-rendering strategy -- client-side rendering (CSR) = give customers ingredients to prepare themselves
-rendering strategy -- incremental static re-generation = refire cold plates
-rendering strategy -- partial pre-rendering
-rendering strategy -- server-side rendering (SSR) = cook dishes as orders come in
-rendering strategy -- static rendering = pre-cook everything
+rendering strategy -- CSR (client-side rendering) = "make it in the browser"
+rendering strategy -- kitchen analogy -- CSR (client-side rendering) = give customers ingredients to prepare themselves
+rendering strategy -- kitchen analogy -- incremental static re-generation = refire cold plates
+rendering strategy -- kitchen analogy -- partial pre-rendering
+rendering strategy -- kitchen analogy -- SSG https://waku.gg/#routing
+rendering strategy -- kitchen analogy -- SSR (server-side rendering) = cook dishes as orders come in https://waku.gg/#routing
+rendering strategy -- kitchen analogy -- static rendering = pre-cook everything
+rendering strategy -- PPR (partial pre-rendering) = “make the static bits early, dynamic bits when needed” middle of PPR and CSR
+rendering strategy -- SSG (static site generation) = pre-build, useful for SSO / static content that neds/can be very fast (doesn't scale if lot of content)
+rendering strategy -- SSG -- ISR (incremental static re-generation) = SSG that can refresh after deployment “make it once, refresh it sometimes”
+rendering strategy -- SSR (server-side rendering) = server pre-renders, browser hydrates, usually faster but needs a server “make it for every request”
 rendering strategy https://vercel.com/blog/how-to-choose-the-best-rendering-strategy-for-your-app
 requestAnimationFrame
 requestAnimationFrame -- double = https://github.com/ryanve/draf

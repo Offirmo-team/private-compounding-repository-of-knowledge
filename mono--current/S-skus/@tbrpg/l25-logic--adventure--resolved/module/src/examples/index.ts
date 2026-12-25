@@ -12,7 +12,7 @@ import { type ResolvedAdventure } from "../types.ts"
 // with skill gain
 const DEMO_ADVENTURE_01: Immutable<ResolvedAdventure> = enforceꓽimmutable<ResolvedAdventure>({
 	hid: "fight_lost_any",
-	uuid: "uu1~example~adventure~01",
+	uid: "uu1~example~adventure~01",
 	good: true,
 	encounter: DEMO_MONSTER_01,
 	gains: {
@@ -35,7 +35,7 @@ const DEMO_ADVENTURE_01: Immutable<ResolvedAdventure> = enforceꓽimmutable<Reso
 // with coin gain
 const DEMO_ADVENTURE_02: Immutable<ResolvedAdventure> = enforceꓽimmutable<ResolvedAdventure>({
 	hid: "dying_man",
-	uuid: "uu1~example~adventure~02",
+	uid: "uu1~example~adventure~02",
 	good: true,
 	encounter: null,
 	gains: {
@@ -58,7 +58,7 @@ const DEMO_ADVENTURE_02: Immutable<ResolvedAdventure> = enforceꓽimmutable<Reso
 // with loot gain
 const DEMO_ADVENTURE_03: Immutable<ResolvedAdventure> = enforceꓽimmutable<ResolvedAdventure>({
 	hid: "rare_goods_seller",
-	uuid: "uu1~example~adventure~03",
+	uid: "uu1~example~adventure~03",
 	good: true,
 	encounter: null,
 	gains: {
@@ -81,7 +81,7 @@ const DEMO_ADVENTURE_03: Immutable<ResolvedAdventure> = enforceꓽimmutable<Reso
 // with weapon enhancement gain
 const DEMO_ADVENTURE_04: Immutable<ResolvedAdventure> = enforceꓽimmutable<ResolvedAdventure>({
 	hid: "princess",
-	uuid: "uu1~example~adventure~04",
+	uid: "uu1~example~adventure~04",
 	good: true,
 	encounter: null,
 	gains: {

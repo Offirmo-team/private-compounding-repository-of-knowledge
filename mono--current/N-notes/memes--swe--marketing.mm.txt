@@ -45,7 +45,9 @@ CEMs -- not = Avoid images (esp. lifestyle/promotional) and use simple logos. Us
 CEMs -- SPAM compliance = consent of the recipient, accurate sender identification and a simple way to unsubscribe
 CEMs = offers, advertises, or promotes a product, service, or supplier, and includes promotional language, imagery, or links
 channels -- attacks = fishing https://fly.io/blog/kurt-got-got/
+clout = Attention, fame, credibility, or notoriety—often tied to followers, virality, or "clout chasing" (doing stunts or drama just for engagement)
 coding challenges = e.g. https://dev.to/challenges
+content factory https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49
 creativity is the new moat
 creator strategy
 cringe = https://www.cringebot3000.com/
@@ -84,8 +86,10 @@ mind share = When people think of examples of a product type or category, they u
 other people's castle = https://xlii.space/eng/malicious-software-on-google-ads/
 paid ads -- multiple scandals = https://www.linkedin.com/pulse/who-audits-google-fouanalytics-does-3-examples-dr-augustine-fou/
 presence -- AI skills = e.g. https://clerk.com/docs/guides/ai/skills
+presence -- dev.to = https://dev.to/googleai/
 presence -- GitHub = e.g. https://github.com/langchain-ai
 presence -- Hacker News -- case studies = https://news.ycombinator.com/from?site=uber.com
+presence -- Hacker News -- features = https://github.com/minimaxir/hacker-news-undocumented
 presence -- Hacker News = algorithm / penalties https://www.righto.com/2013/11/how-hacker-news-ranking-really-works.html
 presence -- Hacker News = https://www.sammystraus.com/#i-posted-to-hn-and-then-my-website-was-flooded-with-ai-bot-traffic
 presence -- marketplaces
@@ -97,9 +101,9 @@ presence -- social networks -- LinkedIn -- https://typegrow.com/tools/linkedin-t
 presence -- stores -- app stores
 presence -- stores -- app stores -- screenshots https://before.click/
 presence -- stores -- webextensions
-presence -- wikipedia -- beware: notability, neutrality, primary source
+presence -- wikipedia -- beware = notability, neutrality, primary source
 presence -- wikipedia = e.g. https://en.wikipedia.org/wiki/N8n
-reputation example of Meta = long history of anti-competitive, censorial, and invasive practices https://www.eff.org/deeplinks/2025/01/mad-meta-dont-let-them-collect-and-monetize-your-personal-data
+reputation -- case study -- Meta = long history of anti-competitive, censorial, and invasive practices https://www.eff.org/deeplinks/2025/01/mad-meta-dont-let-them-collect-and-monetize-your-personal-data
 reputation management -- REPCOM
 reputation management = https://en.wikipedia.org/wiki/Reputation_management
 SEO -- agentic -- insights = https://knownagents.com/insights
@@ -124,6 +128,7 @@ web property -- CTAs = needed everywhere!
 web property -- docs
 web property -- free tools = tools / calculators = SEO magnet e.g. https://lorikeet.tools/
 web property -- integrations = e.g. https://www.lorikeetcx.ai/integrations
+web property -- investor = dedicated minisite?
 web property -- landing -- "get"xyz
 web property -- landing -- "nominate a customer" = e.g. https://www.lorikeetcx.ai/nominate
 web property -- landing -- contact

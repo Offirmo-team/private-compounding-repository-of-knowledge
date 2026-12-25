@@ -1,13 +1,30 @@
-Ideas:
+## concepts
+
+two types of APIs:
+
+- task APIs that allow developers to access well-defined built-in AI capabilities, such as the Translator API or the
+  Summarizer API
+- free-form Prompt API
+
+## End products
+
+- innovative llm client [notes.md](../../../../../S-skus/%7Egenai/notes.md)
+- factory?
+- company?
+
+## Ideas / goals
 
 - semantic, don't make me select a model
+- high level API e.g. summarize, get_vibe
+  - decision / system one etc. https://developers.openai.com/api/docs/guides/decisions
+    https://www.gradiated.com/library/train-your-own-decision-model/
+  - structured output
+    https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html
 - caching
   - normalization
   - https://www.reddit.com/r/ClaudeCode/comments/1u0068l/i_built_an_l1l2_cache_for_my_ai_coding_assistant/
-- system one etc.
-  - https://developers.openai.com/api/docs/guides/decisions
 - live model switch, e.g. to ChatGPT if claude can't generate image
-- Rich text
+- Rich text?
 - https://simonwillison.net/2026/Oct/3/default-hard-budget-caps/
 - auto integrate best practices https://claude.dev/blog/getting-the-most-out-of-opus-5-5/
 - cost reduction
@@ -30,11 +47,6 @@ Ideas:
 - personas
 - auto retry if gated https://ounapuu.ee/posts/2026/11/19/unsafeguards/
 
-End products:
-
-- innovative llm client [notes.md](../../../../../S-skus/%7Egenai/notes.md)
-
 Agents
 
 - https://www.anthropic.com/research/building-effective-agents
--

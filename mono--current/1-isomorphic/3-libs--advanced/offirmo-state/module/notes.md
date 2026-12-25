@@ -11,7 +11,7 @@ What we want to know?
 - backups
   - chain of backups
   - protection against bad migrations
-  - "oldest" in term of schema version
+  - "oldest" in terms of schema version
 - reconciliation
   - most investment / "most effort spent" / "freshest"
 
@@ -25,5 +25,7 @@ Types of change
   - time elapsed (with no user action)
   - shared state = guild update? ranking update? trade update (ex. successfully sold item)? TODO review
 
-TODO review https://automerge.org/docs/quickstart/ TODO review "Conflict Free Replicated Data types (CRDTs)"
-https://vlcn.io/blog/gentle-intro-to-crdts.html
+TODO
+
+- TODO review https://automerge.org/docs/quickstart/
+- TODO review "Conflict Free Replicated Data types (CRDTs)" https://vlcn.io/blog/gentle-intro-to-crdts.html

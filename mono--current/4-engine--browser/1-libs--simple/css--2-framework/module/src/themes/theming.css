@@ -1,11 +1,11 @@
-
 /* NOTE about o⋄error-report
  * This is special:
  * - we want high readability so, so we force a default mode
  * - we select *dark* mode to hint at dev (but could have selected light as well, no big deal)
  */
 
-[data-o-theme], .o⋄error-report {
+[data-o-theme],
+.o⋄error-report {
 	/* We need to re-set the var usages
 	 * To allow local overrides of the styles down in the DOM
 	 */
@@ -45,7 +45,6 @@
 	accent-color:         var(--o⋄color⁚accent);
 	scrollbar-color:      var(--o⋄color⁚bg--highlight--1) var(--o⋄color⁚bg--main); /* <scrollbar color> <scrollbar track color> */
 
-
 	/* Order is important
 	 * https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text/Styling_links
 	 *
@@ -65,12 +64,12 @@
 	  - should be able to tell an already clicked link https://mashable.com/article/google-black-links
 	 */
 
-	a, svg|a { XXX namespace!!!
+	a,
+	svg|a {
 		/* a color are being overwritten by the default style.
 		 * make it specific and inheritable
 		 */
 		color: var(--o⋄color⁚fg--link);
-
 
 		&:visited {
 			color: var(--o⋄color⁚fg--link--visited);

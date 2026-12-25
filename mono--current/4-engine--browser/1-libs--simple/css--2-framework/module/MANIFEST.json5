@@ -1,8 +1,8 @@
 {
 	name: "css--framework",
 	description: "Small reusable CSS classes",
-	hasꓽside_effects: true,
-	target: "browser",
+	hasꓽside_effects: true, // CSS
+	//target: "browser",
 
 	_overrides: {
 		dependencies: {

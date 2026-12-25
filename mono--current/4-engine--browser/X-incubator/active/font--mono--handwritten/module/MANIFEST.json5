@@ -1,3 +1,11 @@
 {
 	hasꓽside_effects: true, // CSS + asset registration
+
+	_overrides: {
+		files: {
+			packageᐧjson: {
+				"|exports|./css": "./module/src/annotation-mono/index.css",
+			},
+		},
+	},
 }

@@ -1,7 +1,7 @@
 import { Enum } from "typescript-string-enums"
 
 import { type NodeⳇLike } from "@monorepo-private/rich-text-format"
-import { type WithUUID } from "@monorepo-private/uuid"
+import { type WithUID } from "@monorepo-private/uuid"
 
 /////////////////////////////////////////////////
 
@@ -24,7 +24,7 @@ const ElementType = Enum(
 )
 type ElementType = Enum<typeof ElementType> // eslint-disable-line no-redeclare
 
-interface Element extends WithUUID {
+interface Element extends WithUID {
 	element_type: ElementType
 	// TODO add schema version ?
 }

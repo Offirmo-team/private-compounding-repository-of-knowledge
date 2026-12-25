@@ -12,9 +12,9 @@ function useReducer<S, A extends AnyActionArg>(
 	initialState: S,
 ): [S, ActionDispatch<A>];
  */
-export interface SyncReducerFns<State, InitParams, Action extends ReducerAction> {
+export interface SyncReducerFns<State, Paramsⳇinit, Action extends ReducerAction> {
 	reducer: Reducer<State, Action>
-	init(args?: InitParams): Immutable<State> // slight departure from React = making the init args optional
+	init(args?: Immutable<Paramsⳇinit>): Immutable<State> // slight departure from React = making the init args optional
 }
 
 /////////////////////////////////////////////////
