@@ -8022,6 +8022,11 @@
 					type: "normal",
 				},
 				{
+					fqname: "@monorepo-private/uuid",
+					isꓽmonorepo: true,
+					type: "normal",
+				},
+				{
 					fqname: "@opentelemetry/api",
 					isꓽmonorepo: false,
 					type: "normal",
@@ -8131,7 +8136,7 @@
 			isꓽphantom: false,
 			isꓽpublic: false,
 			layer: 0,
-			monorepo_deps_count: 7,
+			monorepo_deps_count: 8,
 			path‿rel: "S-skus/@aiui/90-waku/",
 			precedence_group: 99,
 			precedence_pkg: 90,
