@@ -597,6 +597,8 @@ UI -- layout -- masonry
 UI -- layout -- table
 UI -- layout -- tree
 UI -- loading skeleton = a simplified version of the UI shown during loading
+UI -- margins and gaps = https://kyleshevlin.com/prefer-gaps-to-margins/
+UI -- media object = a small image with description/details on the side https://www.stubbornella.org/2010/06/25/the-media-object-saves-hundreds-of-lines-of-code/
 UI -- micro interactions = for buttons, forms, selection controls, modals, navigation, and more https://www.typeui.sh/micro-interactions
 UI -- modes https://en.wikipedia.org/wiki/User_interface#Modalities_and_modes
 UI -- overlays -- avoid https://www.nngroup.com/articles/overuse-of-overlays/

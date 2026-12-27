@@ -249,6 +249,7 @@ challenges -- UX -- 6 Accessibility = Open the door for 75% of non-English speak
 challenges -- UX -- 7 Protocol Design = Unlock better UX at the protocol layer.
 challenges -- UX -- 8 Daily Operations = Polish the flows people use every day.
 challenges -- UX https://ethux.design/
+chat control https://fightchatcontrol.eu/chat-control-overview
 client diversity = green > yellow > red https://clientdiversity.org/
 CLOB "Central Limit Order Book" = system where all buy and sell orders for an asset are collected, sorted, and matched based on price and time priority
 code is law "Hundreds of millions stolen in a spree of massive crypto heists - but the hackers say they broke no laws" https://www.journeyman.tv/film/8785
@@ -626,6 +627,7 @@ perps = perpetual futures
 physical cryptocurrency -- woodchain = more of a mind experiment https://woodcoincrypto.com/
 Plasma https://www.plasma.to/
 Polygon
+polymarket -- authoritative websites drowned in bot requests = for arbitraging e.g. https://stephenfollows.com/p/what-just-happened-to-thenumberscom-should-worry-us-all
 polymarkets -- arbitrage https://x.com/browomo/status/2018630984015483061
 ponzi https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25794
 Popmart = physical NFT

@@ -69,10 +69,10 @@
 2026-09-16 Jev / "system one" https://typesafe.ai/blog/introducing-system-one-models-and-jev
 2026-09-16 Model Welfare https://mustafa-suleyman.ai/a-warning-about-model-welfare
 2026-09-27 AI companies in fierce arms race to demonstrate their model is the most existentially threatening to humanity https://thecivilian.co.nz/2026/09/27/ai-companies-in-fierce-arms-race-to-demonstrate-their-model-is-the-most-existentially-threatening-to-humanity/ https://calnewport.com/its-time-to-investigate-the-ai-labs/
-2026-11-03 (claims of) weight-space programming https://honnibal.dev/blog/astra-read-write-misleading https://rikiyat.github.io/blog/weight-space-programming/
 2026-09-x = trying to 1) regulatory capture 2) abdicate of responsibility and blame https://www.theregister.com/ai-and-ml/2026/09/14/big-ai-sets-out-its-terms-for-regulatory-capture-and-calls-it-pace-the-frontier/5296067
 2026-09-x Dario Amodei "we must pace the frontier" https://darioamodei.com/post/we-must-pace-the-frontier
 2026-10 SI "Super Intelligence" = https://www.si.gov/
+2026-11-03 (claims of) weight-space programming https://honnibal.dev/blog/astra-read-write-misleading https://rikiyat.github.io/blog/weight-space-programming/
 2026-11-03 Revolut switches to self-hosted open weight models https://x.com/guillermoflor/status/2117379073785696395
 2026-11-13 case study of vibe-coding debacle: Humble Bundle https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/
 2026-12-19 official announcement of AI research prevention in Claude https://x.com/Sam_McCandlish/status/2134118897267728668
@@ -415,7 +415,8 @@ coding -- challenges -- code size explosion = "Velocity without comprehensibilit
 coding -- challenges -- cognitive debt = loss of understanding of the system by the humans, preventing further work https://simonwillison.net/2026/Feb/15/cognitive-debt/
 coding -- challenges -- day 2 = The challenge of revising, maintaining, further developing, and deploying an AI-generated app https://manual.bubble.io/beta-features/bubbles-ai-app-generator#the-day-1-and-day-2-dilemma-in-ai-driven-app-development
 coding -- CHOP "chat oriented programming" = direct chat, no hand writing of code or only final. also include planning, design discussions... https://sourcegraph.com/blog/the-death-of-the-junior-developer
-coding -- Claude Code -- 2025' "December moment" https://www.anthropic.com/claude-code  https://kirshatrov.com/posts/claude-code-internals https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built
+coding -- Claude Code -- 2025 "December moment" = https://www.anthropic.com/claude-code  https://kirshatrov.com/posts/claude-code-internals https://newsletter.pragmaticengineer.com/p/how-claude-code-is-built
+coding -- Claude Code https://www.anthropic.com/features/making-of-claude-code
 coding -- codeless repo = contains only specs and tests, purely language-agnostic https://www.dbreunig.com/2026/01/08/a-software-library-with-no-code.html
 coding -- compound engineering = Plan → Work → Review → Compound → Repeat https://every.to/guides/compound-engineering
 coding -- death of software https://www.a16z.news/p/death-of-software-nah
@@ -687,6 +688,7 @@ latent representation = mysterious neural network representation of an idea/conc
 learning -- in-context && = ~long prompt / many shots https://www.anthropic.com/research/many-shot-jailbreaking
 learning -- official OpenAI doc https://platform.openai.com/docs/introduction
 learning -- transfer && = a technique where a model is first pre-trained on a data-rich task before being fine-tuned on a downstream task
+lineage = audit of how much is new or from the training data, e.g. open source, researcher's chats... https://www.garygitton.com/notes/rattle-lineage-audit
 LLM "Large Language Model" = a computer program that has been fed enough examples to be able to recognize and interpret human language or other types of complex data
 LLM "Large Language Model" = type of artificial intelligence (AI) program that can recognize and generate text, among other tasks. LLMs are trained on huge sets of data — hence the name "large." LLMs are built on machine learning: specifically, a type of neural network called a transformer model.
 LLM -- "Language Model for Dialogue Applications" (LaMDA) = 137B model from Google AI
@@ -1001,7 +1003,6 @@ solutions -- https://www.snowflake.com/
 solutions -- identity platform for humans & AI agents = ??? https://stytch.com/
 solutions -- langchain = https://docs.langchain.com/oss/javascript/langchain/overview
 solutions -- langsmith = a framework-agnostic platform for building, debugging, and deploying AI agents and LLM applications https://docs.langchain.com/langsmith/home
-lineage = audit of how much is new or from the training data, e.g. open source, researcher's chats... https://www.garygitton.com/notes/rattle-lineage-audit
 solutions -- openRouter https://openrouter.ai/workspaces/default/keys
 solutions -- OpenWebUi https://openwebui.com/
 solutions -- security -- credentials https://github.com/onecli/onecli

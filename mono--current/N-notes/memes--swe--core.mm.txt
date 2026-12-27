@@ -53,6 +53,8 @@ annotation
 anomaly detection
 anti-pattern -- constants file = https://softwareengineering.stackexchange.com/a/290009/39510 https://bytedev.medium.com/the-god-constant-class-30d82cd4f677
 anti-pattern -- god class / file
+antipatterns -- fake surgeon https://www.approxion.com/ppsd-the-fake-surgeon/
+antipatterns -- senior eng death spiral https://news.ycombinator.com/item?id=49776130
 anyone can code https://world.hey.com/jorge/anyone-can-cook-c6346f84
 API "Application Programming Interface" = interface (set of subroutine definitions, protocols, and tools) for exposing a software feature, defines interactions that allows two applications to talk to each other https://www.postman.com/what-is-an-api/
 API -- AIPs "API Improvement Proposals" https://google.aip.dev/
@@ -120,6 +122,7 @@ atomic
 audit trail = what happened, when, who made the request and how?
 authentication
 awesome falsehoods https://github.com/kdeldycke/awesome-falsehood
+bad code at big companies = +++ big tech companies consistently prioritize internal legibility — the ability to see at a glance who’s working on what and to change it at will — over productivity https://www.seangoedecke.com/bad-code-at-big-companies/
 bash -- pitfalls https://mywiki.wooledge.org/BashPitfalls
 battle short = a condition in which some military equipment can be placed so it does not shut down when circumstances would be damaging to the equipment or personnel. The origin of the term is to bridge or "short" the fuses of an electrical apparatus before entering combat, so that the fuse blowing will not stop the equipment from operating. https://en.wikipedia.org/wiki/Battleshort
 BDD "Behavior-Driven Development" https://cucumber.io/school/ Discovery -> Formulation -> Automation
@@ -303,6 +306,11 @@ copyright -- clean-room design = copying a design by reverse engineering and the
 copyright -- code, binary, BIOS, APIs...
 copyright -- license -- REUSE https://reuse.software/tutorial/
 copyright -- statement https://matija.suklje.name/how-and-why-to-properly-write-copyright-statements-in-your-code
+core -- 10x
+core -- conceptual integrity = https://www.approxion.com/ppsd-the-fake-surgeon/
+core -- Conway
+core -- corporate
+core -- the mythical man-month = a summary https://morphius.blogspot.com/2007/08/mythical-man-month.html https://liuluheng.github.io/wiki/public_html/Books%20Review/The%20Mythical%20Man-Month/The%20Mythical%20Man-Month.html
 corporate politic https://www.breakingpoint.tech/p/where-do-corporate-politics-come
 correlation
 coupling -- loose https://en.wikipedia.org/wiki/Loose_coupling
@@ -870,7 +878,8 @@ o11y observability https://o11y.eu/blog/what-is-o11y/
 object
 object model = memory, working representation ex. DOM, CCSOM...
 observability = is just another word for “understanding”
-ontology = epresentation, formal naming, and definitions of the categories, properties, and relations between the concepts, data, or entities that pertain to one, many, or all domains of discourse https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html https://en.wikipedia.org/wiki/Ontology_(information_science)
+ontology -- by sector = e.g. BIAN "Banking Industry Architecture Network" https://bian.org/
+ontology = representation, formal naming, and definitions of the categories, properties, and relations between the concepts, data, or entities that pertain to one, many, or all domains of discourse https://protege.stanford.edu/publications/ontology_development/ontology101-noy-mcguinness.html https://en.wikipedia.org/wiki/Ontology_(information_science)
 OOP -- against https://paulgraham.com/noop.html
 OOP -- fake strengths -- abstraction -> any interface
 OOP -- fake strengths -- code re-use
@@ -935,6 +944,7 @@ pointer
 polyfill
 polyfill -- shim vs polyfill vs ponyfill
 polymorphism https://en.wikipedia.org/wiki/Polymorphism_(computer_science)
+PPSD "people-patterns in software development" = https://www.approxion.com/category/people-patterns/
 practices -- best vs. standard
 preprocessor macros
 preventable problem paradox = if an incident occurs and you swoop in to fix it, you’re a hero. If you prevent the problem from ever occurring in the first place, then nobody knows you did anything. https://medium.com/@shreyashere/why-our-leaders-fail-us-and-then-save-us-the-preventable-problem-paradox-872614ec3293
@@ -1000,7 +1010,14 @@ protocol buffers (protobuf) = outdated by capnproto (same author). see data inte
 prototypes
 proxy
 pull vs push = (IoC, promises vs observables...)
+pure and impure software engineering -- impure = interested in solving a real-world problem as efficiently as possible
+pure and impure software engineering -- pure = interested in solving a technical problem as perfectly as possible. Open-source work is often like this: some engineer wants to write the best HTTP requests library, or their ideal game engine
+pure and impure software engineering -- pure engineers = are mainly interested in pure work do impure work badly: they struggle to compromise, they panic under deadlines, they aren’t as good as holding unwieldy codebases in their head, and so on
+pure and impure software engineering https://www.seangoedecke.com/pure-and-impure-engineering/
 pure https://react.dev/learn/keeping-components-pure
+QQSS framework = quantity, quality, social, sharing https://www.approxion.com/ppsd-the-q2s2-framework/
+quality -- internal https://www.approxion.com/ppsd-the-q2s2-framework/
+quality https://www.approxion.com/ppsd-the-q2s2-framework/
 quality in tech https://linear.app/blog/why-is-quality-so-rare
 questions for a new technology -- 1 What problem are we trying to solve? = Tech should never be introduced as an end to itself)
 questions for a new technology -- 2 How could we solve the problem with our current tech stack? = If the answer is we can’t, then we probably haven’t thought about the problem deeply enough
@@ -1066,6 +1083,7 @@ schema -- validation -- standard interface https://standardschema.dev/
 schema explorer
 SCM (Source Control Management)
 scope
+scope management = https://newsletter.kentbeck.com/p/scope-management-101
 script
 scripts -- should be written using the project main language https://joaomagfreitas.link/scripts-should-be-written-using-the-project-main-language/
 scrum
@@ -1151,6 +1169,7 @@ strict -- use strict
 stringbool = string convertible to a bool, ex.yes, no, Y, false, true, 0, 1...
 style guides https://google.github.io/styleguide/
 superapp
+surgeon pattern https://www.approxion.com/ppsd-the-fake-surgeon/
 SWE = blue or white collar? = https://ptrbrynt.com/posts/were-we-blue-collar-workers-all-along
 syntactic salt https://en.wikipedia.org/wiki/Syntactic_sugar#Syntactic_salt
 syntactic sugar https://en.wikipedia.org/wiki/Syntactic_sugar
@@ -1305,10 +1324,12 @@ who's who -- James Hamilton = famous AWS eng https://perspectives.mvdirona.com/
 who's who -- Linus Torvald https://www.goodreads.com/author/quotes/92867.Linus_Torvalds
 who's who -- Margaret Hamilton Apollo, defensive programming https://news.mit.edu/2026/margaret-hamilton-computing-pioneer-dies-1007
 who's who -- Martin Fowler +++ https://martinfowler.com/
+who's who -- Sean Goedecke = clear thinking, insightful posts https://www.seangoedecke.com/popular/
 who's who -- Terry A. Davis = TempleOS https://en.wikipedia.org/wiki/Terry_A._Davis
 who's who -- Tim Berners-Lee https://en.wikipedia.org/wiki/Tim_Berners-Lee
 who's who -- Tom Preston-Werner = GitHub, Semver, Jekill https://tom.preston-werner.com/
 who's who -- Vittorio Bertocci = identity titan https://auth0.com/blog/in-celebration-of-vittorio-bertocci/ https://digitalidadvancement.org/news/meet-the-2025-vittorio-bertocci-award-recipients/
+wicked features = features that must be considered every time you build any other feature https://www.seangoedecke.com/wicked-features/
 Wirth's law = software systems grow faster in size and complexity than methods to handle complexity are invented. software is getting slower more rapidly than hardware is becoming faster. https://en.wikipedia.org/wiki/Wirth%27s_law
 WORA "write once, run anywhere" https://en.m.wikipedia.org/wiki/Write_once,_run_anywhere
 WORA -- Write Once, Debug Everywhere = because of subtle incompatibilities

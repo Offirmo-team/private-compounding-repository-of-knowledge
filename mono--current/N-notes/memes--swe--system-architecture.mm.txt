@@ -426,8 +426,8 @@ microservice = small, loosely coupled distributed. solution to the scalability, 
 middleware = a component that stands between your application and the caller, intercepting traffic and executing logic before the requests reach the actual application
 middleware https://en.wikipedia.org/wiki/Middleware_(distributed_applications)
 monitoring -- utilisation = How “full” or “busy” is the service?
-multi tenancy
 multi tenancy -- isolation = example https://bobdahacker.com/blog/tldv-hack
+multi tenancy = big pb, trade-offs https://fusionauth.io/webinar/one-breach-every-customer-the-hidden-danger-of-multi-tenant-identity
 naming -- best practicies = Be descriptive of the use-case and environment. For example, "staging-db-web" or "production-db-backend" https://developers.cloudflare.com/d1/get-started/
 network ACL
 network model -- OSI -- Layer 1 = The physical layer, as with TCP/IP, provides the physical connection to the network and defines the electrical and physical characteristics
@@ -683,10 +683,14 @@ user management = +++ https://workos.com/blog/the-developers-guide-to-user-manag
 user management = broader process of managing user accounts, profiles, and access privileges. It determines what a user is authorized to do or access within the system, after they have been authenticated
 UUID "Universally Unique Identifier" = see dedicated file
 VPN
+TLS
+internal services -- inter-auth
+internal services -- certificates https://tuxnet.dev/posts/tls-for-internal-services-vol2/
 WebAssembly (Wasm) = a fast, light alternative to Linux and Windows containers
 WebAssembly -- docker https://docs.docker.com/desktop/features/wasm/
 WebAssembly System Interface (WASI) = a group of standards-track API specifications for software compiled to the W3C WebAssembly (Wasm) standard https://wasi.dev/
 webhooks -- as a service https://www.svix.com/
+webhooks -- challenges = https://www.svix.com/blog/webhooks-are-harder-than-they-seem/
 webhooks = event-driven method of communication between applications
 WebRTC
 WebSockets
