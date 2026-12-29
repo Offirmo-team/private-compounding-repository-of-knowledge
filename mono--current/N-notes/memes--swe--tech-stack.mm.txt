@@ -69,7 +69,7 @@ FE -- React -- router https://reactrouter.com/home ?
 FE -- React -- sticky header https://adesignl.github.io/Peek/
 FE -- React -- tooltips https://react-tooltip.com/docs/getting-started
 FE -- server components https://tanstack.com/blog/react-server-components
-FE -- syntax highlighter https://prismjs.com/
+FE -- syntax highlighter https://prismjs.com/ https://bright.codehike.org/
 FE -- TUI https://github.com/vadimdemedes/pastel
 FE -- viz https://visx.airbnb.tech/gallery
 FE -- web apps -- ? expo https://expo.dev/
@@ -87,6 +87,7 @@ github -- .github-private
 GitHub -- ⚠ https://sfconservancy.org/GiveUpGitHub/
 GraphQL https://gql-tada.0no.co/
 hashicorp terraform debacle https://news.ycombinator.com/item?id=50889233
+http server https://caddyserver.com/
 https://npmx.dev/package/gitpick = Clone exactly what you need aka straightforward project scaffolding
 IaC -- pulumi https://www.pulumi.com/
 IaC -- terraform / opentofu = more established but strange syntax

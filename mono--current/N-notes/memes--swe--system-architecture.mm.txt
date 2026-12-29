@@ -10,6 +10,7 @@
 2025-10 interesting perf deep dive https://blog.cloudflare.com/unpacking-cloudflare-workers-cpu-performance-benchmarks/
 [ ] +++ https://github.com/donnemartin/system-design-primer
 [ ] +++ https://lethain.com/distributed-systems-vocabulary/
+[ ] 20 public postmortems https://www.linkedin.com/posts/ramanwalia_20-public-postmortems-id-recommend-every-share-7542101268190674944-u6Zo/
 [ ] architecture https://engineering.fb.com/2020/08/17/production-engineering/async/
 [ ] client side API gateway "egress" TODO
 [ ] concepts https://dgraph.io/docs/design-concepts/
@@ -368,6 +369,8 @@ Infrastructure as Code -- Terraform/OpenTofu = to abstract CDK / Cloudformation
 Infrastructure as Software = supposedly better than IaC https://www.pulumi.com/what-is/what-is-infrastructure-as-software/ https://www.pulumi.com/what-is/what-is-infrastructure-as-software/
 ingress/egress = “the act of entering”, “the right of entering”, or “the means of entering”
 integrity
+internal services -- certificates https://tuxnet.dev/posts/tls-for-internal-services-vol2/
+internal services -- inter-auth
 jump server = jump server is a virtual machine that is used to manage other systems. It is sometimes called a “pivot server” for this reason: once you are logged in, you can “pivot” to the other servers. It is usually security hardened and treated as the single entryway to a server group from within your security zone, or inside the overall network. A jump server is a “bridge” between two trusted networks https://www.lunavi.com/blog/whats-a-jumpbox-or-bastion-host-anyway
 jumpbox = see [[jump server]]
 kafka = pub/sub + store + process
@@ -669,6 +672,7 @@ third-party risk management
 time -- leap second
 time -- leap second -- leap smear https://googleblog.blogspot.com/2011/09/time-technology-and-leaping-seconds.html
 time = difficult yet important for distributed https://unix4lyfe.org/time/
+TLS
 tokens -- "assume they're being stolen" https://fly.io/blog/macaroons-escalated-quickly/
 tokens -- 2 macaroons = better tokens "user-editable tokens that enable JIT-generated least-privilege tokens" https://fly.io/blog/macaroons-escalated-quickly/
 tokens -- 2 macaroons https://fly.io/blog/macaroons-escalated-quickly/
@@ -683,9 +687,6 @@ user management = +++ https://workos.com/blog/the-developers-guide-to-user-manag
 user management = broader process of managing user accounts, profiles, and access privileges. It determines what a user is authorized to do or access within the system, after they have been authenticated
 UUID "Universally Unique Identifier" = see dedicated file
 VPN
-TLS
-internal services -- inter-auth
-internal services -- certificates https://tuxnet.dev/posts/tls-for-internal-services-vol2/
 WebAssembly (Wasm) = a fast, light alternative to Linux and Windows containers
 WebAssembly -- docker https://docs.docker.com/desktop/features/wasm/
 WebAssembly System Interface (WASI) = a group of standards-track API specifications for software compiled to the W3C WebAssembly (Wasm) standard https://wasi.dev/

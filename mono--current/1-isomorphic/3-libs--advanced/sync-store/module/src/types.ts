@@ -33,6 +33,7 @@ export function useSyncExternalStore<Snapshot>(
 export interface SyncStoreFns<State, Action extends ReducerAction> {
 	subscribe: (onStoreChange: () => void) => SyncStoreUnsubscribeFn
 	getSnapshot: () => Snapshot<State>
+	getServerSnapshot?: () => Snapshot<State>
 
 	// not needed for React but needed for the above to make sense!
 	dispatch(action: Immutable<Action>): void

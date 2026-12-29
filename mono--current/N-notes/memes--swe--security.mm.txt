@@ -1,6 +1,7 @@
 && through obscurity -- ok if not only https://security.stackexchange.com/questions/32064/at-what-point-does-something-count-as-security-through-obscurity
 && through obscurity -- still useful https://news.ycombinator.com/item?id=24444497
 && through obscurity https://en.wikipedia.org/wiki/Security_through_obscurity
+1988 Morris Worm = birth of modern security https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm
 2001-09-11 11 Sept + backlash on liberties https://news.slashdot.org/story/01/09/17/1758231/stallman-thousands-dead-millions-deprived-of-liberties
 2009 Stuxnet https://en.wikipedia.org/wiki/Stuxnet
 2014-04-07 heart bleed = serious vulnerability in the popular OpenSSL cryptographic software library. This weakness allows stealing the information protected https://heartbleed.com/

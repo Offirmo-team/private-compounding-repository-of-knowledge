@@ -1,10 +1,17 @@
 /** Theme **/
 
 .session {
-	--o⋄font-family--main: monospace; /* to be inherited by children */
+	--o⋄font-family--ui: "MonaspaceArgon", monospace;
+	--o⋄font-family--mono: "MonaspaceArgon", monospace;
+	--o⋄font-family--main: "MonaspaceArgon", monospace;
+	--o⋄font-family--code: "MonaspaceArgon", monospace;
 
 	& code.id {
 		font-size: xx-small;
+	}
+
+	& .input-area textarea {
+		font-family: "MonaspaceRadon", monospace;
 	}
 }
 
@@ -12,6 +19,47 @@
 }
 
 .session__content__line {
+	border-top: solid var(--o⋄border--thickness, 1px) var(--o⋄color⁚fg--ancillary);
+
+	/*display: grid;
+	justify-items: start;*/
 	display: flex;
 	flex-direction: column;
+
+	& .info_bar--top,
+	& .info_bar--bottom {
+		font-size: xx-small;
+		color: var(--o⋄color⁚fg--ancillary);
+	}
+
+	& .id {
+		border-radius: 0;
+		background-color: var(--o⋄color⁚bg--main);
+		color: var(--o⋄color⁚fg--ancillary);
+
+		/*
+		border-inline-end: solid var(--o⋄border--thickness, 1px) var(--o⋄color⁚fg--ancillary);
+		border-block-end: solid var(--o⋄border--thickness, 1px) var(--o⋄color⁚fg--ancillary);
+		 */
+	}
+
+	& .content.user {
+		flex-direction: row-reverse;
+	}
+	& .content {
+		display: flex;
+		flex-direction: row;
+		gap: var(--o⋄margin-from-screen-border--touch);
+
+		& .avatar {
+			font-size: calc(var(--o⋄icon-size--chrome) * 2);
+			line-height: 1;
+		}
+
+		& .bubble {
+			background-color: var(--o⋄color⁚bg--highlight--1);
+			border-radius: 1em;
+			padding: 0.5em;
+		}
+	}
 }

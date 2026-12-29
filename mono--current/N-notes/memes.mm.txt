@@ -49,6 +49,7 @@
 [ ] ? https://www.kitklarenberg.com/
 [ ] advice mallard
 [ ] Ash Lamb visuals https://www.linkedin.com/in/ashlamb/recent-activity/all/
+[ ] brain https://dailyneuron.com/aphantasia-mental-imagery-brain-network/
 [ ] example of edited interview misleading https://paulgraham.com/wids.html
 [ ] Futures studies https://en.wikipedia.org/wiki/Futures_studies + many concepts
 [ ] https://36questionsinlove.com/
@@ -188,8 +189,9 @@ brain -- fast & slow -- slow = real you
 brain -- left & right & hippocamp = (debunked?)
 brain -- reptilian
 brain -- rot = the sort of stuff that keeps you watching, but doesn’t provide lasting value https://en.wikipedia.org/wiki/Brain_rot
+brain -- smartphone = +++ "our brains work better when our phones are far from our body"
+brain -- smartphone = triangle of despair
 brain -- spaced repetition = https://borretti.me/article/effective-spaced-repetition
-brain https://dailyneuron.com/aphantasia-mental-imagery-brain-network/
 brainstorming -- technique -- decoy = suggest sth bad as a bottom baseline to trigger defense of better alternatives
 brainstorming -- technique -- reverse = come up with ideas to make things worse https://www.mural.co/blog/reverse-brainstorming
 brainstorming -- technique -- veto = "anyone who vetoes a suggestion has to pay for that veto with a suggestion of their own" https://www.reddit.com/r/LifeProTips/comments/1cyvsz/lpt_cant_decide_on_dinner_use_the_veto_rule/
@@ -1446,6 +1448,7 @@ relationship -- Gottman -- 5:1 ratio = five positive interactions for every nega
 relationship -- responsiveness = the degree to which a person feels their partner understands, validates, and genuinely cares for them https://www.simplypsychology.com/articles/relationship-satisfaction-predictors
 relationships -- 4 questions to test the strength https://www.today.com/health/behavior/4-questions-test-relationship-strength-rcna202125
 relationships -- bad models = e.g. https://www.dazeddigital.com/life-culture/article/63139/1/sprinkle-sprinkle-why-hypergamy-is-trending-on-tiktok
+relationships -- bullshit test = from women to strength-check a male
 relationships -- how to Avoid Falling in Love with a Jerk: The Foolproof Way to Follow Your Heart Without Losing Your Mind
 relationships -- love at first sight = a “fantasy” that can clash with the reality of day-to-day life
 relationships -- regrets -- Madame Bovary
@@ -1491,6 +1494,7 @@ science -- example of science review of a claim https://dynomight.net/creatine/
 science -- failure = https://freakonomics.com/podcast/why-has-there-been-so-little-progress-on-alzheimers-disease/
 science -- flat Earth -- https://en.wikipedia.org/wiki/Bedford_Level_experiment
 science -- null result = didn't see the expected effect/prevision https://en.wikipedia.org/wiki/Null_result
+science -- paper mills
 science -- pseudoscience
 science -- replication crisis
 science -- research -- line of
@@ -1715,6 +1719,8 @@ tariffs -- should block the sun
 tax -- lazy = paying more for not shopping around / staying loyal, ex. insurance renewals https://www.insurancewatch.com.au/lazy-tax-insurance.html
 taxation -- Bernie Senders https://imgur.com/gallery/im-member-of-1-im-voting-bernie-sanders-heres-why-v5hWg
 teacher https://paulgraham.com/raq.html
+terminally online
+terminally online -- digital minimalism https://vitalik.eth.limo/general/2026/10/31/digital_minimalism.html
 the best defense is a good offense
 the bony, blue-fingered hand of Puritanism, eager to push people into bed earlier, and get them up earlier, to make them healthy, wealthy and wise in spite of themselves https://muddy.jprs.me/links/2026-03-06-the-surprising-whimsy-of-the-time-zone-database/
 The Boy Who Cried Wolf https://en.wikipedia.org/wiki/The_Boy_Who_Cried_Wolf

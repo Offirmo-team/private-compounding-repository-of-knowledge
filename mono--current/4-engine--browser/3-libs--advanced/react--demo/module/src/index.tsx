@@ -10,5 +10,5 @@ export function Demo() {
 
 import "@monorepo-private/css--framework"
 import "@monorepo-private/font--smallest"
-import "@monorepo-private/font--mono--handwritten"
+//import "@monorepo-private/font--mono"
 import "@monorepo-private/react--error-boundary"

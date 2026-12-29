@@ -42,6 +42,8 @@ https://github.com/sharkdp/fd
 
 https://micahkepe.com/blog/jsongrep/
 
+https://developer.chrome.com/blog/modern-web-guidance-v1
+
 bash, jq etc.
 
 

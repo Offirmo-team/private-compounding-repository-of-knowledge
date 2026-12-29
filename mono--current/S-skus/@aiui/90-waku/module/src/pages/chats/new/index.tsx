@@ -7,6 +7,7 @@ export const getConfig = async () => {
 }
 
 export default function Page() {
+	console.log("Hey from <Page /> /new")
 	const new_state = StateLib.create({}) // no need to persist it before user investment
 	return <Session initial_state={new_state} />
 }

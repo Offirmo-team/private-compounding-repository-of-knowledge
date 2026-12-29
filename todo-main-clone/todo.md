@@ -18,6 +18,7 @@ Hello worlds
 mbo
 - https://nyaa.sh/reviews/mac-mini-m6-emulation
 - cool https://loficities.com/
+- cool stuff https://infinitemac.org/
 
 ydl
 - born https://www.youtube.com/watch?v=ftM6xTCqvZU
@@ -40,6 +41,7 @@ misc
     - a web proxy https://github.com/MercuryWorkshop/scramjet
     - https://docs.puter.com/user-pays-model/
 - monitoring https://smallsharpsoftwaretools.com/tutorials/monitor-with-updo/
+- caddydemo https://caddyserver.com/
 
 
 to check (blocked)
@@ -63,3 +65,7 @@ Docus
 - https://www.giantfreakinrobot.com/ent/scifi/25-best-space-movies.html
 - https://en.wikipedia.org/wiki/March_of_the_Penguins
 - https://en.wikipedia.org/wiki/Seasons_(2015_film)
+
+
+Contribute
+- Waku in https://react.dev/learn/creating-a-react-app#bleeding-edge-react-frameworks

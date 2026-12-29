@@ -13,9 +13,10 @@ export default async function Page({ params: { id } }: PageProps<"/chats/[id]">)
 }
 
 const getData = async (id: unknown) => {
-	const uid = parseꓽUUIDv4(id)
+	const uid = parseꓽUUIDv4(id) // crash if incorrect
 
-	// TODO 1D load from data
+	// TODO 1D load from persisted data
+	// TODO pass the id and the data promise for better suspense?
 
 	return StateLib.create({ initial_state: { uid } })
 }

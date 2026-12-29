@@ -122,7 +122,7 @@ alias  mono.@monorepo-private.assets--background='cd "$MONOREPO_ROOT__CURRENT"; 
 alias  mono.@monorepo-private.assets--heroes='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/assets--heroes/; tabset --badge "@monorepo-private/assets--heroes"'
 alias  mono.@monorepo-private.axo='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/axo/; tabset --badge "@monorepo-private/axo"'
 alias  mono.@monorepo-private.font--comics='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/font--comics/; tabset --badge "@monorepo-private/font--comics"'
-alias  mono.@monorepo-private.font--mono--handwritten='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/font--mono--handwritten/; tabset --badge "@monorepo-private/font--mono--handwritten"'
+alias  mono.@monorepo-private.font--mono='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/font--mono/; tabset --badge "@monorepo-private/font--mono"'
 alias  mono.@monorepo-private.font--pixel='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/font--pixel/; tabset --badge "@monorepo-private/font--pixel"'
 alias  mono.@monorepo-private.font--smallest='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/font--smallest/; tabset --badge "@monorepo-private/font--smallest"'
 alias  mono.@monorepo-private.ohateoas-browser--react='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 4-engine--browser/X-incubator/active/ohateoas-browser--react/; tabset --badge "@monorepo-private/ohateoas-browser--react"'
@@ -137,6 +137,9 @@ alias  mono.@oh-my-rpg.state--meta='cd "$MONOREPO_ROOT__CURRENT"; mise install; 
 alias  mono.@oh-my-rpg.state--prng='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd 7-multimorphic/@oh-my-rpg/state--prng/; tabset --badge "@oh-my-rpg/state--prng"'
 
 ### S-skus/@aiui/
+alias  mono.@aiui.token-estimator--raw='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@aiui/11-token-estimator--raw/; tabset --badge "@aiui/token-estimator--raw"'
+alias  mono.@aiui.primitives='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@aiui/12-primitives/; tabset --badge "@aiui/primitives"'
+alias  mono.@aiui.ontology='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@aiui/20-ontology/; tabset --badge "@aiui/ontology"'
 alias  mono.@aiui.web-core='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@aiui/70-web-core/; tabset --badge "@aiui/web-core"'
 alias  mono.@aiui.waku='cd "$MONOREPO_ROOT__CURRENT"; mise install; git--offirmo.sh; cd S-skus/@aiui/90-waku/; tabset --badge "@aiui/waku"'
 

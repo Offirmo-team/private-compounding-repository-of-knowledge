@@ -181,6 +181,7 @@ case -- snake_case
 cathedral and bazaar = 2 different dev process = exclusive coders vs organic https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar
 CD (continuous delivery) -- [see dedicated file]
 certificates -- root
+challenging projects every programmer should try https://austinhenley.com/blog/challengingprojects.html
 change -- category -- C1 = removing a product
 change -- category -- C2 = Widespread change requiring high customer/ecosystem effort
 change -- category -- C3 = Localised change requiring high customer/ecosystem effort

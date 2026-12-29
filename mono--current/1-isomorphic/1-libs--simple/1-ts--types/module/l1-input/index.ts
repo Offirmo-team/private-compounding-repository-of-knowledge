@@ -78,9 +78,9 @@ interface BaseInputSpec<T, RichTextType> {
 			msgⵧvalid?: RichTextType | string // override. the validator will provide defaults if not provided
 			msgⵧinvalid?: RichTextType | string // override. the validator will provide defaults if not provided
 			evidence?:
-				// undef = no display at first, then display valid or invalid when sth is entered
-				| "obvious" // means no need to display it when valid, would be noise https://www.merriam-webster.com/thesaurus/obvious
-				| "obscure" // means need to display even if valid or not yet anything entered as the user needs to be clearly warned, ex. pwd requirements https://www.merriam-webster.com/thesaurus/obscure#thesaurus-entry-1-2
+					// undef = no display at first, then display valid or invalid when sth is entered
+					| "obvious" // means no need to display it when valid, would be noise https://www.merriam-webster.com/thesaurus/obvious
+					| "obscure" // means need to display even if valid or not yet anything entered as the user needs to be clearly warned, ex. pwd requirements https://www.merriam-webster.com/thesaurus/obscure#thesaurus-entry-1-2
 		}
 	}
 

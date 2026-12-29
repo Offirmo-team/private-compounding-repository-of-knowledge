@@ -4,6 +4,9 @@ export const ActionType = Enum(
 	"prompt",
 	"setꓽname",
 	"declareꓽinference_starting",
+	"declareꓽinference_result",
+	"declareꓽtoolᐧcall_starting",
+	"declareꓽtoolᐧcall_result",
 
 	//ACTION_TYPEꘌUPDATE_TO_NOW,
 
@@ -22,6 +25,16 @@ export interface Actionⳇprompt extends StateLib.Paramsⳇprompt, ReducerAction
 export interface Actionⳇdeclareꓽinference_starting extends StateLib.Paramsⳇdeclareꓽinference_starting, ReducerAction {
 	_type: (typeof ActionType)["declareꓽinference_starting"]
 }
+export interface Actionⳇdeclareꓽinference_result extends StateLib.Paramsⳇdeclareꓽinference_result, ReducerAction {
+	_type: (typeof ActionType)["declareꓽinference_result"]
+}
+
+export interface Actionⳇdeclareꓽtoolᐧcall_starting extends StateLib.Paramsⳇdeclareꓽtoolᐧcall_starting, ReducerAction {
+	_type: (typeof ActionType)["declareꓽtoolᐧcall_starting"]
+}
+export interface Actionⳇdeclareꓽtoolᐧcall_result extends StateLib.Paramsⳇdeclareꓽtoolᐧcall_result, ReducerAction {
+	_type: (typeof ActionType)["declareꓽtoolᐧcall_result"]
+}
 
 export interface Actionⳇsetꓽname extends StateLib.Paramsⳇsetꓽname, ReducerAction {
 	_type: (typeof ActionType)["setꓽname"]
@@ -35,6 +48,9 @@ export type ActionⳇHack = Actionⳇhack_<StateLib.State>
 export type ActionⳇAny =
 	| Actionⳇprompt
 	| Actionⳇdeclareꓽinference_starting
+	| Actionⳇdeclareꓽinference_result
+	| Actionⳇdeclareꓽtoolᐧcall_starting
+	| Actionⳇdeclareꓽtoolᐧcall_result
 	| Actionⳇsetꓽname
 	// | ActionⳇUpdateToNow
 	| Actionⳇnoop
@@ -60,6 +76,7 @@ export {
 
 /////////////////////////////////////////////////
 
+import * as StateLib from "@aiui/ontology/session"
 import { Enum } from "typescript-string-enums"
 
 import {
@@ -80,5 +97,3 @@ import {
 	createꓽactionꘌset,
 	type ReducerAction,
 } from "@monorepo-private/ts--types--hypermedia"
-
-import * as StateLib from "../../01-ontology/session/index.ts"

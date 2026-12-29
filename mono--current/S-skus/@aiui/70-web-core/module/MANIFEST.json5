@@ -1,1 +1,9 @@
-{}
+{
+	_overrides: {
+		dependencies: {
+			"@types/dom-chromium-ai": {
+				type: "dev",
+			},
+		},
+	},
+}

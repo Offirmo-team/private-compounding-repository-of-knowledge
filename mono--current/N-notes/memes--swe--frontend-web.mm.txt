@@ -1,8 +1,12 @@
+
 +++ https://courses.joshwcomeau.com/
 +++ https://developer.mozilla.org/en-US/curriculum/
 +++ https://medium.com/@cramforce/designing-very-large-javascript-applications-6e013a3291a3 + https://medium.com/@cramforce/designing-even-larger-applications-460ee029012d
++++ https://nextjs.org/docs/app/glossary
 +++ macintosh -- folklore = Anecdotes about the development of Apple's original Macintosh, and the people who made it https://folklore.org/
 1979-05-28 Design Considerations for an Anthropophilic Computer https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/bom/anthrophilic.html
+2013 React
+2023 React server components https://www.joshwcomeau.com/react/server-components/
 2023-09 React -- server components https://www.joshwcomeau.com/react/server-components/
 2024 https://socket.dev/blog/tc39-advances-10-ecmascript-proposals-key-features-to-watch
 2026 clear website https://www.si.gov/
@@ -37,7 +41,7 @@ animations -- API https://devdocs.io/dom/web_animations_api
 Antiquated HTML Snippets and Artefacts https://vale.rocks/posts/html-relics
 API intl https://intlin.site/
 APIs web
-app -- architecture: LAMP / JAMStack / SSR...
+app -- architecture = LAMP / JAMStack / SSR...
 app -- auth
 app -- BFFE / GraphQL / REST
 app -- collaboration: which model? https://zknill.io/posts/collaboration-no-crdts/
@@ -461,40 +465,62 @@ puppeteer -- vs Selenium, Playwright, Cypress https://www.testim.io/blog/puppete
 puppeteer https://pptr.dev/
 PWA https://whatpwacando.today/ https://web.dev/learn/pwa
 quality -- why so rare? https://linear.app/blog/why-is-quality-so-rare
-React
-React -- "use client" -- useEffect() = client is also executed during SSR, useEffect is the clean way to only execute in browser
-React -- "use client" = marks a boundary. Doesn't mean "browser only": It means "also send this code to the browser" https://react.dev/reference/rsc/use-client
-React -- "use server" = means "wrap this/those functions as server calls" https://react.dev/reference/rsc/use-server
 React -- 3 ways to store variables = https://www.readwriterachel.com/things-i-learned/2026/04/23/back-to-basics-react-variables.html
 React -- Building Bulletproof React Components = +++ https://shud.in/thoughts/build-bulletproof-react-components
+React -- directives -- "use client" -- boundary = via imports, not parent/child relationships https://nextjs.org/docs/app/guides/server-and-client-boundary https://aurorascharff.no/posts/server-client-component-composition-in-practice
+React -- directives -- "use client" -- useEffect() = client is also executed during SSR, useEffect is the clean way to only execute in browser
+React -- directives -- "use client" = doesn't need to be added on every component, just at the top of the boundary https://www.joshwcomeau.com/react/server-components/
+React -- directives -- "use client" = marks a boundary. Doesn't mean "browser only": It means "also send this code to the browser" https://react.dev/reference/rsc/use-client This is not a React feature. It's an agreed upon convention for devs to mark that a portion of the component tree is meant to be executed on the client.
+React -- directives -- "use server" = server functions = means "wrap this/those functions as server calls" https://react.dev/reference/rsc/use-server
 React -- error boundary = BEWARE it doesn't catch everything! https://github.com/bvaughn/react-error-boundary
 React -- hooks
-React -- render props https://github.com/donavon/render-props/tree/develop
-React -- RSC "React server components" https://www.joshwcomeau.com/react/server-components/
+React -- hydration = React doesn't start from an empty root but from a pre-rendered one and adopt it as it starts. 1Hydration is like watering the “dry” HTML with the “water” of interactivity and event handlers."
+React -- learning = https://www.joyofreact.com/ https://dontimitate.dev/courses/react/ https://www.advanced-react.com/
+React -- render props = pattern https://github.com/donavon/render-props/tree/develop
+React -- rendering = NOT like browser rendering, but instead = calculating what the DOM should look like https://tonyalicea.dev/blog/understanding-react-server-components/
+React -- RSC "React server components" = a necessary primitive for moving heavy or expensive rendering logic off the client and onto the server. run only on the server. never re-render. HARD +++ https://tonyalicea.dev/blog/understanding-react-server-components/ https://www.joshwcomeau.com/react/server-components/
+React -- RSC "React server components" = complex https://tonyalicea.dev/blog/understanding-react-server-components/ https://tanstack.com/blog/react-server-components https://www.developerway.com/posts/server-actions-for-data-fetching https://www.developerway.com/posts/react-server-components-performance https://dev.to/thebitforge/i-stopped-fighting-react-server-components-heres-what-finally-made-it-4cho
+React -- RSC -- && payload = a compact, serialized representation of the rendered React Server Components tree. It's used by React on the client to update the target UI (e.g. DOM) https://nextjs.org/docs/app/getting-started/server-and-client-components#how-do-server-and-client-components-work-in-nextjs
+React -- RSC -- as a bundler feature = need next.js waku Parcel3 or similar, don't work on their own
+React -- RSC -- as streams of data = https://tanstack.com/blog/react-server-components#a-different-rsc-model
+React -- RSC -- challenges = data is sent on top of pre-renderer HTML = bigger network if data heavy (use SSG instead) https://github.com/vercel/next.js/discussions/42170
+React -- RSC -- challenges = server code being sent to the client by accident (boundaries)
+React -- RSC -- CVE "React2Shell" score 10 = https://react2shell.com/ https://www.offsec.com/blog/cve-2025-55182/
+React -- RSC -- React Flight protocol = the streaming wire format React uses to serialize and reconstruct RSC
+React -- RSC -- use Suspense to not block the render
 React -- RSC = architecture https://aurorascharff.no/posts/component-architecture-for-react-server-components/
-React -- server components = complex https://tonyalicea.dev/blog/understanding-react-server-components/ https://tanstack.com/blog/react-server-components https://www.developerway.com/posts/server-actions-for-data-fetching https://www.developerway.com/posts/react-server-components-performance https://dev.to/thebitforge/i-stopped-fighting-react-server-components-heres-what-finally-made-it-4cho
-React -- server… -- actions https://www.developerway.com/posts/server-actions-for-data-fetching
-React -- server… -- components
-React -- server… -- side rendering
+React -- server actions = deprecated name of server functions
+React -- server functions = non trivial. made for mutations, not data fetching. NOT parallel, hard to debug (Flight protocol) https://react.dev/reference/rsc/server-functions https://www.developerway.com/posts/server-actions-for-data-fetching
+React -- tree -- reconciliation
+React -- tree = UI as a tree. Several trees: renders + imports https://react.dev/learn/understanding-your-ui-as-a-tree
 React -- trigger, render, commit https://react.dev/learn/render-and-commit
 React -- v19 = https://vercel.com/blog/whats-new-in-react-19
+React -- Virtual DOM = (wrong name) there are multiple trees that React deals with, a tree of React Elements (JS objects) and a Fiber tree (also JS objects) that React Elements are converted into and used to store state among other things. Also can map to DOM or other (React Native)
+React -- “Modern React puzzle” = so many features, rendering strategies, streaming...
+React https://react.dev/
 realtime -- patterns -- poke/pull
 realtime -- patterns -- push biz events
 realtime -- patterns -- push state
 realtime -- patterns -- push state diff
 realtime updates https://zknill.io/posts/how-to-adopt-realtime/
 redirections https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Redirections
+rendering -- philosophy = as a spectrum https://nextjs.org/docs/app/guides/rendering-philosophy
 rendering strategy -- CSR (client-side rendering) = "make it in the browser"
-rendering strategy -- kitchen analogy -- CSR (client-side rendering) = give customers ingredients to prepare themselves
-rendering strategy -- kitchen analogy -- incremental static re-generation = refire cold plates
-rendering strategy -- kitchen analogy -- partial pre-rendering
-rendering strategy -- kitchen analogy -- SSG https://waku.gg/#routing
-rendering strategy -- kitchen analogy -- SSR (server-side rendering) = cook dishes as orders come in https://waku.gg/#routing
-rendering strategy -- kitchen analogy -- static rendering = pre-cook everything
-rendering strategy -- PPR (partial pre-rendering) = “make the static bits early, dynamic bits when needed” middle of PPR and CSR
+rendering strategy -- kitchen analogy -- CSR = give customers ingredients to prepare themselves
+rendering strategy -- kitchen analogy -- DSG = baking high-priority content fresh as orders come in
+rendering strategy -- kitchen analogy -- ISR = refire cold plates / buffet
+rendering strategy -- kitchen analogy -- PPR =
+rendering strategy -- kitchen analogy -- SSG = pre-cook everything
+rendering strategy -- kitchen analogy -- SSR = cook dishes as orders come in
+rendering strategy -- kitchen analogy https://digitalcommunications.wp.st-andrews.ac.uk/2023/11/14/web-rendering-culinary-analogy/
+rendering strategy -- PPR (partial pre-rendering) = “make the static bits early, dynamic bits when needed” middle of PPR and CSR https://nextjs.org/docs/15/app/getting-started/partial-prerendering
 rendering strategy -- SSG (static site generation) = pre-build, useful for SSO / static content that neds/can be very fast (doesn't scale if lot of content)
-rendering strategy -- SSG -- ISR (incremental static re-generation) = SSG that can refresh after deployment “make it once, refresh it sometimes”
-rendering strategy -- SSR (server-side rendering) = server pre-renders, browser hydrates, usually faster but needs a server “make it for every request”
+rendering strategy -- SSR (server-side rendering) = an umbrella term that includes several different rendering strategies. They all have one thing in common: the initial render happens in a server runtime like node.js
+rendering strategy -- SSR -- dynamic = on page load. server pre-renders, browser hydrates, usually faster but needs a server “for every request” (unless also SSG)
+rendering strategy -- SSR -- PPR "partial pre-rendering"
+rendering strategy -- SSR -- SSG "Static Server-side Generation" = static generation https://waku.gg/#routing
+rendering strategy -- SSR -- SSG -- ISR (incremental static re-generation) = SSG that can refresh after deployment “make it once, refresh it sometimes” https://nextjs.org/docs/app/glossary#incremental-static-regeneration-isr
+rendering strategy -- SSR -- streaming = even better
 rendering strategy https://vercel.com/blog/how-to-choose-the-best-rendering-strategy-for-your-app
 requestAnimationFrame
 requestAnimationFrame -- double = https://github.com/ryanve/draf
@@ -729,5 +755,8 @@ website critique https://americabydesign.fail/ https://americabydesign.gov/
 WebXR / WebVR = VR / AR
 Wep pages UX design -- concepts https://www.nngroup.com/courses/web-page-design/
 What happens when you type google.com into your browser's address box and press enter? https://github.com/alex/what-happens-when
+who's who -- Dan Abramov = React
+who's who -- Josh Comeau https://www.joshwcomeau.com/
+who's who -- Lea Verou
 XSS -- injection sinks https://devdocs.io/dom/trusted_types_api
 “Your” vs “My” in user interfaces = In summary 1) Use “your” when communicating to the user 2) Use “my” when the user is communicating to us https://adamsilver.io/blog/your-vs-my-in-user-interfaces/

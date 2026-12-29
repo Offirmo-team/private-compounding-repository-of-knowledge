@@ -148,13 +148,12 @@ function renderꓽresolved_adventure(
 	const _ = I18N_ADVENTURES["en"] as any
 	const story = _.adventures[a.hid]
 
-	const $doc =
-		RichText.fragmentⵧblock().pushText(story)
-			//.pushLineBreak()
-			//.pushSubNode($listing_of_loot, 'loot')
-			//.pushSubNode($listing_of_item_improvement, 'item_improv')
-			//.pushSubNode($listing_of_character_improvement, 'char_improv')
-			.$node
+	const $doc = RichText.fragmentⵧblock().pushText(story)
+		//.pushLineBreak()
+		//.pushSubNode($listing_of_loot, 'loot')
+		//.pushSubNode($listing_of_item_improvement, 'item_improv')
+		//.pushSubNode($listing_of_character_improvement, 'char_improv')
+		.$node
 
 	$doc.$refs = {
 		...$doc.$refs,

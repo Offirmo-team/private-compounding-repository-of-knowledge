@@ -1,1 +1,9 @@
-/* inherited from css--foundation */
+:root {
+	/* tokens */
+	--o⋄font-family--ui: var(--o⋄font-family--fast_and_good_enough, "sans-serif");
+	--o⋄font-family--mono: var(--o⋄font-family--system--mono, "monospace");
+
+	/* OVERRIDING css--foundation */
+	--o⋄font-family--main: var(--o⋄font-family--ui);
+	--o⋄font-family--code: var(--o⋄font-family--mono);
+}

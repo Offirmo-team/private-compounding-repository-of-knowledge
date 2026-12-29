@@ -33,7 +33,7 @@ export const PLUGIN: Plugin = {
 				if (pkg_details.isꓽapp && pkg_details.depsⵧnormal.has("waku")) {
 					state = StateLib.addꓽscript(state, node, "_start:waku__dev", `waku dev`)
 
-					state = StateLib.addꓽscript(state, node, "start", `${PKGꓽNPM_RUN_ALL} clean --parallel _start:waku__dev`)
+					state = StateLib.addꓽscript(state, node, "dev:w", `${PKGꓽNPM_RUN_ALL} clean --parallel _start:waku__dev`)
 				}
 
 				break

@@ -147,11 +147,11 @@ export interface Result {
 	exact_file_path‿abs: FilePathⳇAbsolute | null // can be null if no file
 	hasꓽpackageᐧjson: boolean // is there a package.json in the same folder?
 	boundary?: // is that a boundary?
-		| "fs" // parent_folder_path‿abs is a fs root
-		| "home" // parent_folder_path‿abs is a user folder (home, ~)
-		| "git" // parent_folder_path‿abs is a git repo root. NOTE could there be more than one? (if git submodules)
-		| "from" // hinted from the passed "from". This is important in case loading config on a bare folder (e.g. monorepo init from scratch)
-		| "package" // deepest encountered package.json. Lowest priority compared to the other boundaries. will only appear if no other boundary found yet. (won't have package twice in the chain)
+			| "fs" // parent_folder_path‿abs is a fs root
+			| "home" // parent_folder_path‿abs is a user folder (home, ~)
+			| "git" // parent_folder_path‿abs is a git repo root. NOTE could there be more than one? (if git submodules)
+			| "from" // hinted from the passed "from". This is important in case loading config on a bare folder (e.g. monorepo init from scratch)
+			| "package" // deepest encountered package.json. Lowest priority compared to the other boundaries. will only appear if no other boundary found yet. (won't have package twice in the chain)
 }
 
 /////////////////////////////////////////////////

@@ -4,6 +4,7 @@ allowBuilds:
 autoInstallPeers: false
 catalog:
    "@earendil-works/pi-tui": ^1
+   "@github/relative-time-element": ^5
    "@nodelib/fs.walk": ^3
    "@openfeature/core": ^1
    "@openfeature/web-sdk": ^1
@@ -45,6 +46,7 @@ catalog:
    emittery: ^2
    fraction.js: ^4
    gitignore-fs: ^2
+   gpt-tokenizer: ^4
    hono: ^5
    json5: ^2
    jsondiffpatch: ^0.7
@@ -59,7 +61,7 @@ catalog:
    nanoid: ^6
    npm-run-all2: ^9
    openai: ^7
-   oxfmt: ^0.84
+   oxfmt: ^0.85
    oxlint: ^1
    oxlint-tsgolint: ^7
    parse-imports-ts: ^1

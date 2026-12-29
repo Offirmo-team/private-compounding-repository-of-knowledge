@@ -10,20 +10,24 @@ const WHAT_TO_DO_WITH_THAT: SyncReducerFns<StateLib.State, StateLib.Paramsⳇcre
 // stateful, @see useSyncExternalStore()
 
 export function createꓽstore(params: Immutable<StateLib.Paramsⳇcreate> = {}): SyncStoreFns<StateLib.State, ActionⳇAny> {
-	let state: Immutable<StateLib.State> = init(params)
+	const initial_state: Immutable<StateLib.State> = init(params)
+	let state: Immutable<StateLib.State> = initial_state
 	const subscribers = new Set<() => void>()
 
 	function subscribe(onStoreChange: () => void): SyncStoreUnsubscribeFn {
-		console.log("subscribe()", subscribers.size)
+		console.log(`subscribe() ${subscribers.size}++`)
 		subscribers.add(onStoreChange)
 
 		return () => {
+			console.log(`subscribe.clean() ${subscribers.size}--`)
 			subscribers.delete(onStoreChange)
-			console.log("subscribe.clean()", subscribers.size)
 		}
 	}
 	function getSnapshot(): Immutable<StateLib.State> {
 		return state
+	}
+	function getServerSnapshot() {
+		return initial_state
 	}
 
 	function dispatch(action: Immutable<ActionⳇAny>): void {
@@ -41,6 +45,8 @@ export function createꓽstore(params: Immutable<StateLib.Paramsⳇcreate> = {})
 	return {
 		subscribe,
 		getSnapshot,
+		getServerSnapshot,
+
 		dispatch,
 	}
 }
@@ -59,6 +65,14 @@ export function reduce(state: Immutable<StateLib.State>, action: Immutable<Actio
 			return StateLib.setꓽname(state, action)
 		case ActionType["prompt"]:
 			return StateLib.prompt(state, action_ts_discrimination_not_working)
+		case ActionType["declareꓽinference_starting"]:
+			return StateLib.declareꓽinference_starting(state, action_ts_discrimination_not_working)
+		case ActionType["declareꓽinference_result"]:
+			return StateLib.declareꓽinference_result(state, action_ts_discrimination_not_working)
+		case ActionType["declareꓽtoolᐧcall_starting"]:
+			return StateLib.declareꓽtoolᐧcall_starting(state, action_ts_discrimination_not_working)
+		case ActionType["declareꓽtoolᐧcall_result"]:
+			return StateLib.declareꓽtoolᐧcall_result(state, action_ts_discrimination_not_working)
 
 		//case ACTION_TYPEꘌUPDATE_TO_NOW:
 		//	return StateLib.update_to_now(state, action_ts_discrimination_not_working)
@@ -70,7 +84,10 @@ export function reduce(state: Immutable<StateLib.State>, action: Immutable<Actio
 			return reduceꓽhack(state, action_ts_discrimination_not_working)
 
 		default:
-			assertⵧnever_reached({ action }, { discriminant: "type" })
+			assertⵧnever_reached(
+				{ action },
+				{ discriminant: "_type", extra_description: `missing action ${action._type} in centralized reduce()` },
+			)
 	}
 }
 
@@ -86,8 +103,9 @@ export function reduceⵧbulk(
 
 /////////////////////////////////////////////////
 
-import { OpenFeature } from "@openfeature/web-sdk"
+import * as StateLib from "@aiui/ontology/session"
 import "@openfeature/core"
+import { OpenFeature } from "@openfeature/web-sdk"
 
 import { assertⵧnever_reached } from "@monorepo-private/assert"
 import {
@@ -107,5 +125,4 @@ import {
 	ACTION_TYPEꘌHACK,
 } from "@monorepo-private/ts--types--hypermedia"
 
-import * as StateLib from "../../01-ontology/session/index.ts"
 import { ActionType, type ActionⳇAny } from "../l1-actions/index.ts"

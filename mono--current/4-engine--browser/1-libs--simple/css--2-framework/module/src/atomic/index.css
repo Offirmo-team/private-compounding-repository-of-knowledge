@@ -2,6 +2,7 @@
 @import "atomic--color.css";
 @import "atomic--dimension.css";
 @import "atomic--flex.css";
+@import "atomic--font-family.css";
 @import "atomic--font-family--fast-and-good-enough.css";
 @import "atomic--font-family--system.css";
 @import "atomic--misc.css";

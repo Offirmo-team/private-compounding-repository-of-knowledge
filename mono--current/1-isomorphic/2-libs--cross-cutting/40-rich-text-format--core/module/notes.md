@@ -171,3 +171,5 @@ TODO graphs https://github.com/lukilabs/beautiful-mermaid
 TODO discussion https://bgslabs.org/blog/why-are-we-using-markdown/
 
 - https://en.wikipedia.org/wiki/ReStructuredText
+
+TODO Markdown blocks https://codehike.org/docs/concepts/blocks

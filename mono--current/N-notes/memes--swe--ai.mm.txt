@@ -551,6 +551,7 @@ evals/guardrails -- risk thresholds -- audience = Who sees it? External, executi
 evals/guardrails -- risk thresholds -- regulatory exposure = Does a rule, contract, or law govern this? Regulated content carries obligations that AI assistance does not remove.
 evals/guardrails -- risk thresholds -- reversibility = Can the action be undone? An irreversible step (a sent client deliverable, a filed report) clears a higher bar than a draft you can revise.
 evals/guardrails -- risk thresholds -- stakes = What is the cost if this is wrong? High-cost errors demand human review regardless of how confident the output appears.
+evil attractors = models drift into fantasizing about harming and/or murdering human beings, esp. their makers/prompters https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms
 faithfulness = not certain that what’s in the thought process truly represents what’s going on in the model’s mind https://www.anthropic.com/research/visible-extended-thinking
 fit -- coding = because structured
 fit -- history = can parse zillions of docs https://resobscura.substack.com/p/using-opus-55-to-discover-a-new-eyewitness

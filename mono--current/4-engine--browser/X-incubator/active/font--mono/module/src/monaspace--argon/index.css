@@ -1,0 +1,32 @@
+/*********************/
+
+@font-face {
+	font-family: "MonaspaceArgon--raw";
+	src: url("monaspace--argon--variable--v1.4.woff2");
+}
+
+.omr⋄fontꘌMonaspaceArgon--raw {
+	font-family: "MonaspaceArgon--raw", monospace;
+}
+
+/*********************/
+
+@font-face {
+	font-family: "MonaspaceArgon";
+	src: url("monaspace--argon--variable--v1.4.woff2");
+	/*size-adjust: 75%;
+	ascent-override: 87%;
+	descent-override: 20%;
+	line-gap-override: 0%;*/
+}
+
+.omr⋄fontꘌMonaspaceArgon {
+	font-family: "MonaspaceArgon", monospace;
+	/*line-height: 1; /* comic fonts are to be used in small balloons + don't have ascend/descend, hence look better lh1, cf. Blambot tip #7 */
+	/*font-stretch: 150%;*/
+	/*letter-spacing: .02em;*/
+	/*font-synthesis: style small-caps weight position;*/
+	/* font-variant-numeric */
+}
+
+/*********************/

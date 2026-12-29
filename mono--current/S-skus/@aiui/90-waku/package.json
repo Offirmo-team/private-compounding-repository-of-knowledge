@@ -14,7 +14,7 @@
 		"check:ts": "echo \"@aiui/waku\" && tsc --noEmit",
 		"clean": "npm-run-all2 _clean--pkg",
 		"dev": "run-s clean watch:check:ts",
-		"start": "npm-run-all2 clean --parallel _start:waku__dev",
+		"dev:w": "npm-run-all2 clean --parallel _start:waku__dev",
 		"watch:check:ts": "tsc --noEmit --watch"
 	},
 	"dependencies": {

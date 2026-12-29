@@ -1,5 +1,6 @@
 /* inherited from css--foundation */
 
+/* TODO scale from initial? */
 :root {
 	/** minimum size of a touch/click target
 	 * https://www.w3.org/WAI/WCAG21/Understanding/target-size.html recommends 44px

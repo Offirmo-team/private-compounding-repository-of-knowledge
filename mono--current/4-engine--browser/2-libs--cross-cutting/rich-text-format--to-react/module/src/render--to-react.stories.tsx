@@ -12,30 +12,28 @@ type Props = {
 }
 
 function Component(props: Props) {
-	return (
-		Object.entries(RichTextExamples)
-			//.slice(0, 3)
-			.map(([key, $doc]) => {
-				let result = (() => {
-					try {
-						return renderⵧto_react($doc)
-					} catch (error: any) {
-						console.error(`failed to render ${key}:`, error)
-						debugger
-						return <span style={{ color: "red" }}>{error?.message || "Error"}</span>
-					}
-				})()
+	return Object.entries(RichTextExamples)
+		//.slice(0, 3)
+		.map(([key, $doc]) => {
+			let result = (() => {
+				try {
+					return renderⵧto_react($doc)
+				} catch (error: any) {
+					console.error(`failed to render ${key}:`, error)
+					debugger
+					return <span style={{ color: "red" }}>{error?.message || "Error"}</span>
+				}
+			})()
 
-				return (
-					<details open key={key}>
-						<summary>
-							<code>{key}</code>
-						</summary>
-						{result}
-					</details>
-				)
-			})
-	)
+			return (
+				<details open key={key}>
+					<summary>
+						<code>{key}</code>
+					</summary>
+					{result}
+				</details>
+			)
+		})
 }
 
 /////////////////////////////////////////////////

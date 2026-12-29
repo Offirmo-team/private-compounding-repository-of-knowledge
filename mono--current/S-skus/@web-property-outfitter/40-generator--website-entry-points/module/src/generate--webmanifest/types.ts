@@ -48,16 +48,16 @@ interface WebManifest {
 	id?: unknown // TODO https://developer.mozilla.org/en-US/docs/Web/Manifest/id  https://developer.chrome.com/articles/pwa-manifest-id/
 	scope?: Url‿str // https://developer.mozilla.org/en-US/docs/Web/Manifest/scope
 	orientation?:
-		// https://developer.mozilla.org/en-US/docs/Web/Manifest/orientation
-		// https://www.w3.org/TR/screen-orientation/#the-current-screen-orientation-type-and-angle
-		| "any"
-		| "natural"
-		| "landscape"
-		| "portrait"
-		| "landscape-primary"
-		| "landscape-secondary"
-		| "portrait-primary"
-		| "portrait-secondary"
+			// https://developer.mozilla.org/en-US/docs/Web/Manifest/orientation
+			// https://www.w3.org/TR/screen-orientation/#the-current-screen-orientation-type-and-angle
+			| "any"
+			| "natural"
+			| "landscape"
+			| "portrait"
+			| "landscape-primary"
+			| "landscape-secondary"
+			| "portrait-primary"
+			| "portrait-secondary"
 	// ⬇ AFAIK should only be used for feature overlay!!
 	display_override?: DisplayOverrideMode[] // https://developer.mozilla.org/en-US/docs/Web/Manifest/display_override
 
