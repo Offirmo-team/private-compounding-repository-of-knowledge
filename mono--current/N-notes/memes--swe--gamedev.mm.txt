@@ -11,6 +11,7 @@ $1 reward strategy https://updates.kickstarter.com/the-1-reward-strategy/
 AAA
 AAA - mockery = AAA minesweeper https://minesweeper.mikelacher.com/
 ambience = help set the tone for the atmosphere of a space
+assets -- +++ 8000 pixel images https://goemon-labs.github.io/pixel-grove/
 assets -- audio -- music
 assets -- audio -- music -- not too strong = "HOMM4 has the best music, but it can be too much (...)) Some of the tracks go beyond ambiance and mood and they can be distracting
 assets -- audio -- sound effect -- braam = big, brassy, cinematic hit that conveys to the audience that they are about to witness something epic, grand, and exciting; something unlike anything they’ve seen before (esp. trailer)

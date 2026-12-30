@@ -1,7 +1,12 @@
+? BrowserPod -- microVM that runs in the browser, built on WebAssembly https://browserpod.io/solutions/ai-agents/
+? https://blog.cloudflare.com/tag/developer-platform/
+? kitesurf -- stateless browser for AI agents that runs entirely on top of Workers https://blog.cloudflare.com/kitesurf-open-source/
+[ ] https://blog.cloudflare.com/cloudflare-computer/
+coding -- https://tympanus.net/codrops/discover/pikachu/
 feature -- agents -- coding -- graph aware
+feature -- embeddable in iTerm browser tab
 feature -- fursonas
 feature -- innovative UI -- cursive font for the human
-feature -- embeddable in iTerm browser tab
 feature -- intelligent preset -- models https://bestmodelforyourbudget.terrydjony.com/
 feature -- stack overflow
 semantic API -- imagen

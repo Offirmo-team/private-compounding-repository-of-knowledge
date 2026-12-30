@@ -5,7 +5,7 @@ uses `window`.
 
 ## tosort
 
-- button sounds https://buttons.joshwcomeau.com/
+- button sounds https://buttons.joshwcomeau.com/ https://tympanus.net/codrops/discover/tonette/
 - fonts
   - visually impaired
     - https://www.luciole-vision.com/ https://scriptor-pro.github.io/luciole-mono/

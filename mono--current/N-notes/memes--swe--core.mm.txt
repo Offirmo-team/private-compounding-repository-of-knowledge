@@ -83,6 +83,7 @@ API -- Hyrum's Law = With a sufficient number of users of an API, all observable
 API -- input = Prefer objects for inputs. If a function accepts multiple pieces of data — or may accept multiple pieces of data in the future — create a single object parameter, rather than using multiple parameters. This ensures that: We can add parameters without breaking the contract + The order of the parameters becomes unimportant
 API -- internal / external / partner
 API -- keys -- format https://github.com/seamapi/prefixed-api-key
+API -- keys -- prefixes e.g `cfk_...` https://typographic.systems/obel-mono?utm_source=codrops
 API -- must not violate the principle of least astonishment.
 API -- output = prefer objects, same reasons as input = extensible without breaking the contract
 API -- pagination -- token https://protobuf.dev/best-practices/api/#define-pagination-api

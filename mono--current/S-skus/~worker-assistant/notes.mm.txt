@@ -1,0 +1,3 @@
+- https://github.com/flyfish-dev/file-viewer
+- openwebui
+- VPN ?

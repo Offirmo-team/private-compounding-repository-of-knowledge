@@ -77,6 +77,7 @@
 2026-11-13 case study of vibe-coding debacle: Humble Bundle https://forums.spacebattles.com/threads/humble-bundle-just-completely-killed-most-of-their-security-through-vibecoding.1346295/
 2026-12-19 official announcement of AI research prevention in Claude https://x.com/Sam_McCandlish/status/2134118897267728668
 2026-12-20 "time to declaude" = https://x.com/ylecun/status/2134295429923676256
+2027 predictions https://threadreaderapp.com/thread/2137942334503370810.html
 [ ] https://claude.dev/
 [ ] https://earendil.com/
 [ ] https://github.com/earendil-works
@@ -672,6 +673,9 @@ jobs -- jobapalooza = https://info.deeplearning.ai/seedance-makes-splash-nvidias
 jobs -- jobpocalypse
 jobs -- journalism https://news.slashdot.org/story/26/04/05/2119210/will-ai-assisted-journalists-bring-errors-and-retractions
 jobs -- keeping up with AI is a full-time job
+jobs -- legibility -- gap = +++ how to prove one's value vs AI? Example: "Design slows us down." "What's the ROI of design?" When you're asking for budget: "You want to talk 10 people? We already know what our customer wants." When you're presenting your findings: "You only talked to 10 people? How is that credible?" "Can you just make this idea look good?" https://www.petermerholz.com/newsletter/designs-legibility-gap/
+jobs -- legibility -- gap bridging = https://www.petermerholz.com/newsletter/bridging-the-legibility-gap/
+jobs -- legibility -- maintenance = https://www.petermerholz.com/newsletter/bridging-the-legibility-gap/
 jobs -- luddites
 jobs -- marginal hire = not hired due to productivity gains https://tomtunguz.com/marginal-hire/
 jobs -- ML Engineer = https://www.aihero.dev/what-is-an-ai-engineer e.g. https://rosmine.ai/2026/05/18/fixing-llm-writing-with-distribution-fine-tuning/
@@ -783,16 +787,18 @@ models -- on/off distribution -- On distribution = the model already knows how t
 models -- quiet nerfing = observed lower quality a while after release https://github.com/ninjahawk/livenerf
 models -- routing -- auto = auto select
 models -- routing -- fusion = several models discuss between themselves
+models -- routing -- semantic -- openrouter = notable: auto, free https://openrouter.ai/openrouter/
 models -- routing -- stealth = hidden model  under a pseudonym before annoucement e.g. https://openrouter.ai/openrouter/hunter-alpha
-models -- semantic -- openrouter = notable: auto, free https://openrouter.ai/openrouter/
 models -- size class = nano / super / ultra
+models -- specialized -- audio source separation model = takes a song as input, and splits it into vocals, bass, drums, and other instruments.https://github.com/facebookresearch/stem-fission
 models -- specialized -- Controlled Knowledge Exposure = e.g. like a year 5 pupil https://littlelearner-ll.github.io/
 models -- specialized -- embeddings
+models -- specialized -- imagen
 models -- specialized -- moderation -- OpenAi = https://developers.openai.com/api/docs/guides/moderation?lang=javascript
-models -- System One -- Contrastive = A System One Model for Fast and Generalizable Decision-Making https://contrastive-lm.notion.site/
-models -- System One = built for fast, structured decisions and extractions that software can use directly, rather than generating open-ended text or step-by-step reasoning. Named after Daniel Kahneman’s fast, intuitive "System 1" cognition https://docs.typesafe.ai/concepts/system-one
+models -- specialized -- System One -- Contrastive = A System One Model for Fast and Generalizable Decision-Making https://contrastive-lm.notion.site/
+models -- specialized -- System One = built for fast, structured decisions and extractions that software can use directly, rather than generating open-ended text or step-by-step reasoning. Named after Daniel Kahneman’s fast, intuitive "System 1" cognition https://docs.typesafe.ai/concepts/system-one
+models -- specialized -- vintage= https://talkie-lm.com/introducing-talkie
 models -- token-efficient = optimized to be cheap (relatively)
-models -- vintage= https://talkie-lm.com/introducing-talkie
 models -- weights -- fingerprint -- base model = https://modaic.dev/blog/latency-doesnt-lie
 models -- weights -- fingerprint -- training chip = it seems we can infer what chip a model was trained on https://unemploymentlabs.com/checkpoint-forensics
 models -- world && = not just language https://www.quantamagazine.org/world-models-an-old-idea-in-ai-mount-a-comeback-20250902/
@@ -816,6 +822,7 @@ papers -- https://arxiv.org/pdf/2510.18395
 parallelism = smarter not harder https://aisle.com/blog/system-over-model-zero-day-discovery-at-the-jagged-frontier
 parameter
 parameter -- hyperparameter = values provided to the model from the outside to make adjustments that can influence the learning process and its performance, among other things
+pass@k = “pass-at-k” the probability that at least one solution among the solutions provided by k agents accomplishes the task given to them. E.g. running 3 times Kimi may be better than astra https://lukasschwab.me/blog/gen/pass-at-k.html
 PASTA "Process for Automating Scientific and Technological Advancement" = imagine automating the whole technological R&D pipeline: AI proposes ideas → designs experiments → writes code → analyses results → develops improved methods → runs the next experiments → repeat
 pathways = broader AU architecture underpinning PaLM
 pathways Autoregressive Text-to-Image model (Parti), is an autoregressive text-to-image generation model that achieves high-fidelity photorealistic image generation and supports content-rich synthesis involving complex compositions and world knowledge.

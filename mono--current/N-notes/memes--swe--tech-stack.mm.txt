@@ -1,7 +1,9 @@
 2024-02 https://cep.dev/posts/every-infrastructure-decision-i-endorse-or-regret-after-4-years-running-infrastructure-at-a-startup/
 2024-11 https://vercel.com/blog/how-we-built-the-v0-ios-app
 2026-02 https://cpojer.net/posts/fastest-frontend-tooling
+? debug = https://pernos.co/
 ? https://openbindings.com/
+? Serverless Data Platform -- designed for Cloudflare/Vercel https://upstash.com/
 [ ] +++ Technology Radar https://www.thoughtworks.com/en-us/radar https://www.thoughtworks.com/en-us/radar/tools
 [ ] example of stack 2026/11 https://shipfa.st/
 [ ] https://blog.cloudflare.com/voidzero-joins-cloudflare/
@@ -32,12 +34,15 @@ containers -- images -- Ubuntu minimal https://cloud-images.ubuntu.com/minimal/r
 containers -- macOs = https://tart.run/quick-start/
 cron https://croner.56k.guru/
 dashboards https://github.com/chartbrew/chartbrew
-debug = https://pernos.co/
-designed for Cloudflare/Vercel -- https://upstash.com/
+desktop apps -- electron
+desktop apps -- https://tinyjs.app/
+desktop apps -- neutralino
+desktop apps -- tauri
 documentation site https://www.mintlify.com/
 domain name -- not together with hosting
 domain name = ~~namecheap, godaddy~~ OVH, AWS Route 53, CloudFlare https://www.reddit.com/r/sysadmin/comments/1x8cycd/namecheap_just_seized_and_disabled_all_my_domains/
 durable workflows https://www.inngest.com/uses/durable-workflows
+e2e framework -- playwright -- https://flashwright.dev/
 ecosystem -- cli = ex. npx @tanstack/cli@latest create
 ecosystem -- schemas = ex. 	"$schema": "https://biomejs.dev/schemas/2.2.4/schema.json",
 ecosystem -- sdk ? https://liblab.com/ https://www.speakeasy.com/

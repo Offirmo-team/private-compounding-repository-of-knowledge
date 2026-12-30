@@ -13,6 +13,7 @@ No handwritten variant:
 - Apple SF (family +) https://developer.apple.com/fonts/
 - family https://www.ibm.com/plex/plexness/
 - https://www.jetbrains.com/lp/mono/#intro
+- https://typographic.systems/obel-mono
 
 see also
 
