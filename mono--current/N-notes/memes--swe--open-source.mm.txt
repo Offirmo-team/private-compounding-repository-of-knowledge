@@ -7,6 +7,7 @@ case studies -- Android = open as a feature https://keepandroidopen.org/
 case studies -- SQLite = https://hackernoon.com/the-last-human-release-of-sqlite
 commercial vs. non-commercial OSS https://leerob.substack.com/p/reflections-on-the-react-community
 contribution ladder https://modelcontextprotocol.io/community/contributor-ladder
+copyfraud = a false copyright claim by an individual or institution with respect to content that is in the public domain or freely licensed https://en.wikipedia.org/wiki/Copyfraud
 copyleft
 Creative Commons
 definition -- FSF free software definition
@@ -25,7 +26,7 @@ https://oss.love/
 https://polar.sh/
 licence -- vanity
 license -- proliferation https://en.wikipedia.org/wiki/License_proliferation
-license -- Sustainable Use License (SUL).
+license -- SUL "Sustainable Use License"
 lightweight opensource = response to mixed results of open standards (ex. J2EE standard) when trying to avoid vendor lock-in  https://qconlondon.com/london-2009/qconlondon.com/london-2009/presentation/Java%2benterprise%2bapplication%2bstandards%2band%2bwhy%2bthe%2bindustry%2bmoved%2bto%2blightweight%2bopen%2bsource.html
 monetary value https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4693148
 open-source rugpull = Open Source → Semi Opensource → Open Source discontinued https://community.bitwarden.com/t/published-version-update-in-app-stores/102750/9

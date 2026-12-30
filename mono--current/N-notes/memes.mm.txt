@@ -183,6 +183,7 @@ books -- Le Monde’s 100 Books of the Century https://standardebooks.org/collec
 books -- should have been a blog post
 bouba-kiki effect = languages spontaneously associate the nonwords “kiki” and “bouba” with spiky and round shapes, respectively https://www.science.org/doi/10.1126/science.adq7188
 boy level opinions = simple, mainstream, light and low-effort
+brain -- dyslexic
 brain -- fast & slow
 brain -- fast & slow -- fast = training / education / culture = biased = knee-jerk = LLM
 brain -- fast & slow -- slow = real you

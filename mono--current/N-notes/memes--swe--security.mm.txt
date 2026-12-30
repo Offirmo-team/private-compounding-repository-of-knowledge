@@ -253,6 +253,7 @@ software-defined perimeter (SDP) https://www.cloudflare.com/learning/access-mana
 solutions -- https://libsodium.gitbook.io/doc
 source maps leaking secrets https://lachlan.nz/blog/x-marks-the-spot
 spectre = class of attacks https://www.cloudflare.com/en-au/learning/security/threats/meltdown-spectre/
+stealmybitcoin.com https://pavursec.com/blog/stealmybitcoin/
 surveillance self-defense = Tips, Tools and How-tos for Safer Online Communications https://ssd.eff.org/
 Tails = a portable operating system that protects your privacy and helps you avoid censorship https://tails.net/about/
 the exploit economy https://x.com/gothburz/status/2018695140718649469
